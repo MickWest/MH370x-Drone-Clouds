@@ -52,7 +52,8 @@ photos that anyone can download.
 
 ## 2026-12-03: the photo in a music video of 2011-2012
 
-**Added.** An X user found the photo, with the cloud group that the drone video uses, as the background of a
+**Added.** The X user 1030 found the photo (https://x.com/1030/status/2128325561802203559; the post was credited by
+name later the same day), with the cloud group that the drone video uses, as the background of a
 skydiving shot in the music video "Roll It, Light It" by Cypress Hill and Rusko: on Vimeo (upload date 15 November
 2011) and on YouTube (upload date 21 February 2012). The author passed it on, and this work checked it. The Wayback Machine keeps both pages from 2012. The README, a
 screenshot (`figures/cypress_hill_vimeo_screenshot.jpg`, not under the MIT License: `LICENSE`, exception 7), the

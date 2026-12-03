@@ -183,8 +183,8 @@ bring their own control photos: the search tool treats any photo with the same f
 thumbnail of the photo (300 x 196 pixels) on 20 October 2010, under the photo's earlier name Skies0348, and the same
 bytes 11 more times, up to 14 February 2014 under its present name, Aerials0022. Its pixels are this photo, with the
 same frame. These are the earliest dated pixels of the photo: 1,234 days before MH370 took off. The item number, 53163,
-is the same then and now. Pages of 2010 and 2013, a Flickr image of 2011 and an illustration of 2013 add more dated
-records. Every record, its strength, its checks and the commands to repeat them: [`PROVENANCE.md`](PROVENANCE.md).
+is the same then and now. Pages of 2010 and 2013, a Flickr image of 2011, a music video of 2011-2012 and an
+illustration of 2013 add more dated records. Every record, its strength, its checks and the commands to repeat them: [`PROVENANCE.md`](PROVENANCE.md).
 
 The sources that [`PROVENANCE.md`](PROVENANCE.md) cites (all Wayback addresses in the raw `id_` form, which gives the
 bytes as captured):
@@ -206,11 +206,17 @@ bytes as captured):
 | E2 | The Flaris brochure (the PDF's own creation date: 25 Jun 2013), pages 10-11 | https://flaris.pl/wp-content/uploads/2019/07/FLARIS-LAR-1_brochure.pdf#page=10 |
 | E3 | The crop of the Flaris illustration, 12 Dec 2013, 22:42:15 UTC (SHA-1 in the archive's index: `2NNVPYEC6OKKTEMC5LTYSZUKQN7XJEYB`) | https://web.archive.org/web/20131212224215id_/http://www.flaris.pl/wp-content/uploads/2013/08/IMG_6888__.jpg |
 | E4 | A *Newsweek Polska* thumbnail of the Flaris illustration, 300 x 200, 22 Jun 2013, 04:39:21 UTC (SHA-1 in the archive's index: `NZK55Q3VBOWAG6YHWDJNCW2I4RATFG3N`) | https://web.archive.org/web/20130622043921id_/http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg |
+| F | Who found the music video: the X user 1030, in a reply to the author, 3 Dec 2026, 03:08:50 UTC: "The same asset appears to have been used in a 2012 music video (timecode 0:15)" | https://x.com/1030/status/2128325561802203559 |
+| F1 | The Vimeo page of the music video "Roll It, Light It", 5 Apr 2012, 07:43:35 UTC ("Uploaded Tue November 15, 2011"; SHA-1 in the archive's index: `NQXKJFJJJD7EEO2WJYDVDAMZFPPI4O4T`) | https://web.archive.org/web/20120405074335id_/http://vimeo.com:80/32132847 |
+| F1b | The same Vimeo page, 11 May 2012, 03:23:51 UTC (SHA-1 in the archive's index: `BWER62HSHFKPRF4DXX54XIVCND5WXDLV`) | https://web.archive.org/web/20120511032351id_/http://vimeo.com/32132847 |
+| F2 | The YouTube page of the music video, 22 Feb 2012, 17:43:02 UTC ("Uploaded by CypressHillVideo on Feb 21, 2012"; SHA-1 in the archive's index: `W2QM7UP2TJXD3BVC5VPFYBDZBMI4LCXW`) | https://web.archive.org/web/20120222174302id_/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en |
+| F | The music video today | https://vimeo.com/32132847 and https://youtu.be/iX9MG86lg44 |
 | - | The Flaris illustration as it is served today (a 2022 address; it dates nothing) | https://flaris.pl/wp-content/uploads/2022/07/Flaris_LAR-1_1600px-3.jpg |
 | - | The photo's page on Textures.com today | https://www.textures.com/download/aerials-0022/53163 |
 
-The Flickr, Flaris, *Newsweek Polska* and TinEye pages show other people's work. This repository links them and
-copies none of them. This repository holds no copy of the files of E1 to E4. E1 to E3 were checked again on
+The Flickr, Flaris, *Newsweek Polska* and TinEye pages, the music video and the post on X show other people's work.
+This repository links them and copies none of them, except one screenshot of the music video
+(`figures/cypress_hill_vimeo_screenshot.jpg`; `LICENSE`, exception 7). This repository holds no copy of the files of E1 to E4. E1 to E3 were checked again on
 2 December 2026, and E4 on 3 December 2026
 ([`PROVENANCE.md`](PROVENANCE.md#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013)).
 

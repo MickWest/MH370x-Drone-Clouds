@@ -213,7 +213,9 @@ jets.
 ### A third use outside the site: a music video (2011-2012)
 
 The music video "Roll It, Light It" by Cypress Hill and Rusko, directed by Jodeb, uses the photo as the background of
-a skydiving shot at 0:14 to 0:16. An X user found it, and the author passed it on to this work on 3 December 2026.
+a skydiving shot at 0:14 to 0:16. The X user 1030 found it and posted it in a reply to the author on 3 December 2026,
+03:08:50 UTC: "The same asset appears to have been used in a 2012 music video (timecode 0:15)", with the YouTube link
+(https://x.com/1030/status/2128325561802203559). The author passed it on to this work the same day.
 
 | ID | Date | What it shows | Digest check | Pixel check | Strength |
 |---|---|---|---|---|---|

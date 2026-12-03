@@ -237,7 +237,9 @@ number, 53163.
   image file itself was not archived, so the page shows no picture.
 - **15 November 2011 and 21 February 2012.** The music video "Roll It, Light It" by Cypress Hill and Rusko, directed
   by Jodeb, uses the photo as the background of a skydiving shot, at 0:14. The shot shows almost the whole photo, not
-  mirrored, and the cloud group that the drone video uses is at its upper right. An X user found it.
+  mirrored, and the cloud group that the drone video uses is at its upper right. The X user 1030 found it and posted
+  it in a reply to the author on 3 December 2026: "The same asset appears to have been used in a 2012 music video
+  (timecode 0:15)" (https://x.com/1030/status/2128325561802203559).
   - **Vimeo:** the director's copy, https://vimeo.com/32132847. Vimeo gives the upload date as 15 November 2011. The
     Wayback Machine's [capture of that page on 5 April 2012](https://web.archive.org/web/20120405074335/http://vimeo.com:80/32132847)
     shows the same date, and a 1920 x 1080 file of 1,562.75 MB.
@@ -301,7 +303,8 @@ itself), the links to the archived copies, and how to check them yourself: [docs
   the near clouds. It is included with permission from Textures.com, on the same terms as Aerials0022.
 - **The music video** "Roll It, Light It" by Cypress Hill and Rusko: https://vimeo.com/32132847 and
   https://youtu.be/iX9MG86lg44. It is not included; one screenshot of it is
-  ([`figures/cypress_hill_vimeo_screenshot.jpg`](figures/cypress_hill_vimeo_screenshot.jpg)).
+  ([`figures/cypress_hill_vimeo_screenshot.jpg`](figures/cypress_hill_vimeo_screenshot.jpg)). The X user 1030 found it:
+  https://x.com/1030/status/2128325561802203559 (3 December 2026).
 - **The 20 control photos**: aerial cloud photos from one flight on 25 January 2012. They are not included; their
   scores are.
 - **The weights of SuperPoint + LightGlue**, the two trained neural networks of the search, from Hugging Face at a
