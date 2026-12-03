@@ -3,6 +3,13 @@
 Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
 [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
 
+## 2026-12-03: correction after publication
+
+**Corrected.** The README and the summary table of [`docs/PROVENANCE.md`](docs/PROVENANCE.md#in-short) said that the
+archived Flickr photostream of 1 September 2011 "shows" the image "DAME". It does not show it: its source names the
+image file (`http://farm7.static.flickr.com/6149/5980635381_35a1e54d34_s.jpg`, an album cover), and the archive has no
+copy of that file, so the page shows no picture. The detailed record (C1) already said this. Found by the author.
+
 ## 2026-12-03: first publication
 
 **Added.** Record E4 in [`docs/PROVENANCE.md`](docs/PROVENANCE.md#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013):

@@ -128,7 +128,8 @@ number, 53163.
   pixels are this photo, with the same frame. It captures the same file 10 more times up to May 2012.
 - **27 July 2011.** The designer Jack Crossing posts "DAME", an image of his new typeface set over this photo, on
   [his Flickr page](https://www.flickr.com/photos/graphics_designed/5980635381/) (Flickr's upload date). The Wayback
-  Machine keeps his photostream, which shows that image file, on 1 September 2011.
+  Machine keeps his photostream on 1 September 2011. Its source names that image file as the cover of an album; the
+  image file itself was not archived, so the page shows no picture.
 - **2013.** The site's page, captured on 25 May 2013, names the photo Aerials0022 and credits the photographer, Jonas
   De Ro. An illustration of two Flaris LAR 1 jets uses the photo, mirrored, as its background (a Newsweek Polska
   gallery dated 21 June 2013). On 22 June 2013 the Wayback Machine captures a
