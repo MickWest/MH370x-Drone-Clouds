@@ -89,7 +89,7 @@ photos of one kind, from one flight) and the choice of the photo, which was made
     check ran no control photos. Every sampled frame from 280 to 416 of the grain-removed video (scores 3.5-26.3), and
     from 284 to 412 of the included video (2.4-20.2), put its best match on the same group. The other sampled frames
     scored 0-2.7 (grain-removed video) and 0-3.4 (included video). The place moves smoothly across the photo while the
-    enlargement grows from about 1.6 to about 5-6.
+    enlargement grows from about 1.3 to about 5.2.
 - **How to read one score of 2 to 4.** One such score can come from chance: a control photo reached 3.73 in the main
   search. What chance did not give is many drone images or frames at one place in the photo. In the main search no
   control photo put more than 1 drone image near one place (the photo: 13). In the whole-video scan no control photo
@@ -175,8 +175,9 @@ It shows:
   of the distant cloud layer behind the large near cumulus in frames 0-448. The match is strong in frames 280-416, and
   weak in the wide frames 24, 88, 128 and 144. In the whole-video scan nothing else in frames 0-1488 passed the scan's
   chance level, except frame 880, which is set aside for five reasons ([How strong is this?](#how-strong-is-this)).
-- **How the photo was placed.** Not mirrored, with normal brightness, and enlarged from about 1.6 to about 5-6 video
-  pixels for each photo pixel over frames 280-416. Turned by less than 6 degrees in the 19 best drone images (in single
+- **How the photo was placed.** Not mirrored, with normal brightness, and enlarged from about 1.3 to about 5.2 video
+  pixels for each pixel of the photo's L size over frames 280-416 (the crop check gives 1.33-5.19, `docs/EXPECTED.md`
+  step 3; the recorded placements of the first search 1.35-5.13, `data/figure_inputs.json`, `headline.span`). Turned by less than 6 degrees in the 19 best drone images (in single
   frames, -2 to 12 degrees). The place moves smoothly across the photo, as a zoom and a pan of one picture would.
 - **That chance does not explain it.** 20 control photos, searched with the same freedom, stay far below the photo.
 - **That the search can find a real match.** It found 6 of 8 views planted from the photo.
@@ -360,7 +361,7 @@ placements passed this per-frame check only, not the four further tests; figures
 frames of figures 7 and 8 are chosen by a rule that the figures state. The figures were made with the tools of the
 private case; no tool of this repository makes them yet.
 
-**Date.** CGTextures announced the set Aerials0005 as "landscape and aerials by Jonas De Ro" on 17 September 2012
+**Date.** CGTextures announced the set Aerials0005 as "landscape and aerials by Jonas de Ro" on 17 September 2012
 (https://web.archive.org/web/20121002162137/http://cgtextures.com/news.php, captured 2 October 2012). We have not yet
 looked for an archived copy of photo 5 itself.
 

@@ -10,7 +10,8 @@ software effects, and they take them out:
 [MH370-Noise-Generator](https://github.com/MickWest/MH370-Noise-Generator) (the grain) and
 [MH370x-Camera-Shake](https://github.com/MickWest/MH370x-Camera-Shake) (the shake is the After Effects expression
 `wiggle()`). This repository holds the video after both removals and searches its background. The words that these
-pages use are explained in the [Glossary](docs/GLOSSARY.md).
+pages use are explained in the [Glossary](docs/GLOSSARY.md). To check the claims yourself, by hand or with an AI agent,
+start with [docs/VERIFY.md](docs/VERIFY.md).
 
 **Author:** Mick West, Metabunk (https://www.metabunk.org). **Status:** draft. No person outside the work has checked
 it. **Who did the work:** Claude (Anthropic's AI), directed by the author
@@ -37,7 +38,9 @@ A fixed rule chose the three frames ([docs/RESULTS.md](docs/RESULTS.md#see-the-m
 - **Found by a blind search: first of 21 photos.** The search had no hint of where to look. Aerials0022 got a best
   score of **26.8**. The same search on 20 other cloud photos (the *control photos*) got at most **3.73**. A score
   counts the point pairs that agree with one placement of the photo, times how much better the fine detail lines up at
-  that placement than with the placement moved.
+  that placement than with the placement moved. These numbers are from the first search, whose code is not in this
+  repository. The search tool of this repository, a port of it, gives **21.84** on the included video
+  ([docs/VERIFY.md](docs/VERIFY.md#the-claims)).
 - **Many images, one place.** **13** different images of the video's background put their best match within 150 photo
   pixels of one point in the photo. No control photo got more than **1**. Single frames agree: in every sampled frame
   from 280 to 416 (about 12 to 17 seconds into the video), the match lands on the same group of clouds, and it moves
@@ -45,12 +48,13 @@ A fixed rule chose the three frames ([docs/RESULTS.md](docs/RESULTS.md#see-the-m
 - **A second method agrees.** A second search, with its own code, compared the fine detail of the video with every
   place in the photo and in each control photo. For the main images that it tested, the correlation at the matched
   place was **0.83 to 0.95** (1 means the same pattern). The best place in any of the 20 control photos reached only
-  **0.58 to 0.66**. This method tested the place that the first search found, so it is a check, not a second blind
-  discovery.
+  **0.58 to 0.66**. In single frames the margin is smaller: in each of the 17 sampled frames from 280 to 416 the photo
+  came first of 21, with 0.75-0.93 at the place against up to 0.78 for the best control photo. This method tested the
+  place that the first search found, so it is a check, not a second blind discovery.
 - **The photo as it is: not mirrored.** The search tried 8 forms of the photo, mirrored and inverted ones among them.
   Every strong match uses the photo as it is: not mirrored, and with the brighter parts of the photo shown bluer in the
   video. So the orientation is a result of the search, not an input. Over frames 280-416 the photo is enlarged from
-  about 1.6 to about 5-6 times.
+  about 1.3 to about 5.2 times (video pixels for each pixel of the photo's L size, 3000 x 1962).
 - **Online in 2010.** The Wayback Machine, a public web archive, captured the stock site's own small preview of the
   photo on **20 October 2010**, under an older name, Skies0348. It captured the same file again, byte for byte, under
   the name Aerials0022 on 14 February 2014. The first capture is about 3 years and 4 months before MH370 took off.
@@ -206,7 +210,7 @@ frame. Bottom: each piece divided by the distant layer. A camera zoom would keep
 frames where the search found each piece; thin, light lines: placements outside them, which passed the per-frame check
 only. The level of a bottom line depends on the pixel sizes of the two photos; only its change over time has meaning.*
 
-**Date.** The stock site, then CGTextures, announced the set Aerials0005 as "landscape and aerials by Jonas De Ro" on
+**Date.** The stock site, then CGTextures, announced the set Aerials0005 as "landscape and aerials by Jonas de Ro" on
 17 September 2012 (the news page, as the Wayback Machine captured it on 2 October 2012:
 https://web.archive.org/web/20121002162137/http://cgtextures.com/news.php). That is the photographer credited for
 Aerials0022. We have not yet looked for an archived copy of photo 5 itself from before March 2014.
@@ -239,8 +243,9 @@ number, 53163.
     shows the same date, and a 1920 x 1080 file of 1,562.75 MB.
   - **YouTube:** the official video, https://youtu.be/iX9MG86lg44?t=14. The Wayback Machine's
     [capture of that page on 22 February 2012](https://web.archive.org/web/20120222174302/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en)
-    says "Uploaded by CypressHillVideo on Feb 21, 2012", with the title "Cypress x Rusko - "Roll It, Light It"". That
-    is 744 days before MH370 took off.
+    says "Uploaded by CypressHillVideo on Feb 21, 2012", with the title "Cypress x Rusko - "Roll It, Light It"".
+    Today's YouTube record gives the upload time as 22 February 2012, 02:04:27 UTC: 744 days before MH370 took off
+    (7 March 2014, 16:42 UTC).
   - **The match.** In the YouTube copy the shot is frames 330-374. Eleven of its frames each match the photo with 88
     to 96 point pairs, against 4 or 5 for the photo mirrored. Inside the box of the cloud group, the band-passed
     correlation between the frame and the placed photo is 0.84 to 0.85, against at most 0.13 with the placement moved
@@ -313,9 +318,17 @@ SHA-256 (a fingerprint of a file) and where to get it: [docs/SOURCES.md](docs/SO
 
 You do not need to run anything to follow the result. To check it:
 
+- **Start with [docs/VERIFY.md](docs/VERIFY.md).** It lists each claim of this page with the command or the manual step
+  that checks it, the value to expect, and what this repository cannot check (and why). It was written for people and
+  for AI agents that check the work without help from us.
+- **The dated records.** `python3 tools/check_provenance.py` fetches each archived record of
+  [docs/PROVENANCE.md](docs/PROVENANCE.md) and tests its time, digest, SHA-256, text and pixels. Automated fetches of
+  the Wayback Machine often fail (it refuses or redirects many automated requests, and the web tools of AI agents often
+  cannot reach it); the tool then reports NOT REACHED, which says nothing against the record. For each record,
+  [docs/VERIFY.md](docs/VERIFY.md#when-an-automated-fetch-fails) gives the steps by hand, in a browser.
 - **The quick check.** The included video and a crop of the matched region let anyone run the *crop check*. It finds
   the crop in frames 280-416, and it runs controls: the placement moved, frames outside 280-416, and the crop mirrored
-  or inverted. The free check on GitHub runs this crop check only.
+  or inverted. The free check on GitHub runs this crop check and the check of the dated records.
 - **The full blind search** runs on the included photo (SHA-256
   `3448b4eced725cbe8c4db279b2c071a68c43f06711cd10b59fd3e172075a890d`). It also accepts the L size from Textures.com
   (3000 x 1962, SHA-256 `1ca23ee5198801f20267cc5ac64590361b757627f9c8c6915a201e30dcfa7b8b`).

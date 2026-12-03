@@ -4,7 +4,8 @@
 The weights are not in this repository. This tool downloads three files (55 MB in all) from Hugging Face:
   repository ETH-CVG/lightglue_superpoint, revision 5f5f626efee99f37dbc9eafea879d24d297aeab8.
 A revision names one saved state of the files, so a later change on Hugging Face does not change what this tool
-gets. huggingface_hub keeps the download in models/.hf_cache/; the tool then puts the three files in
+gets. huggingface_hub keeps the download in models/.hf_cache/ (and its other files in models/.hf_home/, unless
+HF_HOME is set); the tool then puts the three files in
 models/lightglue_superpoint/ (as hard links, so they take no more disk; as copies where links are not possible).
 The .gitignore excludes models/. Then the tool compares the SHA-256 of each file with the value in
 tools/common.py (MODEL_FILES).
@@ -67,6 +68,10 @@ def place_files(src, dest):
 
 
 def download(dest, cache_dir):
+    # huggingface_hub also writes outside its cache folder (its home folder, and the cache of its "xet" download
+    # backend, both under ~/.cache/huggingface by default). Keep every write inside the repository, so that the tool
+    # also runs where only the repository folder is writable (a sandbox, an AI agent). A value that you set wins.
+    os.environ.setdefault('HF_HOME', str(C.ROOT / 'models' / '.hf_home'))
     try:
         from huggingface_hub import snapshot_download
     except ImportError:
@@ -79,7 +84,9 @@ def download(dest, cache_dir):
                                  allow_patterns=list(C.MODEL_FILES), cache_dir=str(cache_dir))
     except Exception as e:   # report the reason and the way round it
         C.say('download failed: %s: %s' % (type(e).__name__, str(e).splitlines()[0] if str(e) else ''))
-        C.say('Check the network. Or download the three files by hand from %s/tree/%s and run '
+        C.say('If the message is about a file ("Operation not permitted", "Permission denied"), a folder is not '
+              'writable: set HF_HOME to a writable folder. Else check the network (huggingface.co, and the download '
+              'hosts that it names). Or download the three files by hand from %s/tree/%s and run '
               'python3 tools/fetch_model.py --from-dir <folder>' % (C.MODEL_URL, C.MODEL_REVISION))
         return False
     C.say('download done (%.1f s); the files are in the cache folder %s' % (time.time() - t0, C.rel(snap)))

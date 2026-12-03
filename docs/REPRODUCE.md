@@ -434,7 +434,7 @@ seldom give the same bytes; the search result is what must agree.
 
 The workflow `check` ([`.github/workflows/check.yml`](../.github/workflows/check.yml)) runs on GitHub's machines at
 every push and pull request. In a fork, open the **Actions** tab and allow workflows there (GitHub turns them off in a
-new fork). Then choose **check > Run workflow**. The workflow:
+new fork). Then choose **check > Run workflow**. The workflow has two jobs. The job "the crop check":
 
 1. installs Python 3.11, PyTorch 2.7.0 for the processor only, and the packages of `requirements.txt` on a Linux
    machine;
@@ -444,9 +444,14 @@ new fork). Then choose **check > Run workflow**. The workflow:
    photo and of the weights), the crop check, and the comparison;
 4. shows the table of PASS, FAIL and NOT RUN on the run's summary page, and attaches `out/` to the run.
 
-GitHub shows the time and the table of each run on the run's summary page (Actions > check); the job stops after 45
-minutes. By the author's decision the workflow runs the crop check only: it does not run
-the search of the photo (step 5) or the full path. The search runs on your computer, with `bash tools/run.sh`.
+The job "the dated records" installs numpy and OpenCV only, runs `python tools/check_provenance.py --not-reached-ok`,
+shows its table on the summary page, and attaches `out/provenance/` (the fetched records and `report.json`). A record
+that the archive does not serve to GitHub's machine at that time is NOT REACHED and does not fail the job; a record
+with other bytes or other content fails it ([`VERIFY.md`](VERIFY.md#when-an-automated-fetch-fails)).
+
+GitHub shows the time and the table of each run on the run's summary page (Actions > check); the crop check stops
+after 45 minutes, the dated records after 20. By the author's decision the workflow does not run the search of the
+photo (step 5) or the full path. The search runs on your computer, with `bash tools/run.sh`.
 
 ## Work blind
 

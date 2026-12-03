@@ -209,7 +209,32 @@ repository (the weights already in `models/`, no `out/` folder, so the search fi
 
 **GitHub.** The workflow `check` runs `bash tools/run.sh --crop-only` on GitHub's machines (Ubuntu, Python 3.11, torch
 2.7.0 for the processor). GitHub shows the time and the table of each run on the run's summary page (Actions >
-check).
+check). A second job of the same workflow checks the dated records (below).
+
+## The dated records
+
+```bash
+python3 tools/check_provenance.py              # every record; about 2 minutes, more when the archive must be asked again
+python3 tools/check_provenance.py --only F1b   # one record
+```
+
+The records and their sources are in [`PROVENANCE.md`](PROVENANCE.md); each digest, SHA-256 and capture time must be
+equal. Our run of 3 December 2026 (macOS, OpenCV 5.1.0):
+
+| Record | Result | Pixels (against `photo/TCom_Aerials0022_XL.jpg`) |
+|---|---|---|
+| A1, A3 | PASS | 300 x 196; NCC 0.869 at the same frame, 0.075 with the photo mirrored (pass: at least 0.80, and at most 0.30 mirrored) |
+| B1, B2, B3, B4, C1 | PASS | (pages: their text) |
+| E3 | PASS | 1134 x 304; 350 point pairs with the photo mirrored, 2 as it is; the cloud group not in the image |
+| E4 | PASS | 300 x 200; 176 point pairs with the photo mirrored, 4 as it is; the cloud group in the image |
+| F1 | Usually NOT REACHED: on 3 December 2026 the archive served it in 2 of 10 tries (ours and those of an outside check), and in the others redirected it to a capture of 20 April 2012 that holds an error page. When served: PASS | |
+| F1b, F2 | PASS (F1b in each of 5 tries) | (pages: their text) |
+| F4 (no network) | PASS | 1911 x 951; 187 point pairs as it is, 3 mirrored; the cloud group in the picture |
+
+A point-pair count passes at 15 or more and at least 3 times the other orientation. The counts depend on the matcher:
+[`PROVENANCE.md`](PROVENANCE.md) gives 180 (E4) and 43 (E3) from earlier checks with other settings; the orientation
+and the place do not change. NOT REACHED is not a failure: the archive did not serve the record to the program at that
+time ([`VERIFY.md`](VERIFY.md#when-an-automated-fetch-fails)).
 
 ## The first search
 

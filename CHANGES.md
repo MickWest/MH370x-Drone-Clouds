@@ -3,6 +3,53 @@
 Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
 [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
 
+## 2026-12-03: a check by an outside AI agent, and the changes that it asked for
+
+**What prompted it.** The author asked that the repository be checkable by an AI agent with no help from us. A fresh
+Claude agent, with only this repository and the public web, tried to check every claim of the README. It reproduced
+every number of `bash tools/run.sh` (21 PASS) and of `tools/find_match.py --all-frames`, made figures 1-6 and both
+diagrams again byte for byte, and confirmed the digests of nine archived records. It also found the faults below. It
+could not check the numbers of the first search, the control photos, the frames of the music video, or the second
+photo (Aerials0005_5), because the code or the files are not here; `docs/VERIFY.md` now says so for each.
+
+**Added.**
+
+- [`docs/VERIFY.md`](docs/VERIFY.md): each claim of the README, the command or manual step that checks it, the value
+  to expect, and the kind of check (a tool, an archive, a record of the first search, or not checkable here, with the
+  reason). The README now points to it at the top and in "Check it yourself".
+- `tools/check_provenance.py`: fetches each dated record of `docs/PROVENANCE.md` (A1, A3, B1-B4, C1, E3, E4, F1, F2)
+  and tests its capture time, digest, SHA-256, text and pixels; it follows no redirect, and reports a record that the
+  archive does not serve as NOT REACHED. Also F1b, a second capture of the Vimeo page (11 May 2012), because the
+  archive often redirects F1, and F4, the screenshot of the music video. Its values are in
+  [`docs/EXPECTED.md`](docs/EXPECTED.md#the-dated-records).
+- A second job of the GitHub workflow, "the dated records", runs that tool on every push.
+- Manual steps for each record, in a browser, for when an automated fetch fails
+  ([`docs/VERIFY.md`](docs/VERIFY.md#when-an-automated-fetch-fails)). The archive refuses or redirects many automated
+  requests, and the web tools of AI agents often cannot reach it; the documents now say so.
+
+**Corrected.**
+
+- `tools/fetch_model.py` stopped in a sandbox with "Operation not permitted", and said "Check the network": the
+  download library also wrote under `~/.cache/huggingface`. It now keeps those files in `models/.hf_home/` (unless
+  `HF_HOME` is set), and its message names the cause.
+- The commands of `docs/PROVENANCE.md` now print the HTTP status, so that a redirect does not pass as an empty file.
+- The enlargement over frames 280-416 was given as "about 1.6 to about 5-6" (README, `docs/RESULTS.md`) and as "about
+  1.2-1.5 to about 5-5.4" (`docs/METHOD.md`). The tools give 1.33-5.19 (the crop check) and the records 1.35-5.13; all
+  now say "about 1.3 to about 5.2" video pixels for each pixel of the photo's L size.
+- The README gave 744 days from the YouTube upload to MH370 next to the date "Feb 21, 2012"; counted from that date it
+  is 745 or 746 (to 7 March in UTC, or to 8 March in Malaysian time).
+  The 744 days count from the upload time (22 February 2012, 02:04:27 UTC) to the takeoff (7 March 2014, 16:42 UTC);
+  the README now says so.
+- The news page of 2012 reads "landscape and aerials by Jonas de Ro"; the README, `docs/RESULTS.md` and
+  `docs/SOURCES.md` quoted it with a capital D.
+- The README's numbers of the first search (26.8, 13, 0.83-0.95 against 0.58-0.66) did not say that no tool here makes
+  them. It now says so, gives the tool's own value (21.84), and gives the smaller margin in single frames (the best
+  control photo up to 0.78).
+- `docs/METHOD.md` claim C7 still said that the source of the near clouds is open; it now names the candidate.
+
+**Not yet done.** A tool for the search of the second photo (Aerials0005_5) and its records; a public set of control
+photos that anyone can download.
+
 ## 2026-12-03: the photo in a music video of 2011-2012
 
 **Added.** An X user found the photo, with the cloud group that the drone video uses, as the background of a

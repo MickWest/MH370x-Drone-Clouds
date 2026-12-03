@@ -115,7 +115,7 @@ The candidate source of pieces of the near clouds ([RESULTS.md](RESULTS.md#a-sec
   `TCom_Aerials0018_6_3XL.jpg`, 16408 x 1877 pixels, 13,518,298 bytes, SHA-256
   `ee3414da7f547dd65e9b5f11fa2c94c8d83db06ff36d63c5e6572cd247972232`, downloaded on 2 December 2026. Photos 1-5 and 7 of
   the set Aerials0005 fit into it, each with one map.
-- **Credit and date.** CGTextures announced the set Aerials0005 as "landscape and aerials by Jonas De Ro" on 17
+- **Credit and date.** CGTextures announced the set Aerials0005 as "landscape and aerials by Jonas de Ro" on 17
   September 2012 (https://web.archive.org/web/20121002162137/http://cgtextures.com/news.php).
 
 ## The model weights (not in this repository)

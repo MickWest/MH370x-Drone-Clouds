@@ -31,13 +31,13 @@ search" marks a number of the first search.
 |---|---|---|
 | C1 | The included video is frames 0-1488 of the original video, with the grain and the shake taken out by the published tools of the two other repositories. On the computer that made it, the full path gives the same bytes (x264 core 164 r3108, 21 encoder threads). With 3 encoder threads the frames differ by rounding only: no measured frame moved by more than about 0.13 pixel (0.050 pixel on average, in 187 sampled frames), and the brightness of a pixel differed by about 0.2 of a level on average (of 256). | the full path ([`REPRODUCE.md`](REPRODUCE.md)); `shasum -a 256`; `tools/compare_videos.py` |
 | C2 | The cloud group of the photo is part of the distant cloud layer of the opening zoom: strong in frames 280-416, weak in the wide frames 24, 88, 128 and 144. In the frames tested, nothing else passes the chance level, except one frame (880), which is rejected ([Step 7](#step-7-frame-by-frame)). | `tools/find_match.py --all-frames` |
-| C3 | The cloud group appears not mirrored, with normal polarity (brighter in the photo is bluer in the video). In the 19 best drone images of the first search it is turned by -3.1 to +5.8 degrees; in single frames by up to about 12 degrees. Over frames 280-416 its enlargement grows from about 1.2-1.5 to about 5-5.4, and its place moves smoothly across the photo. | `tools/find_match.py`, which tries all 8 forms |
+| C3 | The cloud group appears not mirrored, with normal polarity (brighter in the photo is bluer in the video). In the 19 best drone images of the first search it is turned by -3.1 to +5.8 degrees; in single frames by up to about 12 degrees. Over frames 280-416 its enlargement grows from about 1.3 to about 5.2 (video pixels for each pixel of the photo's L size), and its place moves smoothly across the photo. | `tools/find_match.py`, which tries all 8 forms; `tools/check_crop.py` (the enlargement) |
 | C4 | The search is blind to the place: it gets the whole upper band of the photo and every tested frame, and nothing tells it where to look. It is not blind to the photo: the photo was chosen because a similarity was noticed by eye. | the inputs of the tool; [`WHAT_FOUND_IT.md`](WHAT_FOUND_IT.md#how-it-started) |
 | C5 | 20 control photos, searched with the same freedom, score far below the photo (first search: at most 3.73 against 26.8). | the scores in [`EXPECTED.md`](EXPECTED.md); with your own control photos, `tools/find_match.py --photo <file> --band textured` |
 | C6 | The search finds views planted from the photo at their true place (first search: 6 of 8). Its misses show its limits: smooth cirrus, and enlargements above about 5. | the records of the first search ([Step 6](#step-6-the-power-check)); this release has no tool that makes planted views |
-| C7 | The large near cumulus of the opening frames do not match the photo with the allowed placements. Their source is open. | `tools/find_match.py` |
+| C7 | The large near cumulus of the opening frames do not match the photo with the allowed placements. A later search found a candidate source for parts of them, a second photo, Aerials0005_5 ([`RESULTS.md`](RESULTS.md#a-second-photo-for-the-near-clouds-a-candidate)); no tool of this release repeats that search. | `tools/find_match.py` (Aerials0022 only) |
 | C8 | Frames 280-416 of the included video match the recolored crop of the photo. The mirrored crop, the inverted crop, the moved placement and the frames after the opening zoom do not. | `tools/check_crop.py` |
-| C9 | The photo existed by 20 October 2010: the Wayback Machine captured the stock site's thumbnail of it then, and the same bytes until 14 February 2014. The thumbnail's pixels are this photo, with the same frame. | [`PROVENANCE.md`](PROVENANCE.md) (by hand: its section "Repeat the checks") |
+| C9 | The photo existed by 20 October 2010: the Wayback Machine captured the stock site's thumbnail of it then, and the same bytes until 14 February 2014. The thumbnail's pixels are this photo, with the same frame. | `tools/check_provenance.py` (records A1 and A3; by hand: [`PROVENANCE.md`](PROVENANCE.md), "Repeat the checks") |
 
 ## The idea in plain words
 
@@ -335,7 +335,8 @@ frames. They differ in how much freedom they had and in their controls, so each 
   control photo put more than 1 drone image near one place (the photo: 13). In the whole-video scan no control photo
   scored above 2.05 in any frame (the photo: 21 frames, all at one place).
 - **A smooth path.** The center of the inliers moves from about photo x 2400 (frames 280-330) to about 2150 (frames
-  380-416), while the enlargement grows from about 1.2-1.5 to about 5-5.4. That is the opening zoom and pan, seen as
+  380-416), while the enlargement grows from about 1.3 to about 5.2 (video pixels for each pixel of the photo's L
+  size; the crop check gives 1.33-5.19). That is the opening zoom and pan, seen as
   one path across one part of the photo.
 - **The turn of a single frame varies more.** In frames 284-412 of the included video, the best placement is turned
   by -2.0 to 11.7 degrees (the largest at frame 308). The 19 best drone images of step 5 were turned by -3.1 to +5.8

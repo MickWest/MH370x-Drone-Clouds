@@ -13,6 +13,13 @@
 # The photo is in the repository (photo/TCom_Aerials0022_XL.jpg, with permission from Textures.com; not under the MIT
 # License: photo/README.md). By the author's decision this workflow still runs the crop check only. The search of the
 # photo (tools/find_match.py) runs on your computer: bash tools/run.sh.
+#
+# A second job, "the dated records", runs tools/check_provenance.py: it fetches each dated record of
+# docs/PROVENANCE.md from the Wayback Machine and Common Crawl and tests its time, digest, SHA-256, text and pixels.
+# The archives sometimes refuse or redirect automated requests ("Temporarily Offline", HTTP 429 or 503, a redirect to
+# another capture). Such a record is NOT REACHED: the job shows it in its table and does not fail for it. A record
+# that the archive serves with other bytes or other content is FAIL, and the job fails. Manual steps for every record:
+# docs/VERIFY.md, "When an automated fetch fails".
 name: check
 
 on:
@@ -68,3 +75,22 @@ jobs:
         with:
           name: crop-check
           path: out/
+
+  records:
+    name: the dated records
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install the two packages that the check needs (numpy and OpenCV, at the versions of requirements.txt)
+        run: grep -E '^(numpy|opencv-python-headless)==' requirements.txt | xargs python -m pip install
+      - name: Fetch and test each record (NOT REACHED does not fail the job; FAIL does)
+        run: python tools/check_provenance.py --not-reached-ok --markdown "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: dated-records
+          path: out/provenance/

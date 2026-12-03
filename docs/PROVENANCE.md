@@ -460,10 +460,18 @@ It does not establish:
 
 ## Repeat the checks
 
-**No tool.** This first release has no tool for these checks. For each record, check four things: the status is 200
-and the answer is not a "Temporarily Offline" page; `Memento-Datetime` is the capture time; the SHA-1 (base 32) of the
-bytes is the archive's digest; and, where this page gives one, the SHA-256 is the listed one. For the pixel check, use
-the included photo, `photo/TCom_Aerials0022_XL.jpg`, as in [The pixel check](#the-pixel-check).
+**The tool.** `python3 tools/check_provenance.py` fetches the records A1, A3, B1-B4, C1, E3, E4, F1, F1b (a second
+capture of the Vimeo page, 11 May 2012) and F2, and tests the four things below, the text, and the pixels of A1, A3,
+E3 and E4 against the included photo; F4 is the screenshot in `figures/`. Its values are in
+[`EXPECTED.md`](EXPECTED.md#the-dated-records). For each record it checks: the status is 200 and the answer is not a
+"Temporarily Offline" page or a redirect; `Memento-Datetime` is the capture time; the SHA-1 (base 32) of the bytes is
+the archive's digest; and, where this page gives one, the SHA-256 is the listed one.
+
+**When an automated fetch fails.** The Wayback Machine refuses or redirects many automated requests ("Temporarily
+Offline", HTTP 429 or 503, or a redirect to another capture), and the web-fetch tools of AI agents often cannot reach
+it, or return a summary in place of the bytes. Such a failure says nothing against a record: the tool reports it as
+NOT REACHED. Try again later, or check by hand in a browser: [`VERIFY.md`](VERIFY.md#when-an-automated-fetch-fails)
+gives, for each record, the page to open, what to read on it, and the index row with its digest.
 
 **By hand.** A browser opens each address below; the index answers are plain text. In a terminal (Mac, Linux, or
 Windows with WSL):
@@ -476,7 +484,9 @@ curl -s "https://web.archive.org/cdx/search/cdx?url=cgtextures.com/thumbnails/te
 curl -s "https://web.archive.org/cdx/search/cdx?url=cgtextures.com/thumbnails/textures/Landscapes/Aerials/Aerials0022_thumblarge.jpg&output=json"
 
 # A1: the bytes as the archive received them on 20 October 2010, and the stored headers
-curl -s -D a1_headers.txt -o a1.jpg "https://web.archive.org/web/20101020160835id_/http://cgtextures.com/thumbnails/textures/skies/Skies0348_thumblarge.jpg"
+# Each download below prints its HTTP status. It must be 200 (206 for B3). A 302 means that the archive sent another
+# capture, and "Temporarily Offline", 429 or 503 that it refused for now: wait and try again (docs/VERIFY.md).
+curl -s -w "%{http_code}\n" -D a1_headers.txt -o a1.jpg "https://web.archive.org/web/20101020160835id_/http://cgtextures.com/thumbnails/textures/skies/Skies0348_thumblarge.jpg"
 shasum -a 256 a1.jpg                       # on Linux: sha256sum a1.jpg
 python3 -c "import base64,hashlib,sys; print(base64.b32encode(hashlib.sha1(open(sys.argv[1],'rb').read()).digest()).decode())" a1.jpg
 grep -i "memento-datetime\|x-archive-orig-date\|x-archive-orig-last-modified\|x-archive-orig-etag" a1_headers.txt
@@ -488,7 +498,7 @@ curl -s "https://web.archive.org/cdx/search/cdx?url=cgtextures.com/textures.php%
 # B3: the item page of 25 May 2013, one record in a Common Crawl file (2,609 bytes, read by byte range).
 # Common Crawl's index server (index.commoncrawl.org) did not answer us on 2 and 3 December 2026, so the command
 # reads the record from the data file directly, at the place that the crawl's index gave earlier.
-curl -s -r 393558828-393561436 -o b3.warc.gz "https://data.commoncrawl.org/crawl-data/CC-MAIN-2013-20/segments/1368705618968/warc/CC-MAIN-20130516120018-00095-ip-10-60-113-184.ec2.internal.warc.gz"
+curl -s -w "%{http_code}\n" -r 393558828-393561436 -o b3.warc.gz "https://data.commoncrawl.org/crawl-data/CC-MAIN-2013-20/segments/1368705618968/warc/CC-MAIN-20130516120018-00095-ip-10-60-113-184.ec2.internal.warc.gz"
 shasum -a 256 b3.warc.gz
 gzip -dc b3.warc.gz | grep -a -o "WARC-Date: [0-9TZ:-]*\|Aerials0022 (Texture: #53163)\|[0-9]\{3,4\}x[0-9]\{3,4\}" | sort -u
 
@@ -498,19 +508,21 @@ curl -s "https://web.archive.org/web/20110901162709id_/http://www.flickr.com:80/
 
 # E3: the index row of the Flaris crop, and its bytes as the archive received them on 12 December 2013
 curl -s "https://web.archive.org/cdx/search/cdx?url=www.flaris.pl/wp-content/uploads/2013/08/IMG_6888__.jpg&output=json"
-curl -s -o e3.jpg "https://web.archive.org/web/20131212224215id_/http://www.flaris.pl/wp-content/uploads/2013/08/IMG_6888__.jpg"
+curl -s -w "%{http_code}\n" -o e3.jpg "https://web.archive.org/web/20131212224215id_/http://www.flaris.pl/wp-content/uploads/2013/08/IMG_6888__.jpg"
 python3 -c "import base64,hashlib,sys; print(base64.b32encode(hashlib.sha1(open(sys.argv[1],'rb').read()).digest()).decode())" e3.jpg
 
 # E4: the index row of the Newsweek thumbnail, and its bytes as the archive received them on 22 June 2013
 curl -s "https://web.archive.org/cdx/search/cdx?url=newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg&output=json"
-curl -s -D e4_headers.txt -o e4.jpg "https://web.archive.org/web/20130622043921id_/http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg"
+curl -s -w "%{http_code}\n" -D e4_headers.txt -o e4.jpg "https://web.archive.org/web/20130622043921id_/http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg"
 python3 -c "import base64,hashlib,sys; print(base64.b32encode(hashlib.sha1(open(sys.argv[1],'rb').read()).digest()).decode())" e4.jpg
 grep -i "memento-datetime\|x-archive-orig-last-modified" e4_headers.txt
 
 # F1 and F2: the Vimeo page of 5 April 2012 and the YouTube page of 22 February 2012, as the archive received them
-curl -s -o f1.html "https://web.archive.org/web/20120405074335id_/http://vimeo.com:80/32132847"
+curl -s -w "%{http_code}\n" -o f1.html "https://web.archive.org/web/20120405074335id_/http://vimeo.com:80/32132847"
+# If F1 gives 302, take its second capture (11 May 2012; digest BWER62HSHFKPRF4DXX54XIVCND5WXDLV), and use f1b.html below:
+#   curl -s -w "%{http_code}\n" -o f1b.html "https://web.archive.org/web/20120511032351id_/http://vimeo.com/32132847"
 grep -o "Uploaded [A-Za-z]* [A-Za-z]* [0-9]*, [0-9]*\|<strong>1920x1080</strong>\|<strong>[0-9.]*MB</strong>" f1.html
-curl -s -o f2.html "https://web.archive.org/web/20120222174302id_/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en"
+curl -s -w "%{http_code}\n" -o f2.html "https://web.archive.org/web/20120222174302id_/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en"
 grep -o 'Uploaded by <a[^>]*>CypressHillVideo</a> on <span[^>]*>[^<]*' f2.html
 python3 -c "import base64,hashlib,sys; [print(f, base64.b32encode(hashlib.sha1(open(f,'rb').read()).digest()).decode()) for f in sys.argv[1:]]" f1.html f2.html
 ```
