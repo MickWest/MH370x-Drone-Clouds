@@ -102,6 +102,22 @@ beside frames of the video) and [`figures/fig2_where_in_photo.png`](../figures/f
 the whole photo, and the recolored crop). Exception 3 of the [`LICENSE`](../LICENSE) covers them as it covers the photo:
 they are not under the MIT License.
 
+## The second photo, Aerials0005_5
+
+The candidate source of pieces of the near clouds ([RESULTS.md](RESULTS.md#a-second-photo-for-the-near-clouds-a-candidate)).
+
+- **In this repository.** [`photo/TCom_Aerials0005_5_XL.jpg`](../photo/TCom_Aerials0005_5_XL.jpg): Textures.com, set
+  Aerials0005 (https://www.textures.com/download/aerials-0005/78237), photo 5, XL size, 5432 x 3424 pixels, 7,987,319
+  bytes, SHA-256 `f2050eec07c201ded0d8961b10047bf376ded96729b84b4401ca836722e6f10e`, downloaded on 2 December 2026 and
+  not changed. It is included with permission from Textures.com and is not under the MIT License
+  ([`photo/README.md`](../photo/README.md), [Rights](#rights-the-photos-license-and-the-permission)).
+- **The panorama of the same scene (not in this repository).** Textures.com Aerials0018_6, 3XL size:
+  `TCom_Aerials0018_6_3XL.jpg`, 16408 x 1877 pixels, 13,518,298 bytes, SHA-256
+  `ee3414da7f547dd65e9b5f11fa2c94c8d83db06ff36d63c5e6572cd247972232`, downloaded on 2 December 2026. Photos 1-5 and 7 of
+  the set Aerials0005 fit into it, each with one map.
+- **Credit and date.** CGTextures announced the set Aerials0005 as "landscape and aerials by Jonas De Ro" on 17
+  September 2012 (https://web.archive.org/web/20121002162137/http://cgtextures.com/news.php).
+
 ## The model weights (not in this repository)
 
 | What | Value |
@@ -201,10 +217,11 @@ copies none of them. This repository holds no copy of the files of E1 to E4. E1 
 ## Rights: the photo's license and the permission
 
 **In short.** The license of Textures.com does not allow anyone to share its photos, and we found no clause about
-thumbnails, crops or quotation in a report. Textures.com gave this repository permission to include the XL file of
-Aerials0022 ([`photo/README.md`](../photo/README.md)). The photo, the crop and the figures that show pixels of it are not
-under the MIT License: the Textures.com Terms of Use cover them ([`LICENSE`](../LICENSE), exception 3). The permission
-covers this photo only, not the other photos of the site. This is not legal advice.
+thumbnails, crops or quotation in a report. Textures.com gave this repository permission to include the XL files of
+Aerials0022 and Aerials0005_5 ([`photo/README.md`](../photo/README.md)). The photos, the crop and the figures that show
+pixels of them are not under the MIT License: the Textures.com Terms of Use cover them ([`LICENSE`](../LICENSE),
+exception 3). The permission covers these two photos only, not the other photos of the site (not the panorama
+Aerials0018_6, nor the control photos). This is not legal advice.
 
 We read these on 2 December 2026: the Terms of Service "Rev3-22", a PDF made on 22 October 2026
 (https://www.textures.com/static/terms/TexturesCom%20-%20Terms%20of%20Service%20Rev3-22.pdf); the terms-of-use page

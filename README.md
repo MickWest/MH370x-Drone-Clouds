@@ -54,6 +54,10 @@ A fixed rule chose the three frames ([docs/RESULTS.md](docs/RESULTS.md#see-the-m
 - **Online in 2010.** The Wayback Machine, a public web archive, captured the stock site's own small preview of the
   photo on **20 October 2010**, under an older name, Skies0348. It captured the same file again, byte for byte, under
   the name Aerials0022 on 14 February 2014. The first capture is about 3 years and 4 months before MH370 took off.
+- **A second photo for the near clouds: a candidate.** A larger search, of 60 full-size photos on 3 December 2026,
+  found pieces of the large near clouds of the opening in a second stock photo, **Textures.com Aerials0005_5**. This
+  match is weaker than the first, and only one of its three pieces passed every check
+  ([below](#a-second-photo-the-near-clouds-a-candidate)).
 
 The numbers on this page come from the search that found the match, on 2 December 2026. The tools of this repository
 repeat the search on single frames of the included video; their own numbers are in
@@ -70,8 +74,9 @@ the picture is not a recording of the sky on the day of the flight.
 **It does not show:**
 
 - Who made the video, or which program put the photo into it.
-- Where the large near clouds below the matched group come from. They do not match this photo, and no source for them
-  is known yet.
+- Where all of the large near clouds below the matched group come from. They do not match this photo. Pieces of them
+  match a second stock photo, Aerials0005_5, but that match is a candidate
+  ([below](#a-second-photo-the-near-clouds-a-candidate)), and the rest of them has no known source.
 - That the whole background is this photo. No other match was found in the searched frames, but the search can miss
   thin, smooth cloud and very large enlargements, so "nothing found" is not "nothing there".
 - Anything after frame 1488. The search covers frames 0-1488: the first 62 seconds of the video's 137 seconds.
@@ -81,8 +86,9 @@ the picture is not a recording of the sky on the day of the flight.
 
 *Frame 288 of the drone video pulled apart into its parts: the grain matches the Add Grain effect and the camera shake
 is the `wiggle()` command of After Effects (shown in the two other repositories), part of the distant cloud layer is
-the stock photo Aerials0022 (this repository), the source of the large near clouds is open, and the airliner and the
-other objects are not covered here.*
+the stock photo Aerials0022 (this repository), the source of the large near clouds was open when the figure was made
+(pieces of them now match a second photo, a candidate: [below](#a-second-photo-the-near-clouds-a-candidate)), and the
+airliner and the other objects are not covered here.*
 
 ## How it was found
 
@@ -118,6 +124,98 @@ missed, and which parts of the successful search matter.
 
 **In the video:** part of the distant cloud layer, above and behind the large near clouds of the opening zoom. The
 figure outlines the matched region on a panorama of the opening, made from frames with the grain taken out.
+
+## A second photo: the near clouds (a candidate)
+
+Added on 3 December 2026. **Status: a candidate.** One of its three pieces passed every check; the other two are open.
+No person has checked it. The tools of this repository do not repeat this search yet. The photo is in this repository,
+with permission from Textures.com ([`photo/README.md`](photo/README.md)).
+
+**The search.** A second blind search used full-size photos: 39 aerial photos from 10 Textures.com sets, the 20
+control photos, and Aerials0022 as a known match. It compared 344 images of the video's background (every 8th frame
+from 0 to 1488, and windows of the background panoramas) with every place in each photo, at 5 sizes, with each photo
+as it is, mirrored and inverted. Each photo was searched alone, with the same code and the same freedom. Ten test views,
+made from 5 other photos and hidden in real frames, showed what the search can find: it found 7 of the 10, and it missed
+the two views that were enlarged 9 times and one smooth view. The scores of this search are not on the same scale as
+the 26.8 of the first search: the photo sizes and the settings differ.
+
+**What it found.**
+
+- Aerials0022 came out again: best score 20.94, with 81 images of the video at a score of 2 or more, all on the distant
+  layer.
+- **Aerials0005_5** (from the set Aerials0005) got a best score of **14.19**, with **33** images at a score of 2 or
+  more. A panorama of the same stock site, **Aerials0018_6**, shows the same scene (Aerials0005_5 fits into it with one
+  map to within 2 pixels). It got 10.22, with 34 images, at the same place in the scene.
+- The other 57 photos, the 20 control photos among them, got at most **2.32**, and at most **1** image at a score of 2.
+- Every match of Aerials0005_5 is in the opening (frames 48-450), in the lower part of the picture: the large near
+  clouds, below the distant layer that Aerials0022 matches. In the zoom, the two photos explain different bands of the
+  same frames. No photo matched the middle or the end of the searched frames.
+
+![The 60 photos of the second search: best score against the number of drone images at a score of 2 or more](figures/fig9_near_scores.png)
+
+*Each photo of the second search is one point. Blue: Aerials0022, the known match. Orange: Aerials0005_5 and the
+panorama Aerials0018_6, one scene in two files. Gray: the other 37 aerial photos and the 20 control photos, all at a best
+score of 2.32 or less and at most 1 image.*
+
+**Three pieces, three verdicts.** The matches form three groups at nearby places in the photo: the wide view (frames
+48-304), the early zoom (frames 288-344) and the late zoom (frames 352-450). Each group was tested again in four ways: a
+new local fit against controls; a search for the same patch of the video at every place in all 60 photos; a second
+matcher (SuperPoint + LightGlue); and the frames before and after.
+
+- The **wide-view piece** passed all four tests.
+- The two **zoom pieces** passed the local fit and the next frames, but not all of the other tests. In the search of all
+  60 photos, some of their smallest patches matched other photos as well or better. The second matcher found the
+  early-zoom piece in 6 of 13 images, one short of the rule that was set before the test.
+- A separate agent, asked to refute the result, could not. It also measured how much one small patch is worth alone:
+  little. Among a few thousand to tens of thousands of similar cloud photos, one patch would probably find a better
+  look-alike somewhere (an estimate from 57 photos). The strength of the result is that 12 to 22 images of the video
+  agree on one place in one photo, where no other photo had more than 1.
+
+![The three pieces in the photo Aerials0005_5, and the same pieces outlined in frame 336 of the video](figures/fig8_near_where.png)
+
+*Top: where the three pieces are in Aerials0005_5. Bottom: frame 336 of the video, with each piece outlined where its
+own measured placement puts it, and the distant layer (Aerials0022) in blue. Dashed: the best single flat placement
+of the whole photo for all three pieces; it misses their measured places. Each outline passed the per-frame check, but
+only the early-zoom piece is inside the frames where the search found it; no frame is inside those of all three.*
+
+![Three frames of the video beside Aerials0005_5 placed by the measured map of each piece](figures/fig7_near_frames.png)
+
+*Left: frames of the video with the grain removed. Right: the photo, placed by the measured map of one piece and drawn in
+the colors of the video. The map is checked inside the outline only. Read the verdict of each piece beside it: only the
+wide-view piece passed every check.*
+
+**Not one placement.** The three pieces do not fit one flat placement of the photo. In the video they sit closer
+together than in the photo (about 0.3-0.6 of its spacing, mostly up and down, in the same order), and at different
+enlargements (in frame 336: 1.60, 1.34 and 1.40 video pixels per photo
+pixel). The best single flat placement misses their measured places by 79 video pixels in that frame. One photo placed
+whole cannot do this; pieces cut from it and placed as separate layers can. This rests on placements measured frame by
+frame, each of which passed the per-frame check. The search itself found the early-zoom and late-zoom pieces in frames
+that do not overlap, so no frame is inside the found frames of all three, and in frame 336 two of the three placements
+passed the per-frame check only. The pieces also grow against the distant layer: in frames 48-176, inside the frames
+where the search found the wide-view piece, the distant layer changes its size by 1 % and the wide-view piece grows by
+11 % (from frame 0: 17.5 %). A camera zoom enlarges every layer alike, so this is not a zoom; a camera that moves toward
+the near clouds, or an animation of the near layer, can give it. The data do not tell those two apart.
+
+![The enlargement of each cloud region, frame by frame, and of each piece divided by that of the distant layer](figures/fig10_near_motion.png)
+
+*Top: the measured enlargement of the distant layer (Aerials0022) and of the three pieces of Aerials0005_5, frame by
+frame. Bottom: each piece divided by the distant layer. A camera zoom would keep the bottom panel flat. Thick lines: the
+frames where the search found each piece; thin, light lines: placements outside them, which passed the per-frame check
+only. The level of a bottom line depends on the pixel sizes of the two photos; only its change over time has meaning.*
+
+**Date.** The stock site, then CGTextures, announced the set Aerials0005 as "landscape and aerials by Jonas De Ro" on
+17 September 2012 (the news page, as the Wayback Machine captured it on 2 October 2012:
+https://web.archive.org/web/20121002162137/http://cgtextures.com/news.php). That is the photographer credited for
+Aerials0022. We have not yet looked for an archived copy of photo 5 itself from before March 2014.
+
+**The photo.** Textures.com, set Aerials0005 (https://www.textures.com/download/aerials-0005/78237), photo 5, XL size,
+5432 x 3424 pixels: [`photo/TCom_Aerials0005_5_XL.jpg`](photo/TCom_Aerials0005_5_XL.jpg), included with permission
+from Textures.com and not under the MIT License ([`photo/README.md`](photo/README.md),
+[docs/SOURCES.md](docs/SOURCES.md#the-second-photo-aerials0005_5)).
+
+**Not done yet:** a tool here that repeats this search and makes these figures (they were made with the tools of the
+private case and are not yet repeatable from this repository), a dated copy of photo 5, a larger set of control photos,
+and a person's check. More numbers: [docs/RESULTS.md](docs/RESULTS.md#a-second-photo-for-the-near-clouds-a-candidate).
 
 ## The photo's history before MH370
 
@@ -158,6 +256,9 @@ itself), the links to the archived copies, and how to check them yourself: [docs
   2943: [`photo/TCom_Aerials0022_XL.jpg`](photo/TCom_Aerials0022_XL.jpg). It is included with permission from
   Textures.com. It is **not** under this repository's MIT License: the Textures.com Terms of Use cover it
   ([photo/README.md](photo/README.md)).
+- **The second photo**, Textures.com Aerials0005_5 (https://www.textures.com/download/aerials-0005/78237, photo 5),
+  size XL, 5432 x 3424: [`photo/TCom_Aerials0005_5_XL.jpg`](photo/TCom_Aerials0005_5_XL.jpg), the candidate source of
+  the near clouds. It is included with permission from Textures.com, on the same terms as Aerials0022.
 - **The 20 control photos**: aerial cloud photos from one flight on 25 January 2012. They are not included; their
   scores are.
 - **The weights of SuperPoint + LightGlue**, the two trained neural networks of the search, from Hugging Face at a
@@ -186,7 +287,8 @@ You do not need to run anything to follow the result. To check it:
 - **The figures and diagrams.** `python3 tools/make_figures.py` draws figures 1-6, and `python3 tools/make_diagrams.py`
   draws the two diagrams, from the included photo and video and the files in `data/`. On our computer both gave the
   same files, byte for byte. `python3 tools/make_match_video.py` measures the placement of the photo in every frame
-  from 232 to 447 and makes the match video.
+  from 232 to 447 and makes the match video. Figures 7-10 (the second photo) are not yet made by a tool of this
+  repository.
 - What you need, the steps, the times and the files of this repository: [docs/REPRODUCE.md](docs/REPRODUCE.md). Our
   numbers to compare with yours: [docs/EXPECTED.md](docs/EXPECTED.md).
 
@@ -202,7 +304,7 @@ report what fails ([CONTRIBUTING.md](CONTRIBUTING.md)).
 | [docs/PROVENANCE.md](docs/PROVENANCE.md) | Every dated record of the photo before MH370, with links to the archived copies and how to check them |
 | [docs/METHOD.md](docs/METHOD.md) | The search step by step, the claims one by one, and the weak points |
 | [docs/SOURCES.md](docs/SOURCES.md) | Every input, where to get it, its SHA-256, and what is not included and why |
-| [photo/README.md](photo/README.md) | The included stock photo and its license (Textures.com, not MIT) |
+| [photo/README.md](photo/README.md) | The two included stock photos and their license (Textures.com, not MIT) |
 | [docs/REPRODUCE.md](docs/REPRODUCE.md) | How to repeat the work: from the included video, or from the original video through the two other repositories |
 | [docs/EXPECTED.md](docs/EXPECTED.md) | Our numbers for each step, to compare with yours |
 | [docs/GLOSSARY.md](docs/GLOSSARY.md) | The words that these pages use, in plain language |
@@ -227,8 +329,9 @@ thread ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 MIT for the code, documents, figures and data made for this repository, with the exceptions in [LICENSE](LICENSE). The
 included video belongs to its maker and to the owners of the material in it; it is included as fair use for
-scholarship and research, so that anyone can repeat the analysis on the exact file. **The photo
-[`photo/TCom_Aerials0022_XL.jpg`](photo/TCom_Aerials0022_XL.jpg), and every crop, figure panel and video frame that
-shows pixels of it, are not under the MIT License.** The photo is the property of Textures.com, is licensed under the
-Textures.com Terms of Use (https://www.textures.com/about/terms-of-use), and is included with permission from
+scholarship and research, so that anyone can repeat the analysis on the exact file. **The photos
+[`photo/TCom_Aerials0022_XL.jpg`](photo/TCom_Aerials0022_XL.jpg) and
+[`photo/TCom_Aerials0005_5_XL.jpg`](photo/TCom_Aerials0005_5_XL.jpg), and every crop, figure panel and video frame that
+shows pixels of them, are not under the MIT License.** The photos are the property of Textures.com, are licensed under
+the Textures.com Terms of Use (https://www.textures.com/about/terms-of-use), and are included with permission from
 Textures.com ([photo/README.md](photo/README.md)). The control photos and the weights are not in this repository.

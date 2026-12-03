@@ -31,18 +31,22 @@ EXCEPTIONS (not covered by the MIT License)
 
 2. Frames, parts of frames and material measured from frames of that video, where they appear in figures, diagrams,
    videos, tables or data files (for example figures/fig1_frames_and_photo.png, figures/fig3_context.png,
-   figures/diagram1_blind_search.png, figures/diagram2_layers.png and the files data/diagram_*). They are included as
+   figures/fig7_near_frames.png, figures/fig8_near_where.png, figures/diagram1_blind_search.png,
+   figures/diagram2_layers.png and the files data/diagram_*). Frames of the grain-removed video that is not included
+   appear in figures/fig7_near_frames.png and figures/fig8_near_where.png on the same terms. They are included as
    fair use on the same terms as the video; the rest of each figure is covered by the MIT License.
 
-3. The stock photo Textures.com Aerials0022, photo/TCom_Aerials0022_XL.jpg, and every file or part of a file that
-   shows pixels of it: the crop data/aerials0022_crop.png, and the figure panels and video frames that show the photo
-   or a part of it (for example figures/fig1_frames_and_photo.png, figures/fig2_where_in_photo.png,
-   figures/diagram1_blind_search.png and figures/diagram2_layers.png). The photo is
-   the property of Textures.com and is licensed under the Textures.com Terms of Use
-   (https://www.textures.com/about/terms-of-use). It is included with permission from Textures.com, so that anyone
-   can check the match against the exact file. The MIT License does not apply to it or to any part of it, and this
-   repository grants no rights in it. For any other use, get the photo and its license from Textures.com
-   (https://www.textures.com/download/aerials-0022/53163). See photo/README.md.
+3. The stock photos Textures.com Aerials0022, photo/TCom_Aerials0022_XL.jpg, and Textures.com Aerials0005_5,
+   photo/TCom_Aerials0005_5_XL.jpg, and every file or part of a file that shows pixels of them: the crop
+   data/aerials0022_crop.png, and the figure panels and video frames that show a photo or a part of it (for example
+   figures/fig1_frames_and_photo.png, figures/fig2_where_in_photo.png, figures/fig7_near_frames.png,
+   figures/fig8_near_where.png, figures/diagram1_blind_search.png and figures/diagram2_layers.png). The photos are
+   the property of Textures.com and are licensed under the Textures.com Terms of Use
+   (https://www.textures.com/about/terms-of-use). They are included with permission from Textures.com, so that anyone
+   can check the matches against the exact files. The MIT License does not apply to them or to any part of them, and
+   this repository grants no rights in them. For any other use, get the photos and their license from Textures.com
+   (https://www.textures.com/download/aerials-0022/53163 and https://www.textures.com/download/aerials-0005/78237). See
+   photo/README.md.
 
 4. Material that is not included. The test views that the tools make from the photo ("planted views"), the 20 control
    photos and the weights of SuperPoint + LightGlue are not in this repository, and this license gives no rights in

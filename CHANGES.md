@@ -3,6 +3,23 @@
 Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
 [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
 
+## 2026-12-03: a second photo for the near clouds (a candidate)
+
+**Added.** A second blind search, of 60 full-size photos, found pieces of the large near clouds of the opening in a
+second stock photo, Textures.com Aerials0005_5 (best score 14.19, 33 images; the other 57 photos at most 2.32 and 1
+image). Of its three pieces, one passed four further tests and two are open. The README, [`docs/RESULTS.md`](docs/RESULTS.md#a-second-photo-for-the-near-clouds-a-candidate)
+and [`docs/SOURCES.md`](docs/SOURCES.md#the-second-photo-aerials0005_5) describe it. Before, the README said that no
+source for the near clouds was known. The layer figure (`figures/diagram2_layers.png`) was made before this search; its
+caption now says so.
+
+**Added.** The photo itself, `photo/TCom_Aerials0005_5_XL.jpg`, with permission from Textures.com, on the terms of
+Aerials0022 (not under the MIT License; `LICENSE`, exception 3; `photo/README.md`). Four figures:
+`figures/fig7_near_frames.png`, `fig8_near_where.png`, `fig9_near_scores.png` and `fig10_near_motion.png`. They were
+made with the tools of the private case, from its measured placements; no tool of this repository makes them yet.
+
+**Not yet done.** A tool here that repeats this search and makes figures 7-10; a dated copy of photo 5 from before
+March 2014; a larger set of control photos; a person's check.
+
 ## 2026-12-03: all control photos searched; first runs of the workflow
 
 **Added.** [`docs/EXPECTED.md`](docs/EXPECTED.md#the-control-photos) now gives the score of all 20 control photos

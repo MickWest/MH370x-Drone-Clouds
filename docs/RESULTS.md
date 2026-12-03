@@ -278,11 +278,102 @@ and planted views; the dating of the photo's archived copies; and tools that let
 earlier public report that names this photo as a source of the drone video, but we have not searched for one in a
 systematic way.
 
+## A second photo for the near clouds (a candidate)
+
+Added on 3 December 2026. Status: a candidate. No person has checked it, and the tools of this repository do not repeat
+it yet.
+
+**The search.** 60 photos at full size: 39 aerial photos from 10 Textures.com sets (Aerials0003, 0004, 0005, 0018,
+0019, 0020, 0028, 0093, 0098, 0123; widths 4,368-16,408 pixels), the 20 control photos, and Aerials0022 (XL, 4500 x
+2943) as a known match. 344 images of the video's background: every 8th frame from 0 to 1488 (187), windows of the
+background mosaics and the earlier search's images (93), and windows of 10 background panoramas (64). The method is the
+one that found Aerials0022 without learned features (RootSIFT points, one local affine placement for each pair of
+patches, the fine-detail check), run on the whole of each photo at 5 sizes, in 4 forms (as it is, mirrored, inverted,
+both). The score is defined as in the first search, but the photo sizes and the settings differ, so the scores are not
+on the same scale as 26.8.
+
+**The power check.** 10 test views from 5 other photos, hidden in the near-cloud rows of real frames, enlarged 0.3, 1,
+3, 6 or 9 times, blurred and stretched. Found: 7 of 10. Missed: both views enlarged 9 times, and one smooth view
+enlarged 3 times. The best wrong placement of any test view scored 0.39 or less.
+
+**Scores.**
+
+| Photo | Best score | Images at score 2 or more | Largest group on one place |
+|---|---:|---:|---:|
+| Aerials0022 (the known match) | 20.94 | 81 | 57 |
+| **Aerials0005_5** | **14.19** | **33** | 11 |
+| **Aerials0018_6** (a panorama of the same scene) | **10.22** | **34** | 20 |
+| The other 57 photos (20 control photos among them) | 0.48-2.32 | 0-1 | 0-1 |
+
+Aerials0005_5 fits into the panorama Aerials0018_6 with one map, to within 2 pixels, so the two count as one source. The
+two were searched apart, and their matches fall at one place in the scene: on the 19 images that both match, the two
+places are a median of 18 panorama pixels apart.
+
+**Where in the video.** Every match is in the opening, frames 48-450, in the lower part of the picture: the large near
+clouds. In the zoom, Aerials0005_5 explains the rows 400-640 of the frames, and Aerials0022 the rows 80-320 of the same
+frames. No photo matched frames 475-1488.
+
+**Three pieces.** The matches form three groups at nearby places in the photo. Each was tested again in four ways:
+(a) a new local fit, against fits that start elsewhere; (b) a search for the same patch of the video at every place, in
+5 shapes, in all 60 photos and in the rest of Aerials0005_5; (c) a second matcher, SuperPoint + LightGlue; (d) the
+placement carried into the frames before and after.
+
+| Piece | Frames | Best score | Images | (a) | (b) | (c) | (d) | Verdict |
+|---|---|---:|---:|---|---|---|---|---|
+| Wide view | 48-304 | 6.14 | 22 | pass | first of 61 photos for 10 of 12 patches | 4 of 8 images | pass | **match** |
+| Early zoom | 288-344 | 10.22 | 13 | pass (12 of 13) | 11 of 13 patches; widened patches 1 of 8 | 6 of 13 (rule: 7) | pass (94 of 96) | open |
+| Late zoom | 352-450 | 14.19 | 12 | pass (12 of 12) | 4 of 8 patches clear, 2 weak, the 2 smallest fail | 9 of 12 | pass (40 of 40) | open |
+
+**A skeptic.** A separate agent, asked to refute the result, could not. Its limits:
+
+- One patch alone is weak. For a single patch, a library of about 4,300 (wide view) to 70,000 (late zoom) similar photos
+  would give an even chance that some photo looks more alike. This is an estimate from the scores of 57 photos. The
+  strength is the agreement of 12 to 22 images on one place in one photo, where no other photo reached 2 images.
+- The three pieces do not fit one flat placement of the photo. With the map of one piece, the others land far from
+  their measured places: in the video the pieces sit at about 0.3-0.6 of the photo's spacing, mostly closer up and down,
+  in the same order. They also have different enlargements (in frame 336: 1.60, 1.34 and 1.40 video pixels per photo
+  pixel). In the frames that hold all three, the best single flat placement (one perspective map, fitted by
+  least squares) misses their measured places by 22-94 video pixels (median 44; 79 in frame 336). When one such
+  placement was registered on all pieces together in 56 frames, it passed the check for every piece in none; some of
+  those fits stopped early, so this does not exclude every single placement. One photo placed whole cannot give this;
+  pieces cut from it and placed as separate layers can. These placements were measured frame by frame, and each passed
+  the per-frame check. But the frames that show all three pieces (197-340) lie before the frames where the search found
+  the late-zoom piece (352-450), and the found frames of the early-zoom and late-zoom pieces do not overlap.
+- The pieces also grow against the distant layer. In frames 0-176 the distant layer keeps its size (0.626 to 0.625
+  video pixels per photo pixel) while the wide-view piece grows by 17.5 %. Inside the frames where the search found
+  the wide-view piece, frames 48-176, the distant layer changes by 1 % and the wide-view piece grows by 11 % (medians of
+  the first and last 8 frames). Over frames 266-438 the late-zoom piece
+  grows 5.80 times and the distant layer 5.44 times. A camera zoom enlarges every layer alike, so this is not a zoom. A
+  camera that moves toward the near clouds, or an animation of the near layer, can give it; the data do not tell them
+  apart.
+- The search misses enlargements of about 9 times and a 50/50 blend of two photos, so "no match" in the middle and the
+  end of the frames is weak.
+
+**Figures.** The README shows them: the 60 scores
+([`fig9_near_scores.png`](../figures/fig9_near_scores.png)), where the pieces are in the photo and in frame 336
+([`fig8_near_where.png`](../figures/fig8_near_where.png)), three frames beside the placed photo
+([`fig7_near_frames.png`](../figures/fig7_near_frames.png)), and the enlargement of each region frame by frame
+([`fig10_near_motion.png`](../figures/fig10_near_motion.png)). Every placement in them is a measured map that passed
+the check of the published tool (band-passed NCC at least 0.20, and at least 0.10 above the placement moved in 8
+directions), measured on each frame of the grain-removed video. Outside the frames where the search found a piece, its
+placements passed this per-frame check only, not the four further tests; figures 8 and 10 mark which are which. The
+frames of figures 7 and 8 are chosen by a rule that the figures state. The figures were made with the tools of the
+private case; no tool of this repository makes them yet.
+
+**Date.** CGTextures announced the set Aerials0005 as "landscape and aerials by Jonas De Ro" on 17 September 2012
+(https://web.archive.org/web/20121002162137/http://cgtextures.com/news.php, captured 2 October 2012). We have not yet
+looked for an archived copy of photo 5 itself.
+
+**The photo** is in this repository with permission from Textures.com, not under the MIT License:
+[`photo/TCom_Aerials0005_5_XL.jpg`](../photo/TCom_Aerials0005_5_XL.jpg) ([`photo/README.md`](../photo/README.md)).
+
 ## What is still open
 
 - **The near clouds below the matched group.** The large, bright cumulus near the camera in the opening zoom do not
-  match Aerials0022, and no source for them has been found. A search of 39 other full-size Textures.com photos is
-  planned and not done.
+  match Aerials0022. Pieces of them match a second photo, Aerials0005_5: one piece passed every check, two are open
+  ([above](#a-second-photo-for-the-near-clouds-a-candidate)). Still to do: a tool here that repeats that search, a
+  dated copy of photo 5 from before March 2014, many more control photos of cumulus seen from above, and a source for
+  the rest of the near clouds.
 - **The rest of the background.** In the middle and at the end of frames 0-1488, nothing passed the chance level, and
   no source for those clouds is known. The search can miss smooth cirrus and enlargements above about 5.
 - **Frames 1489-3281.** No search here covers them.

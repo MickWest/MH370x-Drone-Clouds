@@ -13,9 +13,10 @@ scratch/
 models/
 .cache/
 *.safetensors
-# The stock photo photo/TCom_Aerials0022_XL.jpg is included with permission from Textures.com (photo/README.md;
-# LICENSE, exception 3), and so is the recolored crop data/aerials0022_crop.png. Never commit any other copy or size of
-# the photo, a part of it, a control photo, or test views (planted views) made from the photo.
+# The stock photos photo/TCom_Aerials0022_XL.jpg and photo/TCom_Aerials0005_5_XL.jpg are included with permission from
+# Textures.com (photo/README.md; LICENSE, exception 3), and so is the recolored crop data/aerials0022_crop.png. Never
+# commit any other copy or size of the photos, a part of them, the panorama Aerials0018_6, a control photo, or test
+# views (planted views) made from a photo.
 photo/*
 controls/
 TCom_*
@@ -28,6 +29,7 @@ TCom_*
 IMG_*.jpg
 IMG_*.JPG
 !photo/TCom_Aerials0022_XL.jpg
+!photo/TCom_Aerials0005_5_XL.jpg
 !photo/README.md
 # Videos: only the included video.
 *.mp4
