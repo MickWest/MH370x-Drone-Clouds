@@ -33,6 +33,15 @@ it. **Who did the work:** Claude (Anthropic's AI), directed by the author
 photo region is warped by the placement that the search fitted, and recolored with the video's false-color palette.
 A fixed rule chose the three frames ([docs/RESULTS.md](docs/RESULTS.md#see-the-match)).*
 
+https://github.com/user-attachments/assets/7c6987a5-bb63-40cf-839b-febb17d3c155
+
+*The match, frame by frame: frames 232-447 of the drone video (9.7 to 18.6 seconds), with the grain and the shake
+removed, beside the stock photo Aerials0022. The tool measured the placement of the photo in each frame from the
+pixels; no placement is drawn by hand. The photo is recolored with the video's palette and shown only inside its
+matched cloud group. Frames 233 and 236 have no placement that passes the check, so they show the video only. From
+about frame 360 a near cloud, which is not in the photo, rises into the lower part of the cloud group. Small orbs near
+the airliner are not masked, so the photo covers them. The tool: `tools/make_match_video.py`.*
+
 ## The results in brief
 
 - **Found by a blind search: first of 21 photos.** The search had no hint of where to look. Aerials0022 got a best
