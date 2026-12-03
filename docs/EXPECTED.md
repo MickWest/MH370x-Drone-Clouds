@@ -387,9 +387,25 @@ In the whole-video scan above, 8 of the control photos were searched in the same
 | IMG_1827 | 0.65 |
 | IMG_1841 | 0.43 |
 
-The control photos are not included, so the tools of this repository cannot search them for you. Before this release,
-`tools/find_match.py` searched 4 of them (3 December 2026): IMG_1827 0.69, IMG_1828 1.26, IMG_1829 0.82 and IMG_1830
-0.76, none with a consensus. The other 16 were not searched with this tool before the release.
+The control photos are not included, so the tools of this repository cannot search them for you. On 3 December 2026
+`tools/find_match.py` searched all 20 of them with the command of
+[`REPRODUCE.md`](REPRODUCE.md) (`--band textured --all-frames`: the 760 rows with the most texture, 187 frames). The
+copies were 2808 x 1872 px; the tool turns a portrait photo to landscape. Each search took 270-322 s. Best score of
+each photo:
+
+| Control photo | Best score | Control photo | Best score | Control photo | Best score | Control photo | Best score |
+|---|---:|---|---:|---|---:|---|---:|
+| IMG_1827 | 0.69 | IMG_1828 | 1.26 | IMG_1829 | 0.82 | IMG_1830 | 0.76 |
+| IMG_1831 | 0.90 | IMG_1832 | 0.33 | IMG_1833 | 0.75 | IMG_1834 | 1.44 |
+| IMG_1837 | 1.53 | IMG_1839 | 0.89 | IMG_1840 | 2.03 | IMG_1841 | 1.42 |
+| IMG_1842 | 1.35 | IMG_1843 | 0.98 | IMG_1844 | 1.50 | IMG_1845 | 1.15 |
+| IMG_1845a | 1.63 | IMG_1853 | 1.36 | IMG_1854 | 1.27 | IMG_1855 | 1.05 |
+
+The largest is 2.03 (IMG_1840, frame 912). It is the only frame of the 20 searches with a score of 2 or more, so its
+consensus is 1; the other 19 photos have a consensus of 0. The photo, searched over the same 187 frames with its own
+band: 21.84, consensus 18 (table above). These scores come from this repository's tool, not from the first search in
+the table above it. For the same control photo the two differ by up to 2.2 (IMG_1844: 3.73 in the first search, 1.50
+here); we did not look for the cause.
 
 ### The planted views
 

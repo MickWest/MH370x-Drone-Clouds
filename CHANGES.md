@@ -3,6 +3,15 @@
 Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
 [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
 
+## 2026-12-03: all control photos searched; first runs of the workflow
+
+**Added.** [`docs/EXPECTED.md`](docs/EXPECTED.md#the-control-photos) now gives the score of all 20 control photos
+with `tools/find_match.py`. Before, it gave 4. The largest is 2.03, against 21.84 for the photo.
+
+**Done.** GitHub's first two runs of the workflow `check` passed: the run for commit `6ecf86c` in 8 min 16 s, and the
+run for commit `7e53184` in 5 min 6 s. The first run downloaded the weights at the fixed revision, and the second took
+them from GitHub's cache. In both runs the tool checked the SHA-256 value of each file.
+
 ## 2026-12-03: correction after publication
 
 **Corrected.** The README and the summary table of [`docs/PROVENANCE.md`](docs/PROVENANCE.md#in-short) said that the
