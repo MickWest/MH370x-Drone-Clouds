@@ -244,8 +244,11 @@ number, 53163.
   - **The match.** In the YouTube copy the shot is frames 330-374. Eleven of its frames each match the photo with 88
     to 96 point pairs, against 4 or 5 for the photo mirrored. Inside the box of the cloud group, the band-passed
     correlation between the frame and the placed photo is 0.84 to 0.85, against at most 0.13 with the placement moved
-    by 60 pixels. A scan of every second frame of the music video against 60 other cloud photos found no other photo:
-    outside the title graphics, none reached more than 22 point pairs with a 3-to-1 preference for one orientation.
+    by 60 pixels. The Vimeo file (1920 x 1080, 23.976 frames a second, not included) gives more: its shot is frames
+    344-390 (14.4 to 16.3 seconds), each frame matches with 106 to 222 point pairs against 4 to 6 mirrored, and the
+    correlation in the box is 0.84 to 0.90. A scan of every second frame of the YouTube copy against 60 other cloud
+    photos found no other photo: outside the title graphics, none reached more than 22 point pairs with a 3-to-1
+    preference for one orientation.
   - **What the dates rest on.** These are the platforms' own dates, kept on archived pages. No archived copy of the
     shot's pixels from before 2014 was found: the Wayback Machine kept the 2012 Vimeo thumbnail, but it shows a
     different shot. YouTube gives an uploader no way to replace the video file of an upload, so the pixels of the

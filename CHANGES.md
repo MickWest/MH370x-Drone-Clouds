@@ -13,6 +13,10 @@ timeline (figure 6 and `data/figure_inputs.json`; figures 1-5 came out byte for 
 [`docs/PROVENANCE.md`](docs/PROVENANCE.md#a-third-use-outside-the-site-a-music-video-2011-2012) (rows F1-F3) describe
 it. These dates are the platforms' records, not archived pixels of the shot.
 
+**Added, later the same day.** The numbers of the Vimeo file of the music video, which gives a stronger match than the
+YouTube copy (106-222 point pairs a frame, against 88-96), and the file's own creation time (14 November 2011). The
+file is not included.
+
 **Corrected.** The README and `docs/PROVENANCE.md` called the Newsweek Polska thumbnail of June 2013 "the first dated
 copy" of the cloud group outside the stock site. It is the first copy in archived pixels; the music video is an earlier
 dated use, dated by the platforms' records.
