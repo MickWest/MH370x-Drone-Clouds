@@ -3,6 +3,20 @@
 Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
 [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
 
+## 2026-12-03: the photo in a music video of 2011-2012
+
+**Added.** An X user found the photo, with the cloud group that the drone video uses, as the background of a
+skydiving shot in the music video "Roll It, Light It" by Cypress Hill and Rusko: on Vimeo (upload date 15 November
+2011) and on YouTube (upload date 21 February 2012). The author passed it on, and this work checked it. The Wayback Machine keeps both pages from 2012. The README, a
+screenshot (`figures/cypress_hill_vimeo_screenshot.jpg`, not under the MIT License: `LICENSE`, exception 7), the
+timeline (figure 6 and `data/figure_inputs.json`; figures 1-5 came out byte for byte the same) and
+[`docs/PROVENANCE.md`](docs/PROVENANCE.md#a-third-use-outside-the-site-a-music-video-2011-2012) (rows F1-F3) describe
+it. These dates are the platforms' records, not archived pixels of the shot.
+
+**Corrected.** The README and `docs/PROVENANCE.md` called the Newsweek Polska thumbnail of June 2013 "the first dated
+copy" of the cloud group outside the stock site. It is the first copy in archived pixels; the music video is an earlier
+dated use, dated by the platforms' records.
+
 ## 2026-12-03: a second photo for the near clouds (a candidate)
 
 **Added.** A second blind search, of 60 full-size photos, found pieces of the large near clouds of the opening in a

@@ -54,6 +54,9 @@ A fixed rule chose the three frames ([docs/RESULTS.md](docs/RESULTS.md#see-the-m
 - **Online in 2010.** The Wayback Machine, a public web archive, captured the stock site's own small preview of the
   photo on **20 October 2010**, under an older name, Skies0348. It captured the same file again, byte for byte, under
   the name Aerials0022 on 14 February 2014. The first capture is about 3 years and 4 months before MH370 took off.
+- **In a music video of 2011-2012.** The photo, with the cloud group that the drone video uses, is the background of a
+  skydiving shot in the music video "Roll It, Light It" by Cypress Hill and Rusko. Vimeo dates its upload to
+  **15 November 2011**, and YouTube to **21 February 2012** ([below](#the-photos-history-before-mh370)).
 - **A second photo for the near clouds: a candidate.** A larger search, of 60 full-size photos on 3 December 2026,
   found pieces of the large near clouds of the opening in a second stock photo, **Textures.com Aerials0005_5**. This
   match is weaker than the first, and only one of its three pieces passed every check
@@ -228,12 +231,41 @@ number, 53163.
   [his Flickr page](https://www.flickr.com/photos/graphics_designed/5980635381/) (Flickr's upload date). The Wayback
   Machine keeps his photostream on 1 September 2011. Its source names that image file as the cover of an album; the
   image file itself was not archived, so the page shows no picture.
+- **15 November 2011 and 21 February 2012.** The music video "Roll It, Light It" by Cypress Hill and Rusko, directed
+  by Jodeb, uses the photo as the background of a skydiving shot, at 0:14. The shot shows almost the whole photo, not
+  mirrored, and the cloud group that the drone video uses is at its upper right. An X user found it.
+  - **Vimeo:** the director's copy, https://vimeo.com/32132847. Vimeo gives the upload date as 15 November 2011. The
+    Wayback Machine's [capture of that page on 5 April 2012](https://web.archive.org/web/20120405074335/http://vimeo.com:80/32132847)
+    shows the same date, and a 1920 x 1080 file of 1,562.75 MB.
+  - **YouTube:** the official video, https://youtu.be/iX9MG86lg44?t=14. The Wayback Machine's
+    [capture of that page on 22 February 2012](https://web.archive.org/web/20120222174302/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en)
+    says "Uploaded by CypressHillVideo on Feb 21, 2012", with the title "Cypress x Rusko - "Roll It, Light It"". That
+    is 744 days before MH370 took off.
+  - **The match.** In the YouTube copy the shot is frames 330-374. Eleven of its frames each match the photo with 88
+    to 96 point pairs, against 4 or 5 for the photo mirrored. Inside the box of the cloud group, the band-passed
+    correlation between the frame and the placed photo is 0.84 to 0.85, against at most 0.13 with the placement moved
+    by 60 pixels. A scan of every second frame of the music video against 60 other cloud photos found no other photo:
+    outside the title graphics, none reached more than 22 point pairs with a 3-to-1 preference for one orientation.
+  - **What the dates rest on.** These are the platforms' own dates, kept on archived pages. No archived copy of the
+    shot's pixels from before 2014 was found: the Wayback Machine kept the 2012 Vimeo thumbnail, but it shows a
+    different shot. YouTube gives an uploader no way to replace the video file of an upload, so the pixels of the
+    YouTube copy are those of February 2012 (our understanding of YouTube's service; not tested here). On Vimeo, an
+    owner can replace the file.
+
+![The skydiving shot of the music video on Vimeo, with the photo as its background](figures/cypress_hill_vimeo_screenshot.jpg)
+
+*The skydiving shot of "Roll It, Light It" on Vimeo (https://vimeo.com/32132847, at 0:14). The author added the
+caption line at the bottom. The clouds at the upper right are the cloud group that the drone video uses. This
+screenshot matches the photo with 129 point pairs (5 for the photo mirrored), and the band-passed correlation in the
+cloud group's box is 0.87 (at most 0.11 with the placement moved). The video belongs to its makers, and its background
+is the stock photo; neither is under the MIT License ([LICENSE](LICENSE)).*
+
 - **2013.** The site's page, captured on 25 May 2013, names the photo Aerials0022 and credits the photographer, Jonas
   De Ro. An illustration of two Flaris LAR 1 jets uses the photo, mirrored, as its background (a Newsweek Polska
   gallery dated 21 June 2013). On 22 June 2013 the Wayback Machine captures a
   [Newsweek Polska thumbnail of that illustration](https://web.archive.org/web/20130622043921id_/http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg)
-  (300 x 200 pixels). It shows the whole photo, mirrored, with the cloud group that the video uses: the first dated
-  copy of those clouds from outside the stock site, 258 days before MH370 took off. On 12 December 2013 the Wayback
+  (300 x 200 pixels). It shows the whole photo, mirrored, with the cloud group that the video uses: the first archived
+  pixels of those clouds from outside the stock site, 258 days before MH370 took off. On 12 December 2013 the Wayback
   Machine keeps a larger crop of the illustration, which shows only the photo's sea.
 - **14 February 2014.** The Wayback Machine captures the preview again under the name Aerials0022: the same file, byte
   for byte. MH370 is lost on 8 March 2014, and the drone video is posted on 12 June 2014.
@@ -259,6 +291,9 @@ itself), the links to the archived copies, and how to check them yourself: [docs
 - **The second photo**, Textures.com Aerials0005_5 (https://www.textures.com/download/aerials-0005/78237, photo 5),
   size XL, 5432 x 3424: [`photo/TCom_Aerials0005_5_XL.jpg`](photo/TCom_Aerials0005_5_XL.jpg), the candidate source of
   the near clouds. It is included with permission from Textures.com, on the same terms as Aerials0022.
+- **The music video** "Roll It, Light It" by Cypress Hill and Rusko: https://vimeo.com/32132847 and
+  https://youtu.be/iX9MG86lg44. It is not included; one screenshot of it is
+  ([`figures/cypress_hill_vimeo_screenshot.jpg`](figures/cypress_hill_vimeo_screenshot.jpg)).
 - **The 20 control photos**: aerial cloud photos from one flight on 25 January 2012. They are not included; their
   scores are.
 - **The weights of SuperPoint + LightGlue**, the two trained neural networks of the search, from Hugging Face at a
@@ -334,4 +369,6 @@ scholarship and research, so that anyone can repeat the analysis on the exact fi
 [`photo/TCom_Aerials0005_5_XL.jpg`](photo/TCom_Aerials0005_5_XL.jpg), and every crop, figure panel and video frame that
 shows pixels of them, are not under the MIT License.** The photos are the property of Textures.com, are licensed under
 the Textures.com Terms of Use (https://www.textures.com/about/terms-of-use), and are included with permission from
-Textures.com ([photo/README.md](photo/README.md)). The control photos and the weights are not in this repository.
+Textures.com ([photo/README.md](photo/README.md)). The screenshot of the music video,
+[`figures/cypress_hill_vimeo_screenshot.jpg`](figures/cypress_hill_vimeo_screenshot.jpg), belongs to the video's makers
+and is not under the MIT License either. The control photos and the weights are not in this repository.

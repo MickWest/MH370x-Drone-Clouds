@@ -65,3 +65,10 @@ EXCEPTIONS (not covered by the MIT License)
    LightGlue, transformers, PyTorch, FFmpeg, x264, Adobe, After Effects, Add Grain, YouTube, the Wayback Machine and
    Common Crawl are names or trademarks of their owners. This repository is not affiliated with or endorsed by any of
    them.
+
+7. The screenshot figures/cypress_hill_vimeo_screenshot.jpg. It shows a frame of the music video "Roll It, Light It"
+   by Cypress Hill and Rusko, directed by Jodeb (https://vimeo.com/32132847), as Vimeo plays it; the author added the
+   caption line. The video belongs to its makers and rights holders, and the sky in the frame is the stock photo
+   Textures.com Aerials0022 (exception 3 applies to those pixels). It is included, for no commercial purpose, as fair
+   use for scholarship, research, criticism and commentary, to show a dated use of the photo. This repository grants no
+   rights in it. Cypress Hill, Rusko, Vimeo and YouTube are names or trademarks of their owners.

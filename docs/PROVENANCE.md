@@ -9,10 +9,13 @@ taken it from a stock site, and that part of the video's sky is not a recording 
 the photo, a thumbnail. The Internet Archive's Wayback Machine captured it on 20 October 2010, and its pixels are this
 photo, with the same frame. That is 1,234 days (about 3 years and 4 months) before MH370 took off, and 1,331 days before
 the drone video was posted. The archive holds the same file, byte for byte, 11 more times, up to 14 February 2014.
-Outside the stock site, other people's work used the photo too: an image on Flickr in 2011, and an illustration of
-June 2013. The Wayback Machine captured a small copy of that illustration on 22 June 2013. It shows the whole photo,
-mirrored, with the cloud group that the video shows, 258 days before MH370 took off
-([C1, C2](#a-use-of-the-photo-outside-the-site-flickr),
+Outside the stock site, other people's work used the photo too: an image on Flickr in 2011, a music video that Vimeo
+dates to 15 November 2011 and YouTube to 21 February 2012, and an illustration of June 2013. The music video shows
+almost the whole photo, not mirrored, with the cloud group that the drone video shows; its dates are the platforms'
+records, kept on archived pages. The Wayback Machine captured a small copy of the illustration on 22 June 2013. It
+shows the whole photo, mirrored, with the same cloud group, 258 days before MH370 took off: the first archived pixels
+of those clouds from outside the stock site ([C1, C2](#a-use-of-the-photo-outside-the-site-flickr),
+[F1-F3](#a-third-use-outside-the-site-a-music-video-2011-2012),
 [E1-E4](#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013)).
 
 Anyone can repeat the checks by hand: [Repeat the checks](#repeat-the-checks) gives the plain addresses and commands.
@@ -31,6 +34,8 @@ Click a record to see it. Click the kind to read how it was checked.
 | 27 Oct 2010 to 7 May 2012 | Wayback Machine: the same 4,256 bytes, 10 more times ([index of all captures](https://web.archive.org/cdx/search/cdx?url=cgtextures.com/thumbnails/textures/skies/Skies0348_thumblarge.jpg&output=json)) | dated pixels ([A2](#the-thumbnail-archived-image-bytes)) |
 | 27 Jul 2011 | Flickr: Jack Crossing posts ["DAME"](https://www.flickr.com/photos/graphics_designed/5980635381/), an image made with the photo | Flickr's date, which the owner can edit; the photo's number, which the owner cannot change, gives the same day ([how the date is supported](#how-its-date-is-supported)) |
 | 1 Sep 2011, 16:27:09 | Wayback Machine: [his Flickr page](https://web.archive.org/web/20110901162709/http://www.flickr.com:80/photos/graphics_designed/). Its [source](https://web.archive.org/web/20110901162709id_/http://www.flickr.com:80/photos/graphics_designed/) names that image file, `http://farm7.static.flickr.com/6149/5980635381_35a1e54d34_s.jpg`, as an album cover; the file itself was not archived, so the page shows no picture | an archived page ([C1](#a-use-of-the-photo-outside-the-site-flickr)) |
+| 15 Nov 2011 | Vimeo: the music video ["Roll It, Light It"](https://vimeo.com/32132847) by Cypress Hill and Rusko, with the photo behind a skydiver; the Wayback Machine [keeps the page on 5 April 2012](https://web.archive.org/web/20120405074335/http://vimeo.com:80/32132847) with the same upload date | Vimeo's date (an owner can replace the file); an archived page ([F1](#a-third-use-outside-the-site-a-music-video-2011-2012)) |
+| 21 Feb 2012 | YouTube: [the same music video](https://youtu.be/iX9MG86lg44?t=14); the Wayback Machine [keeps the page on 22 February 2012](https://web.archive.org/web/20120222174302/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en) | YouTube's date; an archived page ([F2](#a-third-use-outside-the-site-a-music-video-2011-2012)) |
 | 25 May 2013, 07:21:31 | Common Crawl: the item page, now named Aerials0022 ([how to fetch it](#repeat-the-checks)) | an archived page ([B3](#archived-pages-they-name-the-item-and-hold-no-image-of-it)) |
 | 17 Jun 2013 | TinEye: [its first index of the Flickr file of "DAME"](https://tineye.com/search/e0b0880f7bdc5bd290d6b5ca6c356e9f57861154?sort=score&order=desc&page=1) | TinEye's record ([C2](#a-use-of-the-photo-outside-the-site-flickr)) |
 | 21 Jun 2013 | Newsweek Polska: [a gallery](https://www.newsweek.pl/galerie/flaris-unikalny-odrzutowiec-z-polski-galeria/kbp1lnl) shows an illustration of the jet Flaris LAR 1, made with the photo, mirrored | the publisher's own date field, live page ([E1](#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013)) |
@@ -172,8 +177,8 @@ jets.
 | E3 | 12 Dec 2013, 22:42:15 | A crop of the illustration, 1134 x 304 pixels, 108,199 bytes, from the manufacturer's website: `http://www.flaris.pl/wp-content/uploads/2013/08/IMG_6888__.jpg`. [Raw capture](https://web.archive.org/web/20131212224215id_/http://www.flaris.pl/wp-content/uploads/2013/08/IMG_6888__.jpg) | Equal: `2NNVPYEC6OKKTEMC5LTYSZUKQN7XJEYB`. SHA-256 `a2cf68740de5a91661f8ada86c1e3c32d55f624a514dbef01d98821d5ddb8d50` | This photo, mirrored, but only its sea: 43 matched points (RootSIFT) agree with one placement of the mirrored photo, against 3 for the photo not mirrored. The matched cloud group is not in the picture | Strong for the photo's sea; it does not show the cloud group |
 | E4 | 22 Jun 2013, 04:39:21 | A thumbnail of the illustration, 300 x 200 pixels, 8,195 bytes, from the magazine's website: `http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg`. The stored server headers give the file date Fri, 21 Jun 2013 15:09:48 GMT. The archived home page of *Newsweek Polska* of 22 June 2013, 01:21:24 UTC, shows it with the caption "Flaris świetnie poradzi sobie z każdą podróżą (Źródło: Materiały prasowe)" ("Flaris will do well on every journey (source: press material)"). [Raw capture](https://web.archive.org/web/20130622043921id_/http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg) | Equal: `NZK55Q3VBOWAG6YHWDJNCW2I4RATFG3N`. SHA-256 `2d3ade6e5f54547adfc6a33f64ba6e61fdb6a872654dc4bcec00d041416b38c5` | The whole photo, mirrored, with the sky: 180 matched points (RootSIFT) agree with one placement of the mirrored photo, against 4 for the photo not mirrored. The matched cloud group lies inside the thumbnail (below) | Strong: dated pixels of the matched cloud group, at the detail of a 300-pixel thumbnail |
 
-- **What E4 adds.** It is the first dated copy from outside the stock site that shows the part of the photo that the
-  video uses. The site's own thumbnail (A1) already shows the whole photo in 2010; E4 shows that another party used the
+- **What E4 adds.** It is the first copy in archived pixels from outside the stock site that shows the part of the
+  photo that the video uses. The site's own thumbnail (A1) already shows the whole photo in 2010; E4 shows that another party used the
   photo, with the same clouds, by June 2013. The thumbnail is the whole photo, mirrored, at about 0.068 of the XL size: one pixel of the
   thumbnail covers about 10 pixels of the L size, about as much detail as the stock site's own 300-pixel thumbnail
   (A1). The cloud group lies at thumbnail x 33-123, y 25-47 (a box of about 90 x 22 pixels). Two checks of that box:
@@ -204,6 +209,31 @@ jets.
   https://flaris.pl/wp-content/uploads/2022/07/Flaris_LAR-1_1600px-3.jpg. Its address is of 2022, so it dates nothing.
 - **Links only.** These pictures belong to their owners. This page links them, and this repository copies none of
   them.
+
+### A third use outside the site: a music video (2011-2012)
+
+The music video "Roll It, Light It" by Cypress Hill and Rusko, directed by Jodeb, uses the photo as the background of
+a skydiving shot at 0:14 to 0:16. An X user found it, and the author passed it on to this work on 3 December 2026.
+
+| ID | Date | What it shows | Digest check | Pixel check | Strength |
+|---|---|---|---|---|---|
+| F1 | 15 Nov 2011 (Vimeo's upload date); page captured 5 Apr 2012, 07:43:35 | The director's copy on Vimeo, https://vimeo.com/32132847. The archived page reads "Uploaded Tue November 15, 2011" and gives the file as "1920x1080, 1562.75MB". [Page](https://web.archive.org/web/20120405074335/http://vimeo.com:80/32132847) | Equal: `NQXKJFJJJD7EEO2WJYDVDAMZFPPI4O4T`. SHA-256 `82c6439e57ce6500ee027be0dbed4888b662ddce28b1a75c4c6ef7a0a1a2f6ce` | None on the archived page. Today's Vimeo player: a screenshot of the shot ([figure](../figures/cypress_hill_vimeo_screenshot.jpg)) matches the photo, not mirrored, with 129 point pairs (5 mirrored); band-passed correlation 0.87 in the box of the cloud group (at most 0.11 with the placement moved by 60 pixels) | Supporting |
+| F2 | 21 Feb 2012 (YouTube's upload date); page captured 22 Feb 2012, 17:43:02 | The official video on YouTube, https://www.youtube.com/watch?v=iX9MG86lg44. The archived page reads "Uploaded by CypressHillVideo on Feb 21, 2012", with the title "Cypress x Rusko - "Roll It, Light It"" and "Directed by: Jodeb". Today's YouTube record gives the upload time as 22 Feb 2012, 02:04:27 UTC. [Page](https://web.archive.org/web/20120222174302/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en) | Equal: `W2QM7UP2TJXD3BVC5VPFYBDZBMI4LCXW`. SHA-256 `684cc8fb9ccbf8f82da3bc1fb6fca9e34e9649cf03db4c7d70b4248223281d76` | None on the archived page; see F3 | Supporting |
+| F3 | Downloaded 3 Dec 2026 | Today's YouTube file of F2 (AV1, 1920 x 1080, 23 frames a second, 4,283 frames; SHA-256 `1e4f4fdd50627f4a1e6685b8fa338dfda7eecbf86f7fd9b4736a9f2297523b7a`). The shot is frames 330-374 | None: a download of today | Eleven frames (332-372, every 4th) each match the photo with 88-96 point pairs, against 4-5 for the photo mirrored; 24-30 of the pairs lie in the cloud group. Band-passed correlation in the box of the cloud group: 0.84-0.85, against at most 0.13 with the placement moved | Supporting (its date is F2's) |
+
+- **What F1-F3 add.** The earliest dated use of the cloud group outside the stock site, at full HD: the frame shows
+  almost the whole photo, at about 2.3 pixels of the XL photo for each pixel of the video. It is not mirrored, as in
+  the drone video.
+- **What the dates rest on.** F1 and F2 are the platforms' own dates, kept on archived pages. They are not archived
+  pixels of the shot. The Wayback Machine kept the 2012 thumbnail of the Vimeo page
+  (`http://b.vimeocdn.com/ts/252/262/252262599_1280.jpg`, captured 11 Aug 2012), but it shows a different shot. YouTube
+  gives an uploader no way to replace the video file of an upload, so today's YouTube file (F3) shows the pixels of
+  February 2012 (our understanding of YouTube's service; not tested here). On Vimeo an owner can replace the file, so
+  F1 dates the page and the upload, not today's pixels.
+- **The method of F3** is the method of the near-cloud search: CLAHE, RootSIFT points, a ratio test, then a
+  homography by USAC MAGSAC (4 px), with the frame as it is and mirrored. The box of the cloud group is x 2663-3975,
+  y 375-705 of the XL photo. These rows were added on 3 December 2026 from the notes of the work; no refuting agent has
+  tested them, and this repository has no tool for them.
 
 ## The pixel check
 
@@ -403,6 +433,9 @@ It establishes:
   date fields of a magazine gallery and the brochure's own file date put it in June 2013 (E1, E2). The Wayback Machine
   holds a thumbnail of it from 22 June 2013 that shows the whole photo with the matched cloud group (E4), and a crop of
   it from 12 December 2013 that shows the photo's sea (E3).
+- Also apart from the site's records, a music video shows almost the whole photo, with the matched cloud group, at
+  full HD. Vimeo dates its upload to 15 November 2011 and YouTube to 21 February 2012, and the Wayback Machine keeps
+  both pages from 2012 (F1, F2). Its link to 2012 is a video address and a rule of YouTube, not archived pixels (F3).
 
 It does not establish:
 
@@ -412,7 +445,9 @@ It does not establish:
   the 300 x 196 thumbnail from before 2014. The Flaris crop of 12 December 2013 (E3) is 1134 x 304 pixels, but it shows
   a mirrored part of the photo inside another picture, behind two aircraft: the sea, not the matched cloud group. The
   Newsweek thumbnail of June 2013 (E4) shows the cloud group, but only at 300 x 200 pixels. The 2013 item page lists
-  the larger sizes by name only, and the Flickr copy's pixels from 2011 are not archived.
+  the larger sizes by name only, and the Flickr copy's pixels from 2011 are not archived. The music video shows the
+  photo at full HD, but its pixels from 2011-2012 are not archived either: its date rests on the platforms' records
+  (F1-F3).
 - **That the thumbnail is this exposure, and not a twin taken a moment later** ([The pixel check](#the-pixel-check)).
 - **How, when, or in which size the video's maker got the photo.**
 - **When the photo was renamed,** beyond the dates above.
@@ -471,6 +506,13 @@ curl -s "https://web.archive.org/cdx/search/cdx?url=newsweek.pl/bins/Media/Pictu
 curl -s -D e4_headers.txt -o e4.jpg "https://web.archive.org/web/20130622043921id_/http://www.newsweek.pl/bins/Media/Pictures/b2/b22b/b22b499d488b44f09db0feeb72efd51a_thb11.jpg"
 python3 -c "import base64,hashlib,sys; print(base64.b32encode(hashlib.sha1(open(sys.argv[1],'rb').read()).digest()).decode())" e4.jpg
 grep -i "memento-datetime\|x-archive-orig-last-modified" e4_headers.txt
+
+# F1 and F2: the Vimeo page of 5 April 2012 and the YouTube page of 22 February 2012, as the archive received them
+curl -s -o f1.html "https://web.archive.org/web/20120405074335id_/http://vimeo.com:80/32132847"
+grep -o "Uploaded [A-Za-z]* [A-Za-z]* [0-9]*, [0-9]*\|<strong>1920x1080</strong>\|<strong>[0-9.]*MB</strong>" f1.html
+curl -s -o f2.html "https://web.archive.org/web/20120222174302id_/http://www.youtube.com/watch?v=iX9MG86lg44&gl=US&hl=en"
+grep -o 'Uploaded by <a[^>]*>CypressHillVideo</a> on <span[^>]*>[^<]*' f2.html
+python3 -c "import base64,hashlib,sys; [print(f, base64.b32encode(hashlib.sha1(open(f,'rb').read()).digest()).decode()) for f in sys.argv[1:]]" f1.html f2.html
 ```
 
 What you should get:
@@ -492,6 +534,9 @@ What you should get:
   04:39:21 GMT` and `x-archive-orig-last-modified: Fri, 21 Jun 2013 15:09:48 GMT`. The image should be 300 x 200
   pixels, 8,195 bytes, SHA-256 `2d3ade6e5f54547adfc6a33f64ba6e61fdb6a872654dc4bcec00d041416b38c5`. If the archive
   answers "Too many requests", wait a minute and try again.
+- For F1 and F2: the lines `<strong>1920x1080</strong>`, `<strong>1562.75MB</strong>` and
+  `Uploaded Tue November 15, 2011` from `f1.html`; the line that ends `on <span ...>Feb 21, 2012` from `f2.html`; and
+  the digests `NQXKJFJJJD7EEO2WJYDVDAMZFPPI4O4T` (f1.html) and `W2QM7UP2TJXD3BVC5VPFYBDZBMI4LCXW` (f2.html).
 
 **The search for the same bytes under any name.** The index can list each capture in the site's thumbnail folder that
 has the digest of A1. The answer comes in 7 pages, and each page can take a minute:

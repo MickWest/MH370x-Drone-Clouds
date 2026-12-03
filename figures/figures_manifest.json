@@ -1,6 +1,6 @@
 {
  "tool": "tools/make_figures.py",
- "utc": "2026-12-03T08:26:42Z",
+ "utc": "2026-12-03T17:44:50Z",
  "versions": {
   "python": "3.11.13",
   "numpy": "2.4.6",
@@ -10,7 +10,7 @@
  "inputs": {
   "data": {
    "file": "figure_inputs.json",
-   "sha256": "c0ef87c54c1b19bd73fe593a15127d856cb0a9158dde32001a15639945fecb4e"
+   "sha256": "f5626a06fc423aa5dd23314bac391467f0f324c413c5356f918be9cef2e45bf9"
   },
   "tool_sha256": "a97e21fcd29322e62a984f353a4f14254a646d47dc02685b485d1ee4b7f39efd",
   "photo": {
@@ -179,8 +179,8 @@
   "6": {
    "png": "RGB, lossless",
    "file": "fig6_timeline.png",
-   "sha256": "5bf626d2eb37fd3b8f5debfe7cef47df5a5c27565f2ca0d8bfc9be9b9ec0a643",
-   "bytes": 494225
+   "sha256": "807adf89ea3cadc523da5a966cc1dd43a77a4a3ff7255fd9055b40e02da153f3",
+   "bytes": 567551
   }
  }
 }
