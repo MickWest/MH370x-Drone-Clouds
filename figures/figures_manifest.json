@@ -1,0 +1,186 @@
+{
+ "tool": "tools/make_figures.py",
+ "utc": "2026-12-03T08:26:42Z",
+ "versions": {
+  "python": "3.11.13",
+  "numpy": "2.4.6",
+  "opencv": "5.1.0",
+  "matplotlib": "3.10.7"
+ },
+ "inputs": {
+  "data": {
+   "file": "figure_inputs.json",
+   "sha256": "c0ef87c54c1b19bd73fe593a15127d856cb0a9158dde32001a15639945fecb4e"
+  },
+  "tool_sha256": "a97e21fcd29322e62a984f353a4f14254a646d47dc02685b485d1ee4b7f39efd",
+  "photo": {
+   "file": "TCom_Aerials0022_XL.jpg",
+   "size": "XL",
+   "sha256": "3448b4eced725cbe8c4db279b2c071a68c43f06711cd10b59fd3e172075a890d",
+   "same_as_records": true
+  },
+  "video": {
+   "file": "stabilized_cleaned.mp4",
+   "sha256": "d1cee423a270b67d9265696af7efb3d080b85050f176c8ec36afbb0fd022b16e",
+   "placements": "included"
+  }
+ },
+ "figures": {
+  "1": {
+   "rows": [
+    {
+     "frame": 288,
+     "crop_frame_px": [
+      358,
+      84,
+      1076,
+      437
+     ],
+     "fit_value": {
+      "a": -125.934,
+      "b": 1.5224
+     },
+     "raw_correlation": 0.806,
+     "stretch_value": [
+      98.0,
+      187.0
+     ],
+     "check_bandpassed_ncc": {
+      "at_placement": 0.6418,
+      "moved": [
+       -0.0198,
+       0.0538,
+       0.0266,
+       -0.0432,
+       -0.0349,
+       -0.1509,
+       0.0307,
+       0.01
+      ],
+      "best_moved": 0.0538
+     },
+     "video_px_per_L_px": 1.539
+    },
+    {
+     "frame": 352,
+     "crop_frame_px": [
+      226,
+      2,
+      1121,
+      447
+     ],
+     "fit_value": {
+      "a": -127.274,
+      "b": 1.5341
+     },
+     "raw_correlation": 0.9184,
+     "stretch_value": [
+      106.0,
+      194.68
+     ],
+     "check_bandpassed_ncc": {
+      "at_placement": 0.8221,
+      "moved": [
+       -0.0027,
+       -0.0991,
+       -0.0643,
+       0.0298,
+       0.117,
+       0.0731,
+       0.1249,
+       -0.0294
+      ],
+      "best_moved": 0.1249
+     },
+     "video_px_per_L_px": 4.192
+    },
+    {
+     "frame": 384,
+     "crop_frame_px": [
+      168,
+      10,
+      1047,
+      557
+     ],
+     "fit_value": {
+      "a": -131.589,
+      "b": 1.5031
+     },
+     "raw_correlation": 0.7911,
+     "stretch_value": [
+      121.0,
+      173.0
+     ],
+     "check_bandpassed_ncc": {
+      "at_placement": 0.8872,
+      "moved": [
+       0.3102,
+       0.0919,
+       0.1251,
+       0.1433,
+       0.1338,
+       -0.1447,
+       -0.1523,
+       0.006
+      ],
+      "best_moved": 0.3102
+     },
+     "video_px_per_L_px": 5.122
+    }
+   ],
+   "png": "RGB, lossless",
+   "file": "fig1_frames_and_photo.png",
+   "sha256": "17322583383632546f621e7123baaa5f71d9453f514516e104b9fb685e3ffe64",
+   "bytes": 1147520
+  },
+  "2": {
+   "thumbnail_px": [
+    800,
+    523
+   ],
+   "crop_box_L": [
+    1775,
+    250,
+    2650,
+    470
+   ],
+   "recolor_levels": [
+    135.0,
+    210.0
+   ],
+   "png": "RGB, lossless",
+   "file": "fig2_where_in_photo.png",
+   "sha256": "a2290317e0dcea00266dc38877eb406535d5612750a8ccdad42055fe9189ceab",
+   "bytes": 707802
+  },
+  "3": {
+   "frame": 128,
+   "picture_columns": [
+    158,
+    1119
+   ],
+   "png": "RGB, lossless",
+   "file": "fig3_context.png",
+   "sha256": "f7b2c437ca6aab39de7be9a1ecd17b8f42db2dac97d7f3e2d8925fd4113305d2",
+   "bytes": 395418
+  },
+  "4": {
+   "png": "RGB, lossless",
+   "file": "fig4_scores.png",
+   "sha256": "58110e344ccb689e62e97a82f3689ecaaa69345a7131988526e3bac356d88123",
+   "bytes": 158766
+  },
+  "5": {
+   "png": "RGB, lossless",
+   "file": "fig5_dense_check.png",
+   "sha256": "f23dfa0275cb2a146a55c058ecaca3052f3572f49f4ae66154a9c8bee02a89c8",
+   "bytes": 163998
+  },
+  "6": {
+   "png": "RGB, lossless",
+   "file": "fig6_timeline.png",
+   "sha256": "5bf626d2eb37fd3b8f5debfe7cef47df5a5c27565f2ca0d8bfc9be9b9ec0a643",
+   "bytes": 494225
+  }
+ }
+}

@@ -1,0 +1,29 @@
+# Python packages of the tools, at the versions that we tested (Python 3.11.13, macOS arm64, 2 December 2026).
+#
+#   numpy, opencv-python-headless   read the frames and the photo, prepare them, fit the placements, the dense check
+#   torch, transformers             SuperPoint + LightGlue (transformers holds their code; torch runs it, on the CPU)
+#   huggingface_hub, safetensors    tools/fetch_model.py downloads the weights at a fixed revision; transformers reads them
+#   matplotlib, pillow              the figures (matplotlib needs pillow)
+#   scipy                           no tool imports it; kept because every tested run had it installed
+#
+# Use a fresh environment (python3 -m venv .venv). opencv-python-headless and opencv-python clash in one environment:
+# both install the module cv2, and the one installed last breaks the other. If opencv-python is installed, uninstall
+# it first (python3 -m pip uninstall opencv-python).
+#
+# On Linux, the torch package from PyPI also downloads NVIDIA's libraries for graphics cards (several GB), which the
+# tools do not use. For the smaller build for the processor only, install torch first from PyTorch's own index, then
+# this file (the GitHub workflow does this):
+#   python3 -m pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cpu
+#   python3 -m pip install -r requirements.txt
+#
+# The weights' own config.json names transformers 4.53. The tools call one internal function of its LightGlue code,
+# so keep transformers at this version.
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+torch==2.7.0
+transformers==4.53.2
+huggingface_hub==0.33.4
+safetensors==0.5.3
+matplotlib==3.10.7
+pillow==11.3.0
+scipy==1.16.0

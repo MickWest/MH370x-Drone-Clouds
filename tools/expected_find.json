@@ -1,0 +1,446 @@
+{
+ "about": "Expected results of tools/find_match.py with Textures.com Aerials0022 (size L or XL) on the included video and on the grain-removed video of the full path. find_match.py compares a run with the entry whose video, frames, step and band match it. A video with other bytes but the size and frame count of the included video (a rebuild on another computer) is compared with the entries of the included video.",
+ "group": {
+  "x": [
+   1775,
+   2650
+  ],
+  "y": [
+   250,
+   470
+  ],
+  "about": "the cumulus group in pixels of the L size (3000 x 1962): the matched region of the first search, x 1775-2650, y 286-451, widened to the extent of the repository crop"
+ },
+ "rule": "Each bound is the mean of the L and the XL run, plus or minus 3 standard deviations. The standard deviation is pooled over the pairs of our runs that differ by one small change: the copy of the photo (L or XL), or the encoder run of the video (the included video or a rebuild of it made with 3 x264 threads, SHA-256 11c50693...). A difference d of two runs gives a variance d^2 / 2. Frames 280-416: 5 pairs; the whole video: 2 pairs, and a spread at least that of 280-416, because the whole video holds those frames (the best score uses the 5 pairs of 280-416, where the best frame of every run lies). The L and XL copies differ by 0.4 gray levels on average after the reduction to 3000 x 1962, and that small change moves single frames by up to 12 score points, so the checks use the best score, counts of frames and places, not single frames. Floors: the best score at least 7.5 (twice the best score of 20 control photos in the first search, 3.73); counts at least 5 (control photos: at most 1). off_group_score_max 5.0: a frame whose best place is off the group must stay near the chance level (the first run: 3.98 at frame 880 of the grain-removed video, a contrail artifact). group_forms: frames on the group with a score of 4 or more must use the photo with normal polarity and not mirrored (luminance or blue).",
+ "measured_with": {
+  "python": "3.11.13",
+  "numpy": "2.4.6",
+  "opencv": "5.1.0 (opencv-python-headless 5.1.0.95)",
+  "torch": "2.7.0",
+  "transformers": "4.53.2",
+  "machine": "macOS arm64 (Apple, 14 cores)",
+  "threads": "4 (included video), 1 (grain-removed video, L) and 3 (grain-removed video, XL); 1 and 4 threads gave identical frames"
+ },
+ "runs": [
+  {
+   "id": "included_280-416",
+   "video": "the included video",
+   "video_sha256": "d1cee423a270b67d9265696af7efb3d080b85050f176c8ec36afbb0fd022b16e",
+   "applies_to_rebuilt_video": true,
+   "frames": [
+    280,
+    416
+   ],
+   "step": 8,
+   "band": "top",
+   "measured": {
+    "L": {
+     "best_score": 19.545,
+     "best_frame": 288,
+     "best_place": [
+      2347.3,
+      371.5
+     ],
+     "best_form": "Lpn",
+     "consensus": 18,
+     "consensus_place": [
+      2282,
+      383
+     ],
+     "frames_on_group": 18,
+     "off_group_max": 0.0,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 4,
+      "seconds": {
+       "photo_keypoints": 24.4,
+       "photo_keypoints_from_cache": false,
+       "frames_and_search": 24.1,
+       "total": 51.7
+      }
+     }
+    },
+    "XL": {
+     "best_score": 21.845,
+     "best_frame": 296,
+     "best_place": [
+      2380.8,
+      367.4
+     ],
+     "best_form": "Lpn",
+     "consensus": 15,
+     "consensus_place": [
+      2288,
+      372
+     ],
+     "frames_on_group": 16,
+     "off_group_max": 1.813,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 4,
+      "seconds": {
+       "photo_keypoints": 23.1,
+       "photo_keypoints_from_cache": false,
+       "frames_and_search": 23.0,
+       "total": 48.8
+      }
+     }
+    },
+    "L_on_3_thread_rebuild": {
+     "best_score": 18.684,
+     "best_frame": 296,
+     "best_place": [
+      2323.2,
+      365.6
+     ],
+     "best_form": "Lpn",
+     "consensus": 15,
+     "consensus_place": [
+      2276,
+      367
+     ],
+     "frames_on_group": 15,
+     "off_group_max": 0.0,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 4,
+      "seconds": {
+       "photo_keypoints": 0.0,
+       "photo_keypoints_from_cache": true,
+       "frames_and_search": 24.3,
+       "total": 26.2
+      }
+     }
+    },
+    "XL_on_3_thread_rebuild": {
+     "best_score": 20.655,
+     "best_frame": 336,
+     "best_place": [
+      2300.8,
+      370.4
+     ],
+     "best_form": "Lpn",
+     "consensus": 16,
+     "consensus_place": [
+      2301,
+      370
+     ],
+     "frames_on_group": 17,
+     "off_group_max": 0.0,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 4,
+      "seconds": {
+       "photo_keypoints": 0.0,
+       "photo_keypoints_from_cache": true,
+       "frames_and_search": 24.8,
+       "total": 26.7
+      }
+     }
+    }
+   },
+   "pairs_used": 5,
+   "spread": {
+    "sigma_best_score": 2.297,
+    "sigma_consensus": 1.449,
+    "sigma_frames_on_group": 1.342
+   },
+   "checks": {
+    "best_score_min": 13.8,
+    "best_score_max": 27.6,
+    "best_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "frames_on_group_min": 12,
+    "consensus_min": 12,
+    "off_group_score_max": 5.0,
+    "group_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "group_forms_min_score": 4.0
+   }
+  },
+  {
+   "id": "included_all",
+   "video": "the included video",
+   "video_sha256": "d1cee423a270b67d9265696af7efb3d080b85050f176c8ec36afbb0fd022b16e",
+   "applies_to_rebuilt_video": true,
+   "frames": [
+    0,
+    1488
+   ],
+   "step": 8,
+   "band": "top",
+   "measured": {
+    "L": {
+     "best_score": 19.545,
+     "best_frame": 288,
+     "best_place": [
+      2347.3,
+      371.5
+     ],
+     "best_form": "Lpn",
+     "consensus": 21,
+     "consensus_place": [
+      2264,
+      372
+     ],
+     "frames_on_group": 22,
+     "off_group_max": 1.302,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 4,
+      "seconds": {
+       "photo_keypoints": 0.0,
+       "photo_keypoints_from_cache": true,
+       "frames_and_search": 210.3,
+       "total": 212.8
+      },
+      "photo_sha256": "1ca23ee5198801f2"
+     }
+    },
+    "XL": {
+     "best_score": 21.845,
+     "best_frame": 296,
+     "best_place": [
+      2380.8,
+      367.4
+     ],
+     "best_form": "Lpn",
+     "consensus": 18,
+     "consensus_place": [
+      2288,
+      372
+     ],
+     "frames_on_group": 20,
+     "off_group_max": 1.813,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 4,
+      "seconds": {
+       "photo_keypoints": 0.0,
+       "photo_keypoints_from_cache": true,
+       "frames_and_search": 207.3,
+       "total": 209.2
+      },
+      "photo_sha256": "3448b4eced725cbe"
+     }
+    }
+   },
+   "pairs_used": 2,
+   "spread": {
+    "sigma_best_score": 2.297,
+    "sigma_consensus": 1.803,
+    "sigma_frames_on_group": 1.342
+   },
+   "checks": {
+    "best_score_min": 13.8,
+    "best_score_max": 27.6,
+    "best_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "frames_on_group_min": 16,
+    "consensus_min": 14,
+    "off_group_score_max": 5.0,
+    "group_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "group_forms_min_score": 4.0
+   }
+  },
+  {
+   "id": "grain_removed_280-416",
+   "video": "the grain-removed video of the full path",
+   "video_sha256": "60ca699e02c089258429f03c26ea2ab9d80b514043b96223d6f0c26e634fa7e1",
+   "applies_to_rebuilt_video": false,
+   "frames": [
+    280,
+    416
+   ],
+   "step": 8,
+   "band": "top",
+   "measured": {
+    "L": {
+     "best_score": 26.301,
+     "best_frame": 336,
+     "best_place": [
+      2307.8,
+      373.7
+     ],
+     "best_form": "Lpn",
+     "consensus": 17,
+     "consensus_place": [
+      2268,
+      378
+     ],
+     "frames_on_group": 17,
+     "off_group_max": 0.0,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ]
+    },
+    "XL": {
+     "best_score": 19.865,
+     "best_frame": 336,
+     "best_place": [
+      2281.1,
+      366.3
+     ],
+     "best_form": "Bpn",
+     "consensus": 16,
+     "consensus_place": [
+      2210,
+      356
+     ],
+     "frames_on_group": 17,
+     "off_group_max": 0.0,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ]
+    }
+   },
+   "pairs_used": 5,
+   "spread": {
+    "sigma_best_score": 2.297,
+    "sigma_consensus": 1.449,
+    "sigma_frames_on_group": 1.342
+   },
+   "checks": {
+    "best_score_min": 16.1,
+    "best_score_max": 30.0,
+    "best_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "frames_on_group_min": 12,
+    "consensus_min": 12,
+    "off_group_score_max": 5.0,
+    "group_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "group_forms_min_score": 4.0
+   }
+  },
+  {
+   "id": "grain_removed_all",
+   "video": "the grain-removed video of the full path",
+   "video_sha256": "60ca699e02c089258429f03c26ea2ab9d80b514043b96223d6f0c26e634fa7e1",
+   "applies_to_rebuilt_video": false,
+   "frames": [
+    0,
+    1488
+   ],
+   "step": 8,
+   "band": "top",
+   "measured": {
+    "L": {
+     "best_score": 26.301,
+     "best_frame": 336,
+     "best_place": [
+      2307.8,
+      373.7
+     ],
+     "best_form": "Lpn",
+     "consensus": 22,
+     "consensus_place": [
+      2268,
+      378
+     ],
+     "frames_on_group": 22,
+     "off_group_max": 3.976,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 1,
+      "seconds": {
+       "photo_keypoints": 35.8,
+       "photo_keypoints_from_cache": false,
+       "frames_and_search": 269.6,
+       "total": 308.2
+      },
+      "photo_sha256": "1ca23ee5198801f2"
+     }
+    },
+    "XL": {
+     "best_score": 19.865,
+     "best_frame": 336,
+     "best_place": [
+      2281.1,
+      366.3
+     ],
+     "best_form": "Bpn",
+     "consensus": 20,
+     "consensus_place": [
+      2210,
+      356
+     ],
+     "frames_on_group": 21,
+     "off_group_max": 1.296,
+     "strong_forms": [
+      "Bpn",
+      "Lpn"
+     ],
+     "run": {
+      "threads": 3,
+      "seconds": {
+       "photo_keypoints": 26.2,
+       "photo_keypoints_from_cache": false,
+       "frames_and_search": 210.3,
+       "total": 238.3
+      },
+      "photo_sha256": "3448b4eced725cbe"
+     }
+    }
+   },
+   "pairs_used": 2,
+   "spread": {
+    "sigma_best_score": 2.297,
+    "sigma_consensus": 1.803,
+    "sigma_frames_on_group": 1.342
+   },
+   "checks": {
+    "best_score_min": 16.1,
+    "best_score_max": 30.0,
+    "best_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "frames_on_group_min": 17,
+    "consensus_min": 15,
+    "off_group_score_max": 5.0,
+    "group_forms": [
+     "Lpn",
+     "Bpn"
+    ],
+    "group_forms_min_score": 4.0
+   }
+  }
+ ]
+}

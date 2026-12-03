@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Run outputs and working files stay local: out/ (results, out/scratch/ with the keypoints of your photo, out/make_crop/
+# with a crop made from your photo).
+out/
+scratch/
+# CSV files are run outputs, except the data files in data/.
+*.csv
+!data/*.csv
+# The weights of SuperPoint + LightGlue: each reader gets them with tools/fetch_model.py; their license is not ours.
+models/
+.cache/
+*.safetensors
+# The stock photo photo/TCom_Aerials0022_XL.jpg is included with permission from Textures.com (photo/README.md;
+# LICENSE, exception 3), and so is the recolored crop data/aerials0022_crop.png. Never commit any other copy or size of
+# the photo, a part of it, a control photo, or test views (planted views) made from the photo.
+photo/*
+controls/
+TCom_*
+*[Aa]erials0022*.jpg
+*[Aa]erials0022*.jpeg
+*[Aa]erials0022*.tif
+*[Aa]erials0022*.tiff
+*.CR2
+*.cr2
+IMG_*.jpg
+IMG_*.JPG
+!photo/TCom_Aerials0022_XL.jpg
+!photo/README.md
+# Videos: only the included video.
+*.mp4
+!videos/stabilized_cleaned.mp4
+*.mov
+*.mkv

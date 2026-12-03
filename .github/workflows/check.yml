@@ -1,0 +1,70 @@
+# Repeat the crop check on GitHub's machines: on every push and pull request, and with "Run workflow" on the Actions
+# page (Actions > check > Run workflow; a fork can run it too). The job installs Python 3.11 and the packages of
+# requirements.txt (PyTorch for the processor only), downloads the weights of SuperPoint + LightGlue at the pinned
+# revision and checks their SHA-256 (GitHub keeps them in its cache, by revision, for later runs), then runs
+# bash tools/run.sh --crop-only: the check of the inputs (the SHA-256 of the included video and photo, and of the
+# weights), the crop check on the included video and the comparison with data/expected.json. The table appears on
+# the run's summary page; out/ is attached to the run.
+#
+# The weights are not part of this repository and its license does not cover them: LightGlue is under Apache-2.0,
+# and the SuperPoint weights carry Magic Leap's license for noncommercial research use only. tools/fetch_model.py
+# prints the notice.
+#
+# The photo is in the repository (photo/TCom_Aerials0022_XL.jpg, with permission from Textures.com; not under the MIT
+# License: photo/README.md). By the author's decision this workflow still runs the crop check only. The search of the
+# photo (tools/find_match.py) runs on your computer: bash tools/run.sh.
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  HF_HUB_DISABLE_TELEMETRY: "1"
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
+
+jobs:
+  crop:
+    name: the crop check
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install Python packages (PyTorch for the processor only)
+        run: |
+          python -m pip install "torch==2.7.0" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Restore the weights from GitHub's cache
+        id: weights
+        uses: actions/cache/restore@v4
+        with:
+          path: models/lightglue_superpoint
+          key: lightglue-superpoint-5f5f626efee99f37dbc9eafea879d24d297aeab8
+      - name: Get the weights (pinned revision; the tool checks the SHA-256 of each file)
+        run: python tools/fetch_model.py
+      - name: Keep the weights in GitHub's cache
+        if: steps.weights.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: models/lightglue_superpoint
+          key: lightglue-superpoint-5f5f626efee99f37dbc9eafea879d24d297aeab8
+      - name: The quick path (inputs, weights, crop check, comparison)
+        run: bash tools/run.sh --crop-only
+      - name: Table on the summary page
+        if: always()
+        shell: bash
+        run: python tools/compare_expected.py out/ >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: crop-check
+          path: out/

@@ -1,0 +1,9109 @@
+{
+ "about": "The measured map of every frame of the drone video (included video) to the stock photo Aerials0022. map_box_to_frame: 2 x 3 affine map from pixels of the photo box (L pixels minus (1775, 250)) to pixels of the 1280 x 720 video frame. Made by tools/make_match_video.py.",
+ "box_L": [
+  1775,
+  250,
+  2650,
+  470
+ ],
+ "region_L": [
+  1775,
+  286,
+  2650,
+  451
+ ],
+ "rule": {
+  "ncc_min": 0.2,
+  "margin_min": 0.1,
+  "moved_min": 4,
+  "skew_max_deg": 10.0,
+  "axis_ratio_max": 1.3
+ },
+ "check_band_photo_px": [
+  1.5,
+  6.0
+ ],
+ "ecc_bands_photo_px": [
+  [
+   4.0,
+   16.0
+  ],
+  [
+   1.5,
+   6.0
+  ]
+ ],
+ "frames": [
+  {
+   "frame": 232,
+   "time_s": 9.6667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5627,
+   "ecc_fine": 0.3133,
+   "video_px_per_photo_px": 0.9665,
+   "turn_deg": 5.667,
+   "skew_deg": 7.29,
+   "axis_ratio": 1.151,
+   "photo_center_x": 2065.04,
+   "photo_center_y": 323.36,
+   "ncc": 0.3044,
+   "moved_max": 0.0491,
+   "n_moved": 8,
+   "region_pixels": 108864,
+   "accepted": true,
+   "moved": [
+    0.0491,
+    -0.0559,
+    -0.0131,
+    -0.0073,
+    0.0065,
+    -0.0372,
+    0.0284,
+    0.0447
+   ],
+   "map_box_to_frame": [
+    [
+     0.941921,
+     -0.159836,
+     378.031617
+    ],
+    [
+     0.031523,
+     0.986411,
+     277.989392
+    ]
+   ],
+   "check_center_x": 2081.1,
+   "check_center_y": 351.5,
+   "check_score": 0.209,
+   "check_dx": -16.06,
+   "check_dy": -28.14
+  },
+  {
+   "frame": 233,
+   "time_s": 9.7083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5634,
+   "ecc_fine": 0.3045,
+   "video_px_per_photo_px": 0.9451,
+   "turn_deg": 7.249,
+   "skew_deg": 10.4,
+   "axis_ratio": 1.237,
+   "photo_center_x": 2056.19,
+   "photo_center_y": 322.55,
+   "ncc": 0.2794,
+   "moved_max": 0.0331,
+   "n_moved": 8,
+   "region_pixels": 106589,
+   "accepted": false,
+   "moved": [
+    0.0331,
+    -0.0467,
+    0.023,
+    -0.0416,
+    0.0141,
+    -0.0497,
+    0.013,
+    0.007
+   ],
+   "map_box_to_frame": [
+    [
+     0.902039,
+     -0.212071,
+     401.243767
+    ],
+    [
+     0.027796,
+     0.983776,
+     280.309421
+    ]
+   ]
+  },
+  {
+   "frame": 234,
+   "time_s": 9.75,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5705,
+   "ecc_fine": 0.3036,
+   "video_px_per_photo_px": 0.9424,
+   "turn_deg": 6.855,
+   "skew_deg": 9.31,
+   "axis_ratio": 1.197,
+   "photo_center_x": 2057.04,
+   "photo_center_y": 321.23,
+   "ncc": 0.2851,
+   "moved_max": 0.0798,
+   "n_moved": 8,
+   "region_pixels": 106866,
+   "accepted": true,
+   "moved": [
+    0.0798,
+    -0.025,
+    0.0009,
+    -0.0379,
+    0.0277,
+    -0.0307,
+    -0.0247,
+    0.023
+   ],
+   "map_box_to_frame": [
+    [
+     0.913614,
+     -0.19355,
+     395.613864
+    ],
+    [
+     0.03232,
+     0.965302,
+     281.627958
+    ]
+   ]
+  },
+  {
+   "frame": 235,
+   "time_s": 9.7917,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6221,
+   "ecc_fine": 0.3341,
+   "video_px_per_photo_px": 0.9253,
+   "turn_deg": 4.835,
+   "skew_deg": 5.06,
+   "axis_ratio": 1.126,
+   "photo_center_x": 2054.39,
+   "photo_center_y": 321.22,
+   "ncc": 0.3262,
+   "moved_max": 0.0559,
+   "n_moved": 8,
+   "region_pixels": 104976,
+   "accepted": true,
+   "moved": [
+    0.0559,
+    -0.0241,
+    0.0186,
+    -0.0385,
+    0.026,
+    -0.0207,
+    -0.0117,
+    -0.0099
+   ],
+   "map_box_to_frame": [
+    [
+     0.890673,
+     -0.121982,
+     399.343723
+    ],
+    [
+     0.034286,
+     0.956661,
+     281.786841
+    ]
+   ]
+  },
+  {
+   "frame": 236,
+   "time_s": 9.8333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5947,
+   "ecc_fine": 0.3121,
+   "video_px_per_photo_px": 0.9402,
+   "turn_deg": 9.292,
+   "skew_deg": 13.83,
+   "axis_ratio": 1.289,
+   "photo_center_x": 2053.03,
+   "photo_center_y": 320.52,
+   "ncc": 0.3091,
+   "moved_max": 0.0637,
+   "n_moved": 8,
+   "region_pixels": 108687,
+   "accepted": false,
+   "moved": [
+    0.0637,
+    -0.057,
+    0.0044,
+    -0.0311,
+    0.0119,
+    -0.0837,
+    -0.018,
+    0.0278
+   ],
+   "map_box_to_frame": [
+    [
+     0.920014,
+     -0.271869,
+     402.877669
+    ],
+    [
+     0.034221,
+     0.950736,
+     282.941371
+    ]
+   ]
+  },
+  {
+   "frame": 237,
+   "time_s": 9.875,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6087,
+   "ecc_fine": 0.342,
+   "video_px_per_photo_px": 0.9414,
+   "turn_deg": 5.688,
+   "skew_deg": 6.76,
+   "axis_ratio": 1.134,
+   "photo_center_x": 2062.36,
+   "photo_center_y": 320.96,
+   "ncc": 0.3327,
+   "moved_max": 0.0859,
+   "n_moved": 8,
+   "region_pixels": 109459,
+   "accepted": true,
+   "moved": [
+    0.0859,
+    -0.0646,
+    0.0098,
+    -0.0634,
+    0.0483,
+    -0.0593,
+    -0.02,
+    0.0027
+   ],
+   "map_box_to_frame": [
+    [
+     0.923576,
+     -0.150953,
+     384.816597
+    ],
+    [
+     0.036023,
+     0.953692,
+     281.475451
+    ]
+   ]
+  },
+  {
+   "frame": 238,
+   "time_s": 9.9167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6098,
+   "ecc_fine": 0.3423,
+   "video_px_per_photo_px": 0.9421,
+   "turn_deg": 4.251,
+   "skew_deg": 4.35,
+   "axis_ratio": 1.098,
+   "photo_center_x": 2063.71,
+   "photo_center_y": 320.06,
+   "ncc": 0.326,
+   "moved_max": 0.0626,
+   "n_moved": 8,
+   "region_pixels": 110417,
+   "accepted": true,
+   "moved": [
+    0.0523,
+    -0.0627,
+    0.0155,
+    -0.0309,
+    0.0296,
+    0.0147,
+    -0.0154,
+    0.0626
+   ],
+   "map_box_to_frame": [
+    [
+     0.917916,
+     -0.107499,
+     382.02113
+    ],
+    [
+     0.032314,
+     0.963212,
+     282.689393
+    ]
+   ]
+  },
+  {
+   "frame": 239,
+   "time_s": 9.9583,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5771,
+   "ecc_fine": 0.305,
+   "video_px_per_photo_px": 0.9468,
+   "turn_deg": 3.63,
+   "skew_deg": 3.21,
+   "axis_ratio": 1.093,
+   "photo_center_x": 2066.61,
+   "photo_center_y": 321.59,
+   "ncc": 0.2849,
+   "moved_max": 0.0307,
+   "n_moved": 8,
+   "region_pixels": 112515,
+   "accepted": true,
+   "moved": [
+    0.024,
+    -0.0855,
+    -0.0126,
+    -0.0545,
+    0.0307,
+    -0.0252,
+    -0.0067,
+    -0.0019
+   ],
+   "map_box_to_frame": [
+    [
+     0.914915,
+     -0.088544,
+     379.04262
+    ],
+    [
+     0.031454,
+     0.976838,
+     280.392913
+    ]
+   ]
+  },
+  {
+   "frame": 240,
+   "time_s": 10.0,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5855,
+   "ecc_fine": 0.3195,
+   "video_px_per_photo_px": 0.9493,
+   "turn_deg": 4.633,
+   "skew_deg": 5.04,
+   "axis_ratio": 1.103,
+   "photo_center_x": 2066.3,
+   "photo_center_y": 320.0,
+   "ncc": 0.3088,
+   "moved_max": 0.0499,
+   "n_moved": 8,
+   "region_pixels": 111314,
+   "accepted": true,
+   "moved": [
+    0.0493,
+    -0.0326,
+    0.0014,
+    -0.0242,
+    0.0499,
+    -0.0306,
+    0.0071,
+    -0.0013
+   ],
+   "map_box_to_frame": [
+    [
+     0.929998,
+     -0.120077,
+     376.998815
+    ],
+    [
+     0.033452,
+     0.96468,
+     282.229853
+    ]
+   ],
+   "check_center_x": 2170.3,
+   "check_center_y": 330.7,
+   "check_score": 2.007,
+   "check_dx": -104.0,
+   "check_dy": -10.7
+  },
+  {
+   "frame": 241,
+   "time_s": 10.0417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5934,
+   "ecc_fine": 0.3237,
+   "video_px_per_photo_px": 0.9486,
+   "turn_deg": 4.954,
+   "skew_deg": 5.54,
+   "axis_ratio": 1.118,
+   "photo_center_x": 2062.34,
+   "photo_center_y": 320.34,
+   "ncc": 0.3238,
+   "moved_max": 0.0487,
+   "n_moved": 8,
+   "region_pixels": 111656,
+   "accepted": true,
+   "moved": [
+    0.0297,
+    -0.0163,
+    -0.0011,
+    -0.0337,
+    0.0105,
+    -0.0185,
+    -0.0043,
+    0.0487
+   ],
+   "map_box_to_frame": [
+    [
+     0.924109,
+     -0.130086,
+     383.115422
+    ],
+    [
+     0.034008,
+     0.968905,
+     281.575127
+    ]
+   ]
+  },
+  {
+   "frame": 242,
+   "time_s": 10.0833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5542,
+   "ecc_fine": 0.2873,
+   "video_px_per_photo_px": 0.9562,
+   "turn_deg": 4.314,
+   "skew_deg": 4.26,
+   "axis_ratio": 1.092,
+   "photo_center_x": 2066.39,
+   "photo_center_y": 320.2,
+   "ncc": 0.278,
+   "moved_max": 0.0326,
+   "n_moved": 8,
+   "region_pixels": 114325,
+   "accepted": true,
+   "moved": [
+    0.0326,
+    -0.0359,
+    0.0048,
+    -0.0563,
+    -0.0112,
+    -0.0385,
+    -0.0147,
+    0.0052
+   ],
+   "map_box_to_frame": [
+    [
+     0.934281,
+     -0.109158,
+     374.920532
+    ],
+    [
+     0.034833,
+     0.974629,
+     280.927384
+    ]
+   ]
+  },
+  {
+   "frame": 243,
+   "time_s": 10.125,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.552,
+   "ecc_fine": 0.3252,
+   "video_px_per_photo_px": 0.9502,
+   "turn_deg": 4.783,
+   "skew_deg": 4.83,
+   "axis_ratio": 1.099,
+   "photo_center_x": 2063.43,
+   "photo_center_y": 320.02,
+   "ncc": 0.3122,
+   "moved_max": 0.0669,
+   "n_moved": 8,
+   "region_pixels": 112174,
+   "accepted": true,
+   "moved": [
+    0.0669,
+    -0.0358,
+    0.0331,
+    -0.0389,
+    0.0267,
+    -0.037,
+    -0.0082,
+    -0.0158
+   ],
+   "map_box_to_frame": [
+    [
+     0.931419,
+     -0.120914,
+     379.320413
+    ],
+    [
+     0.037722,
+     0.964368,
+     281.09241
+    ]
+   ]
+  },
+  {
+   "frame": 244,
+   "time_s": 10.1667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5549,
+   "ecc_fine": 0.3415,
+   "video_px_per_photo_px": 0.9341,
+   "turn_deg": 3.76,
+   "skew_deg": 2.91,
+   "axis_ratio": 1.11,
+   "photo_center_x": 2058.27,
+   "photo_center_y": 320.01,
+   "ncc": 0.333,
+   "moved_max": 0.0589,
+   "n_moved": 8,
+   "region_pixels": 110760,
+   "accepted": true,
+   "moved": [
+    0.0415,
+    -0.0136,
+    0.0589,
+    -0.0165,
+    0.021,
+    -0.0461,
+    -0.0141,
+    0.0101
+   ],
+   "map_box_to_frame": [
+    [
+     0.892354,
+     -0.087842,
+     392.875719
+    ],
+    [
+     0.034845,
+     0.974433,
+     281.404735
+    ]
+   ]
+  },
+  {
+   "frame": 245,
+   "time_s": 10.2083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.546,
+   "ecc_fine": 0.3231,
+   "video_px_per_photo_px": 0.936,
+   "turn_deg": 4.646,
+   "skew_deg": 4.86,
+   "axis_ratio": 1.135,
+   "photo_center_x": 2055.11,
+   "photo_center_y": 319.67,
+   "ncc": 0.2976,
+   "moved_max": 0.0368,
+   "n_moved": 8,
+   "region_pixels": 111487,
+   "accepted": true,
+   "moved": [
+    0.0278,
+    -0.0018,
+    0.0368,
+    -0.0507,
+    0.0219,
+    -0.0294,
+    -0.0157,
+    0.0257
+   ],
+   "map_box_to_frame": [
+    [
+     0.893983,
+     -0.119092,
+     397.384096
+    ],
+    [
+     0.032836,
+     0.975595,
+     282.337162
+    ]
+   ]
+  },
+  {
+   "frame": 246,
+   "time_s": 10.25,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5574,
+   "ecc_fine": 0.3085,
+   "video_px_per_photo_px": 0.9509,
+   "turn_deg": 5.554,
+   "skew_deg": 5.88,
+   "axis_ratio": 1.124,
+   "photo_center_x": 2064.53,
+   "photo_center_y": 320.71,
+   "ncc": 0.2885,
+   "moved_max": 0.0678,
+   "n_moved": 8,
+   "region_pixels": 113748,
+   "accepted": true,
+   "moved": [
+    0.0678,
+    0.0169,
+    0.0626,
+    -0.0208,
+    0.0255,
+    -0.0219,
+    -0.0228,
+    0.0496
+   ],
+   "map_box_to_frame": [
+    [
+     0.92626,
+     -0.143452,
+     381.465656
+    ],
+    [
+     0.040929,
+     0.969925,
+     279.065701
+    ]
+   ]
+  },
+  {
+   "frame": 247,
+   "time_s": 10.2917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5277,
+   "ecc_fine": 0.2863,
+   "video_px_per_photo_px": 0.9274,
+   "turn_deg": 4.812,
+   "skew_deg": 5.0,
+   "axis_ratio": 1.136,
+   "photo_center_x": 2053.37,
+   "photo_center_y": 320.33,
+   "ncc": 0.2514,
+   "moved_max": 0.0374,
+   "n_moved": 8,
+   "region_pixels": 109131,
+   "accepted": true,
+   "moved": [
+    0.0332,
+    0.015,
+    0.0276,
+    -0.0334,
+    0.0374,
+    -0.0277,
+    -0.0115,
+    0.0017
+   ],
+   "map_box_to_frame": [
+    [
+     0.886523,
+     -0.121935,
+     401.297918
+    ],
+    [
+     0.03397,
+     0.965459,
+     282.147741
+    ]
+   ]
+  },
+  {
+   "frame": 248,
+   "time_s": 10.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5456,
+   "ecc_fine": 0.318,
+   "video_px_per_photo_px": 0.9409,
+   "turn_deg": 4.439,
+   "skew_deg": 4.05,
+   "axis_ratio": 1.113,
+   "photo_center_x": 2058.54,
+   "photo_center_y": 319.74,
+   "ncc": 0.296,
+   "moved_max": 0.0682,
+   "n_moved": 8,
+   "region_pixels": 111384,
+   "accepted": true,
+   "moved": [
+    0.0383,
+    0.0141,
+    0.0682,
+    -0.0325,
+    0.0351,
+    -0.0538,
+    -0.0358,
+    0.0181
+   ],
+   "map_box_to_frame": [
+    [
+     0.904047,
+     -0.109,
+     390.770889
+    ],
+    [
+     0.036854,
+     0.974741,
+     281.073849
+    ]
+   ],
+   "check_center_x": 2088.2,
+   "check_center_y": 154.4,
+   "check_score": 0.696,
+   "check_dx": -29.66,
+   "check_dy": 165.34
+  },
+  {
+   "frame": 249,
+   "time_s": 10.375,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5519,
+   "ecc_fine": 0.3399,
+   "video_px_per_photo_px": 0.9531,
+   "turn_deg": 5.634,
+   "skew_deg": 6.32,
+   "axis_ratio": 1.135,
+   "photo_center_x": 2060.35,
+   "photo_center_y": 320.26,
+   "ncc": 0.3216,
+   "moved_max": 0.0648,
+   "n_moved": 8,
+   "region_pixels": 112947,
+   "accepted": true,
+   "moved": [
+    0.0294,
+    0.0336,
+    0.0648,
+    -0.0462,
+    0.0282,
+    -0.0373,
+    -0.0103,
+    0.0163
+   ],
+   "map_box_to_frame": [
+    [
+     0.92633,
+     -0.149038,
+     385.639549
+    ],
+    [
+     0.038469,
+     0.974363,
+     280.060801
+    ]
+   ]
+  },
+  {
+   "frame": 250,
+   "time_s": 10.4167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5412,
+   "ecc_fine": 0.3201,
+   "video_px_per_photo_px": 0.9479,
+   "turn_deg": 5.152,
+   "skew_deg": 5.36,
+   "axis_ratio": 1.108,
+   "photo_center_x": 2063.15,
+   "photo_center_y": 320.42,
+   "ncc": 0.3001,
+   "moved_max": 0.0573,
+   "n_moved": 8,
+   "region_pixels": 111961,
+   "accepted": true,
+   "moved": [
+    0.0559,
+    0.0372,
+    0.0573,
+    -0.0036,
+    -0.0004,
+    -0.0117,
+    -0.0078,
+    0.0425
+   ],
+   "map_box_to_frame": [
+    [
+     0.929208,
+     -0.13128,
+     380.997622
+    ],
+    [
+     0.039184,
+     0.961494,
+     280.497718
+    ]
+   ]
+  },
+  {
+   "frame": 251,
+   "time_s": 10.4583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5352,
+   "ecc_fine": 0.3129,
+   "video_px_per_photo_px": 0.9553,
+   "turn_deg": 6.205,
+   "skew_deg": 7.97,
+   "axis_ratio": 1.165,
+   "photo_center_x": 2062.31,
+   "photo_center_y": 321.06,
+   "ncc": 0.2913,
+   "moved_max": 0.0435,
+   "n_moved": 8,
+   "region_pixels": 113757,
+   "accepted": true,
+   "moved": [
+    0.0435,
+    0.0059,
+    0.031,
+    -0.0321,
+    0.0238,
+    -0.0174,
+    -0.0006,
+    -0.0213
+   ],
+   "map_box_to_frame": [
+    [
+     0.930257,
+     -0.173059,
+     384.528925
+    ],
+    [
+     0.03405,
+     0.974741,
+     280.45182
+    ]
+   ]
+  },
+  {
+   "frame": 252,
+   "time_s": 10.5,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5552,
+   "ecc_fine": 0.3322,
+   "video_px_per_photo_px": 0.9559,
+   "turn_deg": 5.851,
+   "skew_deg": 7.37,
+   "axis_ratio": 1.155,
+   "photo_center_x": 2064.08,
+   "photo_center_y": 321.25,
+   "ncc": 0.3193,
+   "moved_max": 0.0366,
+   "n_moved": 8,
+   "region_pixels": 113677,
+   "accepted": true,
+   "moved": [
+    0.0177,
+    -0.0196,
+    0.0321,
+    -0.03,
+    0.0366,
+    -0.0103,
+    -0.0171,
+    0.0127
+   ],
+   "map_box_to_frame": [
+    [
+     0.928798,
+     -0.162178,
+     382.55561
+    ],
+    [
+     0.033224,
+     0.977937,
+     280.213081
+    ]
+   ]
+  },
+  {
+   "frame": 253,
+   "time_s": 10.5417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5291,
+   "ecc_fine": 0.3209,
+   "video_px_per_photo_px": 0.9605,
+   "turn_deg": 4.922,
+   "skew_deg": 5.39,
+   "axis_ratio": 1.12,
+   "photo_center_x": 2068.89,
+   "photo_center_y": 323.05,
+   "ncc": 0.3083,
+   "moved_max": 0.0634,
+   "n_moved": 8,
+   "region_pixels": 115142,
+   "accepted": true,
+   "moved": [
+    0.006,
+    0.03,
+    0.0634,
+    -0.0216,
+    0.017,
+    -0.0502,
+    0.009,
+    0.0058
+   ],
+   "map_box_to_frame": [
+    [
+     0.932291,
+     -0.13018,
+     375.017376
+    ],
+    [
+     0.03489,
+     0.984602,
+     277.325533
+    ]
+   ]
+  },
+  {
+   "frame": 254,
+   "time_s": 10.5833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5447,
+   "ecc_fine": 0.3155,
+   "video_px_per_photo_px": 0.9518,
+   "turn_deg": 7.27,
+   "skew_deg": 9.75,
+   "axis_ratio": 1.198,
+   "photo_center_x": 2063.91,
+   "photo_center_y": 322.76,
+   "ncc": 0.3164,
+   "moved_max": 0.071,
+   "n_moved": 8,
+   "region_pixels": 112727,
+   "accepted": true,
+   "moved": [
+    0.0089,
+    0.002,
+    0.0392,
+    -0.0015,
+    0.0117,
+    -0.0472,
+    0.0062,
+    0.071
+   ],
+   "map_box_to_frame": [
+    [
+     0.931057,
+     -0.205198,
+     385.441308
+    ],
+    [
+     0.036691,
+     0.964968,
+     278.689432
+    ]
+   ]
+  },
+  {
+   "frame": 255,
+   "time_s": 10.625,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5265,
+   "ecc_fine": 0.3039,
+   "video_px_per_photo_px": 0.939,
+   "turn_deg": 2.493,
+   "skew_deg": 0.21,
+   "axis_ratio": 1.049,
+   "photo_center_x": 2073.48,
+   "photo_center_y": 324.46,
+   "ncc": 0.2928,
+   "moved_max": 0.07,
+   "n_moved": 8,
+   "region_pixels": 111729,
+   "accepted": true,
+   "moved": [
+    0.0533,
+    0.0247,
+    0.07,
+    -0.0122,
+    0.0181,
+    -0.043,
+    0.0142,
+    0.0244
+   ],
+   "map_box_to_frame": [
+    [
+     0.916006,
+     -0.043556,
+     369.336611
+    ],
+    [
+     0.038139,
+     0.960737,
+     276.578235
+    ]
+   ]
+  },
+  {
+   "frame": 256,
+   "time_s": 10.6667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5039,
+   "ecc_fine": 0.296,
+   "video_px_per_photo_px": 0.9503,
+   "turn_deg": 2.513,
+   "skew_deg": 0.79,
+   "axis_ratio": 1.056,
+   "photo_center_x": 2080.85,
+   "photo_center_y": 325.67,
+   "ncc": 0.273,
+   "moved_max": 0.0372,
+   "n_moved": 8,
+   "region_pixels": 115161,
+   "accepted": true,
+   "moved": [
+    0.0128,
+    0.0296,
+    0.0372,
+    -0.0479,
+    0.0289,
+    -0.0115,
+    -0.0184,
+    -0.0093
+   ],
+   "map_box_to_frame": [
+    [
+     0.924884,
+     -0.049347,
+     360.362213
+    ],
+    [
+     0.034001,
+     0.974535,
+     275.357023
+    ]
+   ]
+  },
+  {
+   "frame": 257,
+   "time_s": 10.7083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5218,
+   "ecc_fine": 0.3015,
+   "video_px_per_photo_px": 0.9488,
+   "turn_deg": 1.232,
+   "skew_deg": 2.18,
+   "axis_ratio": 1.058,
+   "photo_center_x": 2086.02,
+   "photo_center_y": 327.28,
+   "ncc": 0.2866,
+   "moved_max": 0.0455,
+   "n_moved": 8,
+   "region_pixels": 114846,
+   "accepted": true,
+   "moved": [
+    0.0236,
+    0.0046,
+    0.0442,
+    -0.0024,
+    0.016,
+    -0.0281,
+    -0.0032,
+    0.0455
+   ],
+   "map_box_to_frame": [
+    [
+     0.929059,
+     -0.002782,
+     350.76287
+    ],
+    [
+     0.038043,
+     0.968929,
+     272.787083
+    ]
+   ]
+  },
+  {
+   "frame": 258,
+   "time_s": 10.75,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5275,
+   "ecc_fine": 0.2822,
+   "video_px_per_photo_px": 0.9405,
+   "turn_deg": 2.256,
+   "skew_deg": 0.24,
+   "axis_ratio": 1.036,
+   "photo_center_x": 2085.98,
+   "photo_center_y": 328.56,
+   "ncc": 0.2784,
+   "moved_max": 0.0595,
+   "n_moved": 8,
+   "region_pixels": 113110,
+   "accepted": true,
+   "moved": [
+    0.0073,
+    -0.0299,
+    0.0595,
+    -0.0364,
+    0.0127,
+    -0.0007,
+    0.0026,
+    0.0178
+   ],
+   "map_box_to_frame": [
+    [
+     0.923439,
+     -0.035695,
+     355.13429
+    ],
+    [
+     0.038356,
+     0.95647,
+     272.427693
+    ]
+   ]
+  },
+  {
+   "frame": 259,
+   "time_s": 10.7917,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5103,
+   "ecc_fine": 0.2598,
+   "video_px_per_photo_px": 0.9426,
+   "turn_deg": 2.216,
+   "skew_deg": 0.32,
+   "axis_ratio": 1.025,
+   "photo_center_x": 2091.12,
+   "photo_center_y": 329.78,
+   "ncc": 0.2552,
+   "moved_max": 0.0654,
+   "n_moved": 8,
+   "region_pixels": 113848,
+   "accepted": true,
+   "moved": [
+    0.0111,
+    -0.0147,
+    0.0654,
+    -0.0144,
+    0.0172,
+    -0.0357,
+    -0.0132,
+    0.0323
+   ],
+   "map_box_to_frame": [
+    [
+     0.930748,
+     -0.034261,
+     348.007771
+    ],
+    [
+     0.038641,
+     0.953244,
+     271.235519
+    ]
+   ]
+  },
+  {
+   "frame": 260,
+   "time_s": 10.8333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.4861,
+   "ecc_fine": 0.2509,
+   "video_px_per_photo_px": 0.9488,
+   "turn_deg": 2.432,
+   "skew_deg": 0.46,
+   "axis_ratio": 1.045,
+   "photo_center_x": 2097.53,
+   "photo_center_y": 332.07,
+   "ncc": 0.2367,
+   "moved_max": 0.053,
+   "n_moved": 8,
+   "region_pixels": 116554,
+   "accepted": true,
+   "moved": [
+    -0.0308,
+    -0.0086,
+    0.053,
+    -0.0405,
+    0.0497,
+    -0.0012,
+    0.0046,
+    0.0313
+   ],
+   "map_box_to_frame": [
+    [
+     0.927806,
+     -0.044946,
+     343.941374
+    ],
+    [
+     0.035599,
+     0.968465,
+     268.53662
+    ]
+   ]
+  },
+  {
+   "frame": 261,
+   "time_s": 10.875,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.4888,
+   "ecc_fine": 0.2652,
+   "video_px_per_photo_px": 0.9615,
+   "turn_deg": 3.915,
+   "skew_deg": 3.85,
+   "axis_ratio": 1.084,
+   "photo_center_x": 2099.61,
+   "photo_center_y": 335.49,
+   "ncc": 0.237,
+   "moved_max": 0.0374,
+   "n_moved": 8,
+   "region_pixels": 119184,
+   "accepted": true,
+   "moved": [
+    -0.0158,
+    0.0275,
+    0.0283,
+    -0.0318,
+    -0.0106,
+    -0.0242,
+    0.0151,
+    0.0374
+   ],
+   "map_box_to_frame": [
+    [
+     0.940624,
+     -0.09943,
+     342.667253
+    ],
+    [
+     0.031981,
+     0.979364,
+     265.392832
+    ]
+   ]
+  },
+  {
+   "frame": 262,
+   "time_s": 10.9167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.4637,
+   "ecc_fine": 0.2297,
+   "video_px_per_photo_px": 0.9011,
+   "turn_deg": 3.963,
+   "skew_deg": 1.95,
+   "axis_ratio": 1.088,
+   "photo_center_x": 2091.15,
+   "photo_center_y": 337.98,
+   "ncc": 0.2129,
+   "moved_max": 0.0573,
+   "n_moved": 8,
+   "region_pixels": 108798,
+   "accepted": true,
+   "moved": [
+    0.0313,
+    0.0573,
+    0.0483,
+    -0.0297,
+    0.0181,
+    -0.0374,
+    -0.0125,
+    0.006
+   ],
+   "map_box_to_frame": [
+    [
+     0.866109,
+     -0.079988,
+     372.718072
+    ],
+    [
+     0.044673,
+     0.933351,
+     263.259504
+    ]
+   ]
+  },
+  {
+   "frame": 263,
+   "time_s": 10.9583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.4298,
+   "ecc_fine": 0.2324,
+   "video_px_per_photo_px": 0.8982,
+   "turn_deg": 3.066,
+   "skew_deg": 3.69,
+   "axis_ratio": 1.104,
+   "photo_center_x": 2097.14,
+   "photo_center_y": 351.5,
+   "ncc": 0.2105,
+   "moved_max": 0.0557,
+   "n_moved": 8,
+   "region_pixels": 108852,
+   "accepted": true,
+   "moved": [
+    -0.0165,
+    0.0557,
+    0.0057,
+    0.0107,
+    0.0071,
+    -0.0075,
+    0.0489,
+    0.0256
+   ],
+   "map_box_to_frame": [
+    [
+     0.862556,
+     -0.021044,
+     363.769432
+    ],
+    [
+     0.07515,
+     0.933531,
+     240.536153
+    ]
+   ]
+  },
+  {
+   "frame": 264,
+   "time_s": 11.0,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.4701,
+   "ecc_fine": 0.2169,
+   "video_px_per_photo_px": 0.9,
+   "turn_deg": -0.202,
+   "skew_deg": 6.11,
+   "axis_ratio": 1.151,
+   "photo_center_x": 2108.91,
+   "photo_center_y": 344.74,
+   "ncc": 0.2197,
+   "moved_max": 0.0549,
+   "n_moved": 8,
+   "region_pixels": 109482,
+   "accepted": true,
+   "moved": [
+    0.019,
+    0.0549,
+    0.026,
+    -0.0253,
+    0.0021,
+    0.0095,
+    -0.0258,
+    0.0028
+   ],
+   "map_box_to_frame": [
+    [
+     0.860919,
+     0.051413,
+     347.155461
+    ],
+    [
+     0.04505,
+     0.943518,
+     255.064384
+    ]
+   ],
+   "check_center_x": 2189.9,
+   "check_center_y": 253.9,
+   "check_score": 0.0,
+   "check_dx": -80.99,
+   "check_dy": 90.84
+  },
+  {
+   "frame": 265,
+   "time_s": 11.0417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.4657,
+   "ecc_fine": 0.2623,
+   "video_px_per_photo_px": 1.005,
+   "turn_deg": 3.776,
+   "skew_deg": 3.38,
+   "axis_ratio": 1.066,
+   "photo_center_x": 2120.62,
+   "photo_center_y": 349.99,
+   "ncc": 0.2281,
+   "moved_max": 0.0614,
+   "n_moved": 8,
+   "region_pixels": 126705,
+   "accepted": true,
+   "moved": [
+    0.0614,
+    -0.0197,
+    0.0478,
+    -0.0191,
+    -0.0316,
+    -0.0538,
+    -0.018,
+    0.0173
+   ],
+   "map_box_to_frame": [
+    [
+     1.017093,
+     -0.095007,
+     297.471106
+    ],
+    [
+     0.03744,
+     0.989551,
+     247.614755
+    ]
+   ]
+  },
+  {
+   "frame": 266,
+   "time_s": 11.0833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.4732,
+   "ecc_fine": 0.2324,
+   "video_px_per_photo_px": 0.9667,
+   "turn_deg": 2.649,
+   "skew_deg": 0.44,
+   "axis_ratio": 1.015,
+   "photo_center_x": 2135.03,
+   "photo_center_y": 351.63,
+   "ncc": 0.2242,
+   "moved_max": 0.0727,
+   "n_moved": 8,
+   "region_pixels": 122999,
+   "accepted": true,
+   "moved": [
+    0.0201,
+    0.0227,
+    0.0602,
+    -0.0082,
+    0.0727,
+    -0.0157,
+    -0.0027,
+    0.0044
+   ],
+   "map_box_to_frame": [
+    [
+     0.959767,
+     -0.048671,
+     298.903802
+    ],
+    [
+     0.0407,
+     0.971583,
+     246.107622
+    ]
+   ]
+  },
+  {
+   "frame": 267,
+   "time_s": 11.125,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.4792,
+   "ecc_fine": 0.2501,
+   "video_px_per_photo_px": 1.0174,
+   "turn_deg": 2.765,
+   "skew_deg": 1.75,
+   "axis_ratio": 1.031,
+   "photo_center_x": 2136.47,
+   "photo_center_y": 356.68,
+   "ncc": 0.2141,
+   "moved_max": 0.0516,
+   "n_moved": 8,
+   "region_pixels": 132468,
+   "accepted": true,
+   "moved": [
+    0.0322,
+    -0.0114,
+    0.0253,
+    -0.0298,
+    0.0091,
+    -0.0402,
+    0.0104,
+    0.0516
+   ],
+   "map_box_to_frame": [
+    [
+     1.019056,
+     -0.064548,
+     278.031147
+    ],
+    [
+     0.033617,
+     1.013558,
+     239.220933
+    ]
+   ]
+  },
+  {
+   "frame": 268,
+   "time_s": 11.1667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5269,
+   "ecc_fine": 0.263,
+   "video_px_per_photo_px": 1.0109,
+   "turn_deg": 2.215,
+   "skew_deg": 0.63,
+   "axis_ratio": 1.052,
+   "photo_center_x": 2146.26,
+   "photo_center_y": 359.0,
+   "ncc": 0.2259,
+   "moved_max": 0.0563,
+   "n_moved": 8,
+   "region_pixels": 135114,
+   "accepted": true,
+   "moved": [
+    0.0131,
+    0.0112,
+    0.042,
+    -0.0506,
+    0.0563,
+    -0.0642,
+    -0.0268,
+    0.0045
+   ],
+   "map_box_to_frame": [
+    [
+     0.985711,
+     -0.045605,
+     278.515324
+    ],
+    [
+     0.032572,
+     1.035219,
+     234.56891
+    ]
+   ]
+  },
+  {
+   "frame": 269,
+   "time_s": 11.2083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5299,
+   "ecc_fine": 0.2559,
+   "video_px_per_photo_px": 0.9915,
+   "turn_deg": 2.897,
+   "skew_deg": 0.02,
+   "axis_ratio": 1.019,
+   "photo_center_x": 2153.43,
+   "photo_center_y": 362.41,
+   "ncc": 0.2603,
+   "moved_max": 0.0393,
+   "n_moved": 8,
+   "region_pixels": 130219,
+   "accepted": true,
+   "moved": [
+    0.0393,
+    0.0319,
+    0.0154,
+    -0.0347,
+    0.0224,
+    -0.0278,
+    -0.0157,
+    -0.0075
+   ],
+   "map_box_to_frame": [
+    [
+     0.981021,
+     -0.050787,
+     273.958437
+    ],
+    [
+     0.049438,
+     0.999579,
+     228.429307
+    ]
+   ]
+  },
+  {
+   "frame": 270,
+   "time_s": 11.25,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5234,
+   "ecc_fine": 0.2705,
+   "video_px_per_photo_px": 1.0926,
+   "turn_deg": 2.205,
+   "skew_deg": 0.94,
+   "axis_ratio": 1.039,
+   "photo_center_x": 2160.97,
+   "photo_center_y": 368.11,
+   "ncc": 0.2401,
+   "moved_max": 0.0294,
+   "n_moved": 8,
+   "region_pixels": 153026,
+   "accepted": true,
+   "moved": [
+    -0.0091,
+    -0.0358,
+    0.0294,
+    -0.0678,
+    -0.0239,
+    -0.0817,
+    -0.0305,
+    0.0069
+   ],
+   "map_box_to_frame": [
+    [
+     1.073684,
+     -0.051774,
+     231.208797
+    ],
+    [
+     0.032334,
+     1.110333,
+     215.883203
+    ]
+   ]
+  },
+  {
+   "frame": 271,
+   "time_s": 11.2917,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5258,
+   "ecc_fine": 0.2631,
+   "video_px_per_photo_px": 1.073,
+   "turn_deg": 1.047,
+   "skew_deg": 2.48,
+   "axis_ratio": 1.059,
+   "photo_center_x": 2173.28,
+   "photo_center_y": 372.12,
+   "ncc": 0.258,
+   "moved_max": 0.049,
+   "n_moved": 8,
+   "region_pixels": 151656,
+   "accepted": true,
+   "moved": [
+    -0.0016,
+    -0.0256,
+    0.049,
+    -0.0436,
+    0.0398,
+    -0.0554,
+    -0.0199,
+    -0.0183
+   ],
+   "map_box_to_frame": [
+    [
+     1.052586,
+     0.003244,
+     219.87506
+    ],
+    [
+     0.042469,
+     1.093902,
+     208.999017
+    ]
+   ]
+  },
+  {
+   "frame": 272,
+   "time_s": 11.3333,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.521,
+   "ecc_fine": 0.2667,
+   "video_px_per_photo_px": 1.0593,
+   "turn_deg": 3.121,
+   "skew_deg": 0.37,
+   "axis_ratio": 1.119,
+   "photo_center_x": 2168.82,
+   "photo_center_y": 376.22,
+   "ncc": 0.2597,
+   "moved_max": 0.0636,
+   "n_moved": 8,
+   "region_pixels": 151741,
+   "accepted": true,
+   "moved": [
+    0.0447,
+    -0.0229,
+    0.0132,
+    -0.0297,
+    0.0636,
+    -0.0472,
+    0.0013,
+    -0.0124
+   ],
+   "map_box_to_frame": [
+    [
+     0.99981,
+     -0.057591,
+     253.025678
+    ],
+    [
+     0.057924,
+     1.119035,
+     195.441237
+    ]
+   ],
+   "check_center_x": 2401.7,
+   "check_center_y": 314.0,
+   "check_score": 0.845,
+   "check_dx": -232.88,
+   "check_dy": 62.22
+  },
+  {
+   "frame": 273,
+   "time_s": 11.375,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5281,
+   "ecc_fine": 0.3037,
+   "video_px_per_photo_px": 1.0628,
+   "turn_deg": 2.32,
+   "skew_deg": 2.56,
+   "axis_ratio": 1.1,
+   "photo_center_x": 2174.51,
+   "photo_center_y": 382.0,
+   "ncc": 0.2756,
+   "moved_max": 0.0538,
+   "n_moved": 8,
+   "region_pixels": 152373,
+   "accepted": true,
+   "moved": [
+    0.0403,
+    0.0035,
+    0.0538,
+    0.0028,
+    0.0071,
+    -0.0298,
+    0.0195,
+    -0.0271
+   ],
+   "map_box_to_frame": [
+    [
+     1.01728,
+     -0.02121,
+     235.888085
+    ],
+    [
+     0.064927,
+     1.108932,
+     187.180428
+    ]
+   ]
+  },
+  {
+   "frame": 274,
+   "time_s": 11.4167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5365,
+   "ecc_fine": 0.2949,
+   "video_px_per_photo_px": 1.1275,
+   "turn_deg": 4.395,
+   "skew_deg": 2.61,
+   "axis_ratio": 1.104,
+   "photo_center_x": 2190.21,
+   "photo_center_y": 383.14,
+   "ncc": 0.2889,
+   "moved_max": 0.0633,
+   "n_moved": 8,
+   "region_pixels": 169455,
+   "accepted": true,
+   "moved": [
+    0.0264,
+    -0.0383,
+    0.0633,
+    -0.0429,
+    0.0045,
+    -0.054,
+    -0.0054,
+    -0.0062
+   ],
+   "map_box_to_frame": [
+    [
+     1.078135,
+     -0.115849,
+     207.268926
+    ],
+    [
+     0.05716,
+     1.17293,
+     179.605252
+    ]
+   ]
+  },
+  {
+   "frame": 275,
+   "time_s": 11.4583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5487,
+   "ecc_fine": 0.3449,
+   "video_px_per_photo_px": 1.1244,
+   "turn_deg": 1.8,
+   "skew_deg": 4.12,
+   "axis_ratio": 1.137,
+   "photo_center_x": 2184.73,
+   "photo_center_y": 393.42,
+   "ncc": 0.3241,
+   "moved_max": 0.0527,
+   "n_moved": 8,
+   "region_pixels": 169710,
+   "accepted": true,
+   "moved": [
+    0.0247,
+    0.0179,
+    0.0527,
+    0.0342,
+    -0.0575,
+    0.0232,
+    0.0157,
+    -0.0626
+   ],
+   "map_box_to_frame": [
+    [
+     1.06482,
+     0.003115,
+     202.768624
+    ],
+    [
+     0.073909,
+     1.187577,
+     158.897561
+    ]
+   ]
+  },
+  {
+   "frame": 276,
+   "time_s": 11.5,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5555,
+   "ecc_fine": 0.3269,
+   "video_px_per_photo_px": 1.2346,
+   "turn_deg": 6.127,
+   "skew_deg": 6.73,
+   "axis_ratio": 1.147,
+   "photo_center_x": 2212.06,
+   "photo_center_y": 392.41,
+   "ncc": 0.3348,
+   "moved_max": 0.0432,
+   "n_moved": 8,
+   "region_pixels": 188450,
+   "accepted": true,
+   "moved": [
+    0.0432,
+    -0.0744,
+    0.0349,
+    0.0045,
+    -0.0099,
+    -0.0456,
+    -0.0116,
+    0.0363
+   ],
+   "map_box_to_frame": [
+    [
+     1.194849,
+     -0.208961,
+     147.042677
+    ],
+    [
+     0.055189,
+     1.26603,
+     155.081432
+    ]
+   ]
+  },
+  {
+   "frame": 277,
+   "time_s": 11.5417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5884,
+   "ecc_fine": 0.3571,
+   "video_px_per_photo_px": 1.2713,
+   "turn_deg": 4.701,
+   "skew_deg": 3.72,
+   "axis_ratio": 1.104,
+   "photo_center_x": 2219.36,
+   "photo_center_y": 396.46,
+   "ncc": 0.3766,
+   "moved_max": 0.0376,
+   "n_moved": 8,
+   "region_pixels": 193888,
+   "accepted": true,
+   "moved": [
+    0.0219,
+    -0.0835,
+    0.0376,
+    0.0327,
+    0.0055,
+    -0.0576,
+    -0.017,
+    0.0306
+   ],
+   "map_box_to_frame": [
+    [
+     1.224332,
+     -0.149377,
+     117.339082
+    ],
+    [
+     0.059269,
+     1.312805,
+     140.890459
+    ]
+   ]
+  },
+  {
+   "frame": 278,
+   "time_s": 11.5833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5915,
+   "ecc_fine": 0.3657,
+   "video_px_per_photo_px": 1.291,
+   "turn_deg": 5.886,
+   "skew_deg": 5.97,
+   "axis_ratio": 1.14,
+   "photo_center_x": 2225.58,
+   "photo_center_y": 401.23,
+   "ncc": 0.382,
+   "moved_max": 0.0609,
+   "n_moved": 8,
+   "region_pixels": 197225,
+   "accepted": true,
+   "moved": [
+    0.0399,
+    -0.0726,
+    0.0609,
+    0.0222,
+    -0.0018,
+    -0.0241,
+    0.009,
+    0.0398
+   ],
+   "map_box_to_frame": [
+    [
+     1.243151,
+     -0.204962,
+     110.355955
+    ],
+    [
+     0.060417,
+     1.330806,
+     131.015698
+    ]
+   ]
+  },
+  {
+   "frame": 279,
+   "time_s": 11.625,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6052,
+   "ecc_fine": 0.362,
+   "video_px_per_photo_px": 1.346,
+   "turn_deg": 2.887,
+   "skew_deg": 0.01,
+   "axis_ratio": 1.08,
+   "photo_center_x": 2233.3,
+   "photo_center_y": 405.94,
+   "ncc": 0.385,
+   "moved_max": 0.0219,
+   "n_moved": 8,
+   "region_pixels": 205035,
+   "accepted": true,
+   "moved": [
+    0.0219,
+    -0.0558,
+    0.0042,
+    -0.0222,
+    -0.0125,
+    -0.0648,
+    0.0023,
+    -0.0033
+   ],
+   "map_box_to_frame": [
+    [
+     1.293284,
+     -0.07055,
+     57.7937
+    ],
+    [
+     0.065159,
+     1.397352,
+     111.729802
+    ]
+   ]
+  },
+  {
+   "frame": 280,
+   "time_s": 11.6667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6209,
+   "ecc_fine": 0.3782,
+   "video_px_per_photo_px": 1.3519,
+   "turn_deg": 2.22,
+   "skew_deg": 2.48,
+   "axis_ratio": 1.095,
+   "photo_center_x": 2235.75,
+   "photo_center_y": 411.56,
+   "ncc": 0.3714,
+   "moved_max": 0.019,
+   "n_moved": 8,
+   "region_pixels": 205889,
+   "accepted": true,
+   "moved": [
+    0.0039,
+    -0.0667,
+    0.019,
+    -0.0033,
+    0.0141,
+    -0.0082,
+    0.0046,
+    -0.0119
+   ],
+   "map_box_to_frame": [
+    [
+     1.297361,
+     -0.025238,
+     45.823799
+    ],
+    [
+     0.079609,
+     1.407219,
+     95.469432
+    ]
+   ],
+   "check_center_x": 2230.6,
+   "check_center_y": 407.4,
+   "check_score": 20.279,
+   "check_dx": 5.15,
+   "check_dy": 4.16
+  },
+  {
+   "frame": 281,
+   "time_s": 11.7083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6208,
+   "ecc_fine": 0.3651,
+   "video_px_per_photo_px": 1.4008,
+   "turn_deg": 3.86,
+   "skew_deg": 1.53,
+   "axis_ratio": 1.101,
+   "photo_center_x": 2247.07,
+   "photo_center_y": 413.41,
+   "ncc": 0.3676,
+   "moved_max": 0.0471,
+   "n_moved": 8,
+   "region_pixels": 213564,
+   "accepted": true,
+   "moved": [
+    -0.0074,
+    -0.0301,
+    0.0037,
+    0.0471,
+    -0.0268,
+    -0.0285,
+    -0.0009,
+    0.032
+   ],
+   "map_box_to_frame": [
+    [
+     1.335876,
+     -0.117444,
+     28.070587
+    ],
+    [
+     0.071364,
+     1.462561,
+     86.819283
+    ]
+   ]
+  },
+  {
+   "frame": 282,
+   "time_s": 11.75,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6297,
+   "ecc_fine": 0.3905,
+   "video_px_per_photo_px": 1.4399,
+   "turn_deg": 3.696,
+   "skew_deg": 0.65,
+   "axis_ratio": 1.093,
+   "photo_center_x": 2255.26,
+   "photo_center_y": 416.17,
+   "ncc": 0.4003,
+   "moved_max": 0.0408,
+   "n_moved": 8,
+   "region_pixels": 218882,
+   "accepted": true,
+   "moved": [
+    -0.0071,
+    -0.0545,
+    0.0205,
+    -0.0072,
+    0.0408,
+    -0.0827,
+    -0.0063,
+    0.0255
+   ],
+   "map_box_to_frame": [
+    [
+     1.37521,
+     -0.105229,
+     -3.478382
+    ],
+    [
+     0.080623,
+     1.501567,
+     71.262782
+    ]
+   ]
+  },
+  {
+   "frame": 283,
+   "time_s": 11.7917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6572,
+   "ecc_fine": 0.4304,
+   "video_px_per_photo_px": 1.4675,
+   "turn_deg": 4.433,
+   "skew_deg": 1.79,
+   "axis_ratio": 1.082,
+   "photo_center_x": 2263.75,
+   "photo_center_y": 420.75,
+   "ncc": 0.4305,
+   "moved_max": 0.0543,
+   "n_moved": 8,
+   "region_pixels": 221678,
+   "accepted": true,
+   "moved": [
+    -0.0101,
+    -0.054,
+    0.0543,
+    0.0161,
+    0.0358,
+    -0.0331,
+    -0.0073,
+    -0.0064
+   ],
+   "map_box_to_frame": [
+    [
+     1.413099,
+     -0.140524,
+     -27.156875
+    ],
+    [
+     0.086513,
+     1.515364,
+     58.462251
+    ]
+   ]
+  },
+  {
+   "frame": 284,
+   "time_s": 11.8333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6632,
+   "ecc_fine": 0.4527,
+   "video_px_per_photo_px": 1.4831,
+   "turn_deg": 4.434,
+   "skew_deg": 2.12,
+   "axis_ratio": 1.089,
+   "photo_center_x": 2269.72,
+   "photo_center_y": 424.25,
+   "ncc": 0.4492,
+   "moved_max": 0.0772,
+   "n_moved": 8,
+   "region_pixels": 224214,
+   "accepted": true,
+   "moved": [
+    0.0034,
+    -0.0565,
+    0.0318,
+    0.0212,
+    0.0772,
+    -0.0047,
+    -0.007,
+    0.0286
+   ],
+   "map_box_to_frame": [
+    [
+     1.425337,
+     -0.146446,
+     -40.119583
+    ],
+    [
+     0.083066,
+     1.53468,
+     50.984433
+    ]
+   ],
+   "check_center_x": 2261.1,
+   "check_center_y": 424.6,
+   "check_score": 32.3,
+   "check_dx": 8.62,
+   "check_dy": -0.35
+  },
+  {
+   "frame": 285,
+   "time_s": 11.875,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6692,
+   "ecc_fine": 0.4531,
+   "video_px_per_photo_px": 1.4809,
+   "turn_deg": 1.642,
+   "skew_deg": 3.85,
+   "axis_ratio": 1.118,
+   "photo_center_x": 2268.24,
+   "photo_center_y": 428.37,
+   "ncc": 0.4373,
+   "moved_max": 0.0527,
+   "n_moved": 8,
+   "region_pixels": 226156,
+   "accepted": true,
+   "moved": [
+    -0.0115,
+    -0.0578,
+    0.0527,
+    0.0218,
+    0.0516,
+    -0.0071,
+    -0.0173,
+    0.0184
+   ],
+   "map_box_to_frame": [
+    [
+     1.414945,
+     0.005297,
+     -59.350237
+    ],
+    [
+     0.090315,
+     1.550179,
+     38.447484
+    ]
+   ]
+  },
+  {
+   "frame": 286,
+   "time_s": 11.9167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6898,
+   "ecc_fine": 0.4623,
+   "video_px_per_photo_px": 1.5,
+   "turn_deg": 3.54,
+   "skew_deg": 0.79,
+   "axis_ratio": 1.125,
+   "photo_center_x": 2276.38,
+   "photo_center_y": 428.68,
+   "ncc": 0.4512,
+   "moved_max": 0.038,
+   "n_moved": 8,
+   "region_pixels": 231609,
+   "accepted": true,
+   "moved": [
+    0.0115,
+    -0.0376,
+    0.038,
+    0.02,
+    0.035,
+    -0.0227,
+    -0.0058,
+    0.0107
+   ],
+   "map_box_to_frame": [
+    [
+     1.412966,
+     -0.10854,
+     -49.538181
+    ],
+    [
+     0.077026,
+     1.58643,
+     37.417223
+    ]
+   ]
+  },
+  {
+   "frame": 287,
+   "time_s": 11.9583,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6686,
+   "ecc_fine": 0.4317,
+   "video_px_per_photo_px": 1.5518,
+   "turn_deg": 3.882,
+   "skew_deg": 1.77,
+   "axis_ratio": 1.08,
+   "photo_center_x": 2285.87,
+   "photo_center_y": 431.91,
+   "ncc": 0.436,
+   "moved_max": 0.0593,
+   "n_moved": 8,
+   "region_pixels": 233674,
+   "accepted": true,
+   "moved": [
+    0.0343,
+    -0.0256,
+    0.0252,
+    0.0593,
+    0.0592,
+    -0.0009,
+    -0.0304,
+    -0.0014
+   ],
+   "map_box_to_frame": [
+    [
+     1.496279,
+     -0.132684,
+     -100.774245
+    ],
+    [
+     0.07756,
+     1.602418,
+     28.381488
+    ]
+   ]
+  },
+  {
+   "frame": 288,
+   "time_s": 12.0,
+   "measured": true,
+   "start": "search placement",
+   "ecc_coarse": 0.6714,
+   "ecc_fine": 0.4656,
+   "video_px_per_photo_px": 1.5733,
+   "turn_deg": 4.654,
+   "skew_deg": 2.89,
+   "axis_ratio": 1.068,
+   "photo_center_x": 2293.26,
+   "photo_center_y": 434.68,
+   "ncc": 0.4681,
+   "moved_max": 0.072,
+   "n_moved": 8,
+   "region_pixels": 234298,
+   "accepted": true,
+   "moved": [
+    0.0176,
+    -0.0666,
+    0.0098,
+    -0.0063,
+    0.072,
+    -0.0252,
+    -0.0253,
+    0.0088
+   ],
+   "map_box_to_frame": [
+    [
+     1.538828,
+     -0.16993,
+     -126.636126
+    ],
+    [
+     0.085499,
+     1.599003,
+     19.889686
+    ]
+   ],
+   "check_center_x": 2288.2,
+   "check_center_y": 433.9,
+   "check_score": 19.427,
+   "check_dx": 5.06,
+   "check_dy": 0.78
+  },
+  {
+   "frame": 289,
+   "time_s": 12.0417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6621,
+   "ecc_fine": 0.4602,
+   "video_px_per_photo_px": 1.5478,
+   "turn_deg": 4.39,
+   "skew_deg": 1.64,
+   "axis_ratio": 1.086,
+   "photo_center_x": 2295.5,
+   "photo_center_y": 437.65,
+   "ncc": 0.4594,
+   "moved_max": 0.028,
+   "n_moved": 8,
+   "region_pixels": 233819,
+   "accepted": true,
+   "moved": [
+    -0.0127,
+    -0.0323,
+    0.0135,
+    0.0262,
+    0.028,
+    -0.0348,
+    0.0023,
+    0.0089
+   ],
+   "map_box_to_frame": [
+    [
+     1.486287,
+     -0.145299,
+     -106.84682
+    ],
+    [
+     0.09185,
+     1.602784,
+     10.924978
+    ]
+   ]
+  },
+  {
+   "frame": 290,
+   "time_s": 12.0833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.666,
+   "ecc_fine": 0.4905,
+   "video_px_per_photo_px": 1.5321,
+   "turn_deg": 2.093,
+   "skew_deg": 1.86,
+   "axis_ratio": 1.13,
+   "photo_center_x": 2292.38,
+   "photo_center_y": 437.14,
+   "ncc": 0.4698,
+   "moved_max": 0.0596,
+   "n_moved": 8,
+   "region_pixels": 236858,
+   "accepted": true,
+   "moved": [
+    0.0493,
+    -0.0283,
+    0.0169,
+    0.001,
+    0.0596,
+    -0.0067,
+    -0.0122,
+    -0.0034
+   ],
+   "map_box_to_frame": [
+    [
+     1.442736,
+     -0.03461,
+     -100.472533
+    ],
+    [
+     0.077529,
+     1.625213,
+     15.252142
+    ]
+   ]
+  },
+  {
+   "frame": 291,
+   "time_s": 12.125,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6649,
+   "ecc_fine": 0.4938,
+   "video_px_per_photo_px": 1.5325,
+   "turn_deg": 1.03,
+   "skew_deg": 4.18,
+   "axis_ratio": 1.136,
+   "photo_center_x": 2293.29,
+   "photo_center_y": 440.38,
+   "ncc": 0.48,
+   "moved_max": 0.067,
+   "n_moved": 8,
+   "region_pixels": 235574,
+   "accepted": true,
+   "moved": [
+    0.0471,
+    -0.0637,
+    0.0403,
+    0.0336,
+    0.067,
+    -0.0133,
+    -0.0102,
+    0.027
+   ],
+   "map_box_to_frame": [
+    [
+     1.453992,
+     0.026886,
+     -119.207345
+    ],
+    [
+     0.082076,
+     1.616816,
+     9.150628
+    ]
+   ]
+  },
+  {
+   "frame": 292,
+   "time_s": 12.1667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.697,
+   "ecc_fine": 0.5125,
+   "video_px_per_photo_px": 1.5314,
+   "turn_deg": 2.223,
+   "skew_deg": 1.37,
+   "axis_ratio": 1.121,
+   "photo_center_x": 2300.45,
+   "photo_center_y": 441.11,
+   "ncc": 0.5048,
+   "moved_max": 0.0739,
+   "n_moved": 8,
+   "region_pixels": 235641,
+   "accepted": true,
+   "moved": [
+    0.0739,
+    -0.0458,
+    0.0264,
+    0.0359,
+    0.046,
+    0.0222,
+    -0.005,
+    0.0365
+   ],
+   "map_box_to_frame": [
+    [
+     1.446332,
+     -0.044501,
+     -111.977296
+    ],
+    [
+     0.074513,
+     1.619234,
+     10.897243
+    ]
+   ],
+   "check_center_x": 2307.8,
+   "check_center_y": 441.3,
+   "check_score": 27.006,
+   "check_dx": -7.35,
+   "check_dy": -0.19
+  },
+  {
+   "frame": 293,
+   "time_s": 12.2083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6952,
+   "ecc_fine": 0.5276,
+   "video_px_per_photo_px": 1.5313,
+   "turn_deg": 2.175,
+   "skew_deg": 1.14,
+   "axis_ratio": 1.12,
+   "photo_center_x": 2301.62,
+   "photo_center_y": 442.92,
+   "ncc": 0.5229,
+   "moved_max": 0.0645,
+   "n_moved": 8,
+   "region_pixels": 235889,
+   "accepted": true,
+   "moved": [
+    0.0645,
+    -0.0311,
+    0.0177,
+    0.0346,
+    0.0624,
+    -0.0211,
+    -0.0017,
+    0.0462
+   ],
+   "map_box_to_frame": [
+    [
+     1.446629,
+     -0.046229,
+     -113.410068
+    ],
+    [
+     0.070201,
+     1.618619,
+     10.267791
+    ]
+   ]
+  },
+  {
+   "frame": 294,
+   "time_s": 12.25,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6974,
+   "ecc_fine": 0.5091,
+   "video_px_per_photo_px": 1.5042,
+   "turn_deg": 2.674,
+   "skew_deg": 0.16,
+   "axis_ratio": 1.133,
+   "photo_center_x": 2302.53,
+   "photo_center_y": 444.28,
+   "ncc": 0.4849,
+   "moved_max": 0.0767,
+   "n_moved": 8,
+   "region_pixels": 233565,
+   "accepted": true,
+   "moved": [
+    0.0767,
+    -0.0352,
+    0.0018,
+    0.0717,
+    0.0146,
+    0.0415,
+    -0.0284,
+    -0.0009
+   ],
+   "map_box_to_frame": [
+    [
+     1.41172,
+     -0.076721,
+     -90.32109
+    ],
+    [
+     0.06389,
+     1.599217,
+     15.094295
+    ]
+   ]
+  },
+  {
+   "frame": 295,
+   "time_s": 12.2917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6929,
+   "ecc_fine": 0.5163,
+   "video_px_per_photo_px": 1.519,
+   "turn_deg": 2.023,
+   "skew_deg": 1.19,
+   "axis_ratio": 1.131,
+   "photo_center_x": 2304.4,
+   "photo_center_y": 445.45,
+   "ncc": 0.5025,
+   "moved_max": 0.0792,
+   "n_moved": 8,
+   "region_pixels": 235669,
+   "accepted": true,
+   "moved": [
+    0.0792,
+    -0.0376,
+    -0.0008,
+    0.0556,
+    0.03,
+    0.037,
+    -0.0095,
+    0.0266
+   ],
+   "map_box_to_frame": [
+    [
+     1.428241,
+     -0.041281,
+     -108.546209
+    ],
+    [
+     0.066156,
+     1.613667,
+     9.079707
+    ]
+   ]
+  },
+  {
+   "frame": 296,
+   "time_s": 12.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6978,
+   "ecc_fine": 0.535,
+   "video_px_per_photo_px": 1.5146,
+   "turn_deg": 2.586,
+   "skew_deg": 0.13,
+   "axis_ratio": 1.127,
+   "photo_center_x": 2307.01,
+   "photo_center_y": 444.76,
+   "ncc": 0.5222,
+   "moved_max": 0.0812,
+   "n_moved": 8,
+   "region_pixels": 234773,
+   "accepted": true,
+   "moved": [
+    0.0812,
+    -0.0164,
+    0.0088,
+    0.0519,
+    0.0353,
+    0.0436,
+    -0.0111,
+    0.0323
+   ],
+   "map_box_to_frame": [
+    [
+     1.425083,
+     -0.07433,
+     -104.179178
+    ],
+    [
+     0.0626,
+     1.606558,
+     13.306048
+    ]
+   ],
+   "check_center_x": 2315.8,
+   "check_center_y": 447.8,
+   "check_score": 32.124,
+   "check_dx": -8.79,
+   "check_dy": -3.04
+  },
+  {
+   "frame": 297,
+   "time_s": 12.375,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7006,
+   "ecc_fine": 0.5172,
+   "video_px_per_photo_px": 1.5122,
+   "turn_deg": 2.681,
+   "skew_deg": 0.18,
+   "axis_ratio": 1.128,
+   "photo_center_x": 2308.72,
+   "photo_center_y": 445.92,
+   "ncc": 0.5008,
+   "moved_max": 0.0757,
+   "n_moved": 8,
+   "region_pixels": 236116,
+   "accepted": true,
+   "moved": [
+    0.0757,
+    -0.015,
+    0.0054,
+    0.0714,
+    0.0088,
+    0.0375,
+    0.002,
+    0.0059
+   ],
+   "map_box_to_frame": [
+    [
+     1.422107,
+     -0.077565,
+     -104.303404
+    ],
+    [
+     0.064177,
+     1.604476,
+     10.896879
+    ]
+   ]
+  },
+  {
+   "frame": 298,
+   "time_s": 12.4167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6905,
+   "ecc_fine": 0.4849,
+   "video_px_per_photo_px": 1.5218,
+   "turn_deg": 3.454,
+   "skew_deg": 1.15,
+   "axis_ratio": 1.12,
+   "photo_center_x": 2312.41,
+   "photo_center_y": 446.44,
+   "ncc": 0.4625,
+   "moved_max": 0.0667,
+   "n_moved": 8,
+   "region_pixels": 235919,
+   "accepted": true,
+   "moved": [
+    0.0667,
+    -0.0115,
+    0.0242,
+    0.0362,
+    0.0309,
+    0.0019,
+    0.0029,
+    0.0378
+   ],
+   "map_box_to_frame": [
+    [
+     1.437713,
+     -0.112214,
+     -111.101502
+    ],
+    [
+     0.07143,
+     1.605237,
+     5.776702
+    ]
+   ]
+  },
+  {
+   "frame": 299,
+   "time_s": 12.4583,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7099,
+   "ecc_fine": 0.5127,
+   "video_px_per_photo_px": 1.5292,
+   "turn_deg": 2.529,
+   "skew_deg": 0.2,
+   "axis_ratio": 1.127,
+   "photo_center_x": 2310.01,
+   "photo_center_y": 445.74,
+   "ncc": 0.4946,
+   "moved_max": 0.0686,
+   "n_moved": 8,
+   "region_pixels": 237605,
+   "accepted": true,
+   "moved": [
+    0.0686,
+    -0.0084,
+    -0.0014,
+    0.0329,
+    0.0589,
+    0.0354,
+    -0.0181,
+    0.0074
+   ],
+   "map_box_to_frame": [
+    [
+     1.438865,
+     -0.068969,
+     -116.812137
+    ],
+    [
+     0.066209,
+     1.622138,
+     6.563736
+    ]
+   ]
+  },
+  {
+   "frame": 300,
+   "time_s": 12.5,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7055,
+   "ecc_fine": 0.5237,
+   "video_px_per_photo_px": 1.5041,
+   "turn_deg": 3.863,
+   "skew_deg": 2.91,
+   "axis_ratio": 1.141,
+   "photo_center_x": 2311.49,
+   "photo_center_y": 446.51,
+   "ncc": 0.5037,
+   "moved_max": 0.0606,
+   "n_moved": 8,
+   "region_pixels": 233869,
+   "accepted": true,
+   "moved": [
+    0.0606,
+    -0.0152,
+    0.0094,
+    0.054,
+    0.0351,
+    0.0374,
+    -0.0154,
+    0.0231
+   ],
+   "map_box_to_frame": [
+    [
+     1.414802,
+     -0.145739,
+     -90.88718
+    ],
+    [
+     0.057347,
+     1.593102,
+     15.679938
+    ]
+   ],
+   "check_center_x": 2301.7,
+   "check_center_y": 450.3,
+   "check_score": 26.283,
+   "check_dx": 9.79,
+   "check_dy": -3.79
+  },
+  {
+   "frame": 301,
+   "time_s": 12.5417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6981,
+   "ecc_fine": 0.5232,
+   "video_px_per_photo_px": 1.5206,
+   "turn_deg": 2.964,
+   "skew_deg": 0.52,
+   "axis_ratio": 1.133,
+   "photo_center_x": 2311.49,
+   "photo_center_y": 447.74,
+   "ncc": 0.5101,
+   "moved_max": 0.0721,
+   "n_moved": 8,
+   "region_pixels": 236975,
+   "accepted": true,
+   "moved": [
+    0.0721,
+    -0.0096,
+    0.0206,
+    0.0429,
+    0.0316,
+    0.0001,
+    -0.0058,
+    0.0047
+   ],
+   "map_box_to_frame": [
+    [
+     1.427218,
+     -0.090601,
+     -108.266032
+    ],
+    [
+     0.066943,
+     1.615823,
+     4.077838
+    ]
+   ]
+  },
+  {
+   "frame": 302,
+   "time_s": 12.5833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7014,
+   "ecc_fine": 0.5309,
+   "video_px_per_photo_px": 1.5247,
+   "turn_deg": 1.891,
+   "skew_deg": 1.61,
+   "axis_ratio": 1.132,
+   "photo_center_x": 2309.17,
+   "photo_center_y": 447.61,
+   "ncc": 0.5148,
+   "moved_max": 0.0875,
+   "n_moved": 8,
+   "region_pixels": 236790,
+   "accepted": true,
+   "moved": [
+    0.0875,
+    -0.0152,
+    0.0067,
+    0.0484,
+    0.0421,
+    0.0171,
+    0.0112,
+    0.0159
+   ],
+   "map_box_to_frame": [
+    [
+     1.433885,
+     -0.032136,
+     -120.092975
+    ],
+    [
+     0.068683,
+     1.619651,
+     2.747764
+    ]
+   ]
+  },
+  {
+   "frame": 303,
+   "time_s": 12.625,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7039,
+   "ecc_fine": 0.5171,
+   "video_px_per_photo_px": 1.5232,
+   "turn_deg": 3.229,
+   "skew_deg": 1.03,
+   "axis_ratio": 1.117,
+   "photo_center_x": 2316.02,
+   "photo_center_y": 449.14,
+   "ncc": 0.4962,
+   "moved_max": 0.0814,
+   "n_moved": 8,
+   "region_pixels": 235691,
+   "accepted": true,
+   "moved": [
+    0.0814,
+    -0.008,
+    -0.0069,
+    0.0508,
+    0.017,
+    0.0698,
+    -0.0163,
+    0.0052
+   ],
+   "map_box_to_frame": [
+    [
+     1.441152,
+     -0.104257,
+     -119.436008
+    ],
+    [
+     0.06758,
+     1.60508,
+     3.303087
+    ]
+   ]
+  },
+  {
+   "frame": 304,
+   "time_s": 12.6667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7059,
+   "ecc_fine": 0.5241,
+   "video_px_per_photo_px": 1.5182,
+   "turn_deg": 2.755,
+   "skew_deg": 0.38,
+   "axis_ratio": 1.138,
+   "photo_center_x": 2314.74,
+   "photo_center_y": 450.09,
+   "ncc": 0.5162,
+   "moved_max": 0.0851,
+   "n_moved": 8,
+   "region_pixels": 237555,
+   "accepted": true,
+   "moved": [
+    0.0851,
+    -0.0087,
+    0.0209,
+    0.0468,
+    0.0235,
+    0.0532,
+    0.0048,
+    0.0066
+   ],
+   "map_box_to_frame": [
+    [
+     1.421754,
+     -0.082888,
+     -111.29809
+    ],
+    [
+     0.063349,
+     1.617541,
+     1.655721
+    ]
+   ],
+   "check_center_x": 2312.8,
+   "check_center_y": 450.9,
+   "check_score": 35.14,
+   "check_dx": 1.94,
+   "check_dy": -0.81
+  },
+  {
+   "frame": 305,
+   "time_s": 12.7083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6994,
+   "ecc_fine": 0.5402,
+   "video_px_per_photo_px": 1.5169,
+   "turn_deg": 3.399,
+   "skew_deg": 1.79,
+   "axis_ratio": 1.129,
+   "photo_center_x": 2320.03,
+   "photo_center_y": 452.6,
+   "ncc": 0.5261,
+   "moved_max": 0.0784,
+   "n_moved": 8,
+   "region_pixels": 236767,
+   "accepted": true,
+   "moved": [
+    0.0784,
+    0.0141,
+    0.0142,
+    0.0729,
+    0.0444,
+    0.0436,
+    -0.0058,
+    -0.0036
+   ],
+   "map_box_to_frame": [
+    [
+     1.429351,
+     -0.119021,
+     -115.429733
+    ],
+    [
+     0.061158,
+     1.60467,
+     1.066053
+    ]
+   ]
+  },
+  {
+   "frame": 306,
+   "time_s": 12.75,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6905,
+   "ecc_fine": 0.5254,
+   "video_px_per_photo_px": 1.5112,
+   "turn_deg": 3.346,
+   "skew_deg": 1.39,
+   "axis_ratio": 1.128,
+   "photo_center_x": 2321.96,
+   "photo_center_y": 453.13,
+   "ncc": 0.5076,
+   "moved_max": 0.0868,
+   "n_moved": 8,
+   "region_pixels": 235273,
+   "accepted": true,
+   "moved": [
+    0.0789,
+    0.0125,
+    0.0167,
+    0.0868,
+    -0.0003,
+    0.0134,
+    -0.0071,
+    -0.0102
+   ],
+   "map_box_to_frame": [
+    [
+     1.423418,
+     -0.111895,
+     -116.320397
+    ],
+    [
+     0.064846,
+     1.599402,
+     -0.857921
+    ]
+   ]
+  },
+  {
+   "frame": 307,
+   "time_s": 12.7917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6915,
+   "ecc_fine": 0.5311,
+   "video_px_per_photo_px": 1.5077,
+   "turn_deg": 2.362,
+   "skew_deg": 0.3,
+   "axis_ratio": 1.139,
+   "photo_center_x": 2319.55,
+   "photo_center_y": 455.14,
+   "ncc": 0.5138,
+   "moved_max": 0.0715,
+   "n_moved": 8,
+   "region_pixels": 236169,
+   "accepted": true,
+   "moved": [
+    0.0715,
+    -0.0034,
+    0.029,
+    0.0283,
+    0.0391,
+    0.03,
+    -0.013,
+    0.0005
+   ],
+   "map_box_to_frame": [
+    [
+     1.411324,
+     -0.062381,
+     -116.239235
+    ],
+    [
+     0.062155,
+     1.608016,
+     -4.220491
+    ]
+   ]
+  },
+  {
+   "frame": 308,
+   "time_s": 12.8333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6802,
+   "ecc_fine": 0.5099,
+   "video_px_per_photo_px": 1.5227,
+   "turn_deg": 4.187,
+   "skew_deg": 2.84,
+   "axis_ratio": 1.122,
+   "photo_center_x": 2329.2,
+   "photo_center_y": 456.42,
+   "ncc": 0.4887,
+   "moved_max": 0.08,
+   "n_moved": 8,
+   "region_pixels": 235333,
+   "accepted": true,
+   "moved": [
+    0.08,
+    -0.0093,
+    0.024,
+    0.037,
+    0.0326,
+    0.0294,
+    -0.0026,
+    0.0149
+   ],
+   "map_box_to_frame": [
+    [
+     1.44498,
+     -0.15472,
+     -129.375652
+    ],
+    [
+     0.068015,
+     1.597414,
+     -7.925219
+    ]
+   ],
+   "check_center_x": 2319.9,
+   "check_center_y": 455.2,
+   "check_score": 26.337,
+   "check_dx": 9.3,
+   "check_dy": 1.22
+  },
+  {
+   "frame": 309,
+   "time_s": 12.875,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6782,
+   "ecc_fine": 0.525,
+   "video_px_per_photo_px": 1.5104,
+   "turn_deg": 3.849,
+   "skew_deg": 2.19,
+   "axis_ratio": 1.132,
+   "photo_center_x": 2327.67,
+   "photo_center_y": 456.56,
+   "ncc": 0.5061,
+   "moved_max": 0.0692,
+   "n_moved": 8,
+   "region_pixels": 234946,
+   "accepted": true,
+   "moved": [
+    0.0692,
+    -0.0007,
+    0.0154,
+    0.041,
+    0.0386,
+    -0.0021,
+    0.0004,
+    -0.0097
+   ],
+   "map_box_to_frame": [
+    [
+     1.422584,
+     -0.136344,
+     -118.54948
+    ],
+    [
+     0.066817,
+     1.597203,
+     -7.347416
+    ]
+   ]
+  },
+  {
+   "frame": 310,
+   "time_s": 12.9167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6854,
+   "ecc_fine": 0.5321,
+   "video_px_per_photo_px": 1.5045,
+   "turn_deg": 2.919,
+   "skew_deg": 0.7,
+   "axis_ratio": 1.131,
+   "photo_center_x": 2325.7,
+   "photo_center_y": 455.85,
+   "ncc": 0.5144,
+   "moved_max": 0.0544,
+   "n_moved": 7,
+   "region_pixels": 233968,
+   "accepted": true,
+   "moved": [
+    0.0518,
+    -0.0012,
+    0.0023,
+    0.0484,
+    0.0544,
+    null,
+    -0.0245,
+    -0.0427
+   ],
+   "map_box_to_frame": [
+    [
+     1.41386,
+     -0.090656,
+     -120.445224
+    ],
+    [
+     0.062878,
+     1.597024,
+     -3.877202
+    ]
+   ]
+  },
+  {
+   "frame": 311,
+   "time_s": 12.9583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.682,
+   "ecc_fine": 0.5339,
+   "video_px_per_photo_px": 1.5021,
+   "turn_deg": 2.363,
+   "skew_deg": 0.45,
+   "axis_ratio": 1.129,
+   "photo_center_x": 2325.03,
+   "photo_center_y": 457.66,
+   "ncc": 0.5135,
+   "moved_max": 0.0696,
+   "n_moved": 7,
+   "region_pixels": 234537,
+   "accepted": true,
+   "moved": [
+    0.0308,
+    0.0121,
+    0.0116,
+    0.0696,
+    0.022,
+    null,
+    0.0001,
+    -0.006
+   ],
+   "map_box_to_frame": [
+    [
+     1.41271,
+     -0.059845,
+     -125.099563
+    ],
+    [
+     0.064244,
+     1.594373,
+     -6.92864
+    ]
+   ]
+  },
+  {
+   "frame": 312,
+   "time_s": 13.0,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6838,
+   "ecc_fine": 0.5267,
+   "video_px_per_photo_px": 1.5083,
+   "turn_deg": 3.128,
+   "skew_deg": 0.95,
+   "axis_ratio": 1.131,
+   "photo_center_x": 2329.21,
+   "photo_center_y": 459.28,
+   "ncc": 0.5035,
+   "moved_max": 0.0691,
+   "n_moved": 7,
+   "region_pixels": 235592,
+   "accepted": true,
+   "moved": [
+    0.0445,
+    0.0109,
+    0.0119,
+    0.0691,
+    0.0477,
+    null,
+    -0.0065,
+    0.0175
+   ],
+   "map_box_to_frame": [
+    [
+     1.417598,
+     -0.099983,
+     -125.22782
+    ],
+    [
+     0.064938,
+     1.600236,
+     -11.383035
+    ]
+   ],
+   "check_center_x": 2316.3,
+   "check_center_y": 459.4,
+   "check_score": 25.372,
+   "check_dx": 12.91,
+   "check_dy": -0.12
+  },
+  {
+   "frame": 313,
+   "time_s": 13.0417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6671,
+   "ecc_fine": 0.5187,
+   "video_px_per_photo_px": 1.5192,
+   "turn_deg": 2.668,
+   "skew_deg": 0.19,
+   "axis_ratio": 1.117,
+   "photo_center_x": 2328.94,
+   "photo_center_y": 459.29,
+   "ncc": 0.5037,
+   "moved_max": 0.0896,
+   "n_moved": 7,
+   "region_pixels": 237063,
+   "accepted": true,
+   "moved": [
+    0.0618,
+    0.0031,
+    0.0361,
+    0.0896,
+    0.0427,
+    null,
+    -0.0128,
+    0.0266
+   ],
+   "map_box_to_frame": [
+    [
+     1.435534,
+     -0.072271,
+     -140.579625
+    ],
+    [
+     0.069383,
+     1.604339,
+     -14.709044
+    ]
+   ]
+  },
+  {
+   "frame": 314,
+   "time_s": 13.0833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6698,
+   "ecc_fine": 0.529,
+   "video_px_per_photo_px": 1.5042,
+   "turn_deg": 3.356,
+   "skew_deg": 1.29,
+   "axis_ratio": 1.136,
+   "photo_center_x": 2328.58,
+   "photo_center_y": 457.57,
+   "ncc": 0.5143,
+   "moved_max": 0.0659,
+   "n_moved": 7,
+   "region_pixels": 234767,
+   "accepted": true,
+   "moved": [
+    0.0404,
+    0.0093,
+    0.0283,
+    0.0659,
+    0.0474,
+    null,
+    -0.0163,
+    -0.0023
+   ],
+   "map_box_to_frame": [
+    [
+     1.411454,
+     -0.110604,
+     -118.894964
+    ],
+    [
+     0.065883,
+     1.597868,
+     -8.645218
+    ]
+   ]
+  },
+  {
+   "frame": 315,
+   "time_s": 13.125,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6781,
+   "ecc_fine": 0.5421,
+   "video_px_per_photo_px": 1.5037,
+   "turn_deg": 3.231,
+   "skew_deg": 1.15,
+   "axis_ratio": 1.136,
+   "photo_center_x": 2326.87,
+   "photo_center_y": 457.8,
+   "ncc": 0.5231,
+   "moved_max": 0.0502,
+   "n_moved": 7,
+   "region_pixels": 235687,
+   "accepted": true,
+   "moved": [
+    0.0197,
+    -0.0051,
+    0.0322,
+    0.0502,
+    0.0313,
+    null,
+    -0.029,
+    0.0088
+   ],
+   "map_box_to_frame": [
+    [
+     1.41039,
+     -0.105248,
+     -116.983051
+    ],
+    [
+     0.064587,
+     1.598393,
+     -8.285299
+    ]
+   ]
+  },
+  {
+   "frame": 316,
+   "time_s": 13.1667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6811,
+   "ecc_fine": 0.5255,
+   "video_px_per_photo_px": 1.5057,
+   "turn_deg": 2.757,
+   "skew_deg": 0.01,
+   "axis_ratio": 1.134,
+   "photo_center_x": 2326.69,
+   "photo_center_y": 459.49,
+   "ncc": 0.5128,
+   "moved_max": 0.0681,
+   "n_moved": 7,
+   "region_pixels": 235802,
+   "accepted": true,
+   "moved": [
+    0.0403,
+    -0.0059,
+    0.0221,
+    0.0681,
+    0.0293,
+    null,
+    -0.0135,
+    0.0058
+   ],
+   "map_box_to_frame": [
+    [
+     1.412149,
+     -0.077245,
+     -123.382891
+    ],
+    [
+     0.067861,
+     1.601646,
+     -13.473459
+    ]
+   ],
+   "check_center_x": 2330.7,
+   "check_center_y": 459.3,
+   "check_score": 22.601,
+   "check_dx": -4.01,
+   "check_dy": 0.19
+  },
+  {
+   "frame": 317,
+   "time_s": 13.2083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6826,
+   "ecc_fine": 0.5278,
+   "video_px_per_photo_px": 1.513,
+   "turn_deg": 2.165,
+   "skew_deg": 1.08,
+   "axis_ratio": 1.131,
+   "photo_center_x": 2325.93,
+   "photo_center_y": 459.8,
+   "ncc": 0.5165,
+   "moved_max": 0.0536,
+   "n_moved": 7,
+   "region_pixels": 235957,
+   "accepted": true,
+   "moved": [
+    0.0442,
+    0.0075,
+    0.0176,
+    0.0536,
+    0.0456,
+    null,
+    -0.0109,
+    0.0033
+   ],
+   "map_box_to_frame": [
+    [
+     1.42221,
+     -0.046485,
+     -134.285257
+    ],
+    [
+     0.068053,
+     1.607352,
+     -15.208242
+    ]
+   ]
+  },
+  {
+   "frame": 318,
+   "time_s": 13.25,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6861,
+   "ecc_fine": 0.5245,
+   "video_px_per_photo_px": 1.5031,
+   "turn_deg": 2.734,
+   "skew_deg": 0.2,
+   "axis_ratio": 1.126,
+   "photo_center_x": 2326.83,
+   "photo_center_y": 458.77,
+   "ncc": 0.5103,
+   "moved_max": 0.0616,
+   "n_moved": 7,
+   "region_pixels": 235379,
+   "accepted": true,
+   "moved": [
+    0.0391,
+    0.0065,
+    0.0113,
+    0.0616,
+    0.0507,
+    null,
+    -0.0037,
+    0.0378
+   ],
+   "map_box_to_frame": [
+    [
+     1.414792,
+     -0.078679,
+     -124.799858
+    ],
+    [
+     0.064984,
+     1.593333,
+     -8.999332
+    ]
+   ]
+  },
+  {
+   "frame": 319,
+   "time_s": 13.2917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.69,
+   "ecc_fine": 0.5298,
+   "video_px_per_photo_px": 1.5157,
+   "turn_deg": 2.528,
+   "skew_deg": 0.33,
+   "axis_ratio": 1.125,
+   "photo_center_x": 2324.89,
+   "photo_center_y": 458.11,
+   "ncc": 0.5187,
+   "moved_max": 0.0986,
+   "n_moved": 7,
+   "region_pixels": 236954,
+   "accepted": true,
+   "moved": [
+    0.0166,
+    0.0043,
+    0.0255,
+    0.0986,
+    0.0377,
+    null,
+    -0.0237,
+    0.0034
+   ],
+   "map_box_to_frame": [
+    [
+     1.427492,
+     -0.066515,
+     -131.625804
+    ],
+    [
+     0.067436,
+     1.606316,
+     -11.874103
+    ]
+   ]
+  },
+  {
+   "frame": 320,
+   "time_s": 13.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6783,
+   "ecc_fine": 0.5193,
+   "video_px_per_photo_px": 1.5075,
+   "turn_deg": 3.08,
+   "skew_deg": 0.84,
+   "axis_ratio": 1.138,
+   "photo_center_x": 2325.81,
+   "photo_center_y": 456.2,
+   "ncc": 0.5081,
+   "moved_max": 0.0578,
+   "n_moved": 7,
+   "region_pixels": 236349,
+   "accepted": true,
+   "moved": [
+    0.0226,
+    -0.0038,
+    0.0235,
+    0.0453,
+    0.0578,
+    null,
+    -0.0204,
+    -0.0224
+   ],
+   "map_box_to_frame": [
+    [
+     1.412574,
+     -0.097362,
+     -118.485164
+    ],
+    [
+     0.06496,
+     1.604303,
+     -7.085186
+    ]
+   ],
+   "check_center_x": 2322.1,
+   "check_center_y": 455.3,
+   "check_score": 18.978,
+   "check_dx": 3.71,
+   "check_dy": 0.9
+  },
+  {
+   "frame": 321,
+   "time_s": 13.375,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6774,
+   "ecc_fine": 0.5183,
+   "video_px_per_photo_px": 1.5075,
+   "turn_deg": 1.808,
+   "skew_deg": 1.76,
+   "axis_ratio": 1.133,
+   "photo_center_x": 2320.68,
+   "photo_center_y": 457.91,
+   "ncc": 0.5038,
+   "moved_max": 0.0676,
+   "n_moved": 7,
+   "region_pixels": 236858,
+   "accepted": true,
+   "moved": [
+    0.0149,
+    -0.0014,
+    0.0236,
+    0.0514,
+    0.0676,
+    null,
+    -0.0087,
+    0.0035
+   ],
+   "map_box_to_frame": [
+    [
+     1.417963,
+     -0.027423,
+     -128.545762
+    ],
+    [
+     0.067883,
+     1.601472,
+     -10.503849
+    ]
+   ]
+  },
+  {
+   "frame": 322,
+   "time_s": 13.4167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6782,
+   "ecc_fine": 0.4964,
+   "video_px_per_photo_px": 1.5224,
+   "turn_deg": 2.667,
+   "skew_deg": 0.24,
+   "axis_ratio": 1.127,
+   "photo_center_x": 2323.27,
+   "photo_center_y": 456.02,
+   "ncc": 0.4909,
+   "moved_max": 0.0509,
+   "n_moved": 7,
+   "region_pixels": 239046,
+   "accepted": true,
+   "moved": [
+    0.0287,
+    -0.0042,
+    0.0139,
+    0.0416,
+    0.0509,
+    null,
+    -0.0156,
+    0.0018
+   ],
+   "map_box_to_frame": [
+    [
+     1.43237,
+     -0.072015,
+     -130.992565
+    ],
+    [
+     0.069907,
+     1.614471,
+     -11.443242
+    ]
+   ]
+  },
+  {
+   "frame": 323,
+   "time_s": 13.4583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6821,
+   "ecc_fine": 0.4927,
+   "video_px_per_photo_px": 1.5205,
+   "turn_deg": 2.538,
+   "skew_deg": 0.41,
+   "axis_ratio": 1.126,
+   "photo_center_x": 2320.23,
+   "photo_center_y": 457.96,
+   "ncc": 0.48,
+   "moved_max": 0.0584,
+   "n_moved": 7,
+   "region_pixels": 238051,
+   "accepted": true,
+   "moved": [
+    0.0242,
+    0.0023,
+    0.0182,
+    0.0584,
+    0.0442,
+    null,
+    0.0015,
+    -0.0047
+   ],
+   "map_box_to_frame": [
+    [
+     1.431578,
+     -0.065999,
+     -127.312474
+    ],
+    [
+     0.068922,
+     1.611771,
+     -13.269147
+    ]
+   ]
+  },
+  {
+   "frame": 324,
+   "time_s": 13.5,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7043,
+   "ecc_fine": 0.5224,
+   "video_px_per_photo_px": 1.5257,
+   "turn_deg": 2.974,
+   "skew_deg": 0.51,
+   "axis_ratio": 1.134,
+   "photo_center_x": 2318.79,
+   "photo_center_y": 456.89,
+   "ncc": 0.5096,
+   "moved_max": 0.0482,
+   "n_moved": 7,
+   "region_pixels": 240365,
+   "accepted": true,
+   "moved": [
+    0.0184,
+    0.0116,
+    0.0009,
+    0.0401,
+    0.0482,
+    null,
+    0.0188,
+    -0.0059
+   ],
+   "map_box_to_frame": [
+    [
+     1.431089,
+     -0.091099,
+     -119.862155
+    ],
+    [
+     0.067558,
+     1.622303,
+     -12.870237
+    ]
+   ],
+   "check_center_x": 2308.0,
+   "check_center_y": 461.0,
+   "check_score": 21.32,
+   "check_dx": 10.79,
+   "check_dy": -4.11
+  },
+  {
+   "frame": 325,
+   "time_s": 13.5417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7176,
+   "ecc_fine": 0.5153,
+   "video_px_per_photo_px": 1.5653,
+   "turn_deg": 2.694,
+   "skew_deg": 0.48,
+   "axis_ratio": 1.124,
+   "photo_center_x": 2319.42,
+   "photo_center_y": 455.28,
+   "ncc": 0.5149,
+   "moved_max": 0.0705,
+   "n_moved": 7,
+   "region_pixels": 245733,
+   "accepted": true,
+   "moved": [
+    0.0293,
+    -0.0011,
+    0.0307,
+    0.0705,
+    0.0425,
+    null,
+    0.024,
+    0.007
+   ],
+   "map_box_to_frame": [
+    [
+     1.474476,
+     -0.071458,
+     -148.561021
+    ],
+    [
+     0.075928,
+     1.658056,
+     -22.201352
+    ]
+   ]
+  },
+  {
+   "frame": 326,
+   "time_s": 13.5833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7343,
+   "ecc_fine": 0.528,
+   "video_px_per_photo_px": 1.6019,
+   "turn_deg": 2.019,
+   "skew_deg": 1.79,
+   "axis_ratio": 1.137,
+   "photo_center_x": 2312.2,
+   "photo_center_y": 453.63,
+   "ncc": 0.526,
+   "moved_max": 0.0869,
+   "n_moved": 7,
+   "region_pixels": 252131,
+   "accepted": true,
+   "moved": [
+    0.0427,
+    -0.0127,
+    0.0329,
+    0.0869,
+    0.0492,
+    null,
+    0.0352,
+    0.0185
+   ],
+   "map_box_to_frame": [
+    [
+     1.503471,
+     -0.035103,
+     -161.011832
+    ],
+    [
+     0.077987,
+     1.704994,
+     -29.587625
+    ]
+   ]
+  },
+  {
+   "frame": 327,
+   "time_s": 13.625,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7331,
+   "ecc_fine": 0.5199,
+   "video_px_per_photo_px": 1.6523,
+   "turn_deg": 2.915,
+   "skew_deg": 0.2,
+   "axis_ratio": 1.114,
+   "photo_center_x": 2316.62,
+   "photo_center_y": 453.59,
+   "ncc": 0.5222,
+   "moved_max": 0.0647,
+   "n_moved": 7,
+   "region_pixels": 258813,
+   "accepted": true,
+   "moved": [
+    0.0502,
+    -0.0486,
+    0.0315,
+    0.0581,
+    0.0647,
+    null,
+    0.0199,
+    -0.021
+   ],
+   "map_box_to_frame": [
+    [
+     1.563243,
+     -0.085848,
+     -189.713048
+    ],
+    [
+     0.082444,
+     1.741889,
+     -39.792612
+    ]
+   ]
+  },
+  {
+   "frame": 328,
+   "time_s": 13.6667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7449,
+   "ecc_fine": 0.5315,
+   "video_px_per_photo_px": 1.71,
+   "turn_deg": 3.505,
+   "skew_deg": 0.91,
+   "axis_ratio": 1.108,
+   "photo_center_x": 2316.65,
+   "photo_center_y": 452.62,
+   "ncc": 0.5368,
+   "moved_max": 0.0495,
+   "n_moved": 7,
+   "region_pixels": 266808,
+   "accepted": true,
+   "moved": [
+    0.0367,
+    -0.0606,
+    0.0092,
+    0.0495,
+    0.0355,
+    null,
+    0.0046,
+    0.0178
+   ],
+   "map_box_to_frame": [
+    [
+     1.623452,
+     -0.123479,
+     -214.826268
+    ],
+    [
+     0.085904,
+     1.794704,
+     -50.671149
+    ]
+   ],
+   "check_center_x": 2315.5,
+   "check_center_y": 451.7,
+   "check_score": 29.115,
+   "check_dx": 1.15,
+   "check_dy": 0.92
+  },
+  {
+   "frame": 329,
+   "time_s": 13.7083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.758,
+   "ecc_fine": 0.5769,
+   "video_px_per_photo_px": 1.7494,
+   "turn_deg": 1.905,
+   "skew_deg": 2.28,
+   "axis_ratio": 1.132,
+   "photo_center_x": 2306.99,
+   "photo_center_y": 453.77,
+   "ncc": 0.5804,
+   "moved_max": 0.0269,
+   "n_moved": 7,
+   "region_pixels": 273589,
+   "accepted": true,
+   "moved": [
+    0.0269,
+    -0.0427,
+    0.0212,
+    0.0244,
+    0.0035,
+    null,
+    0.0267,
+    -0.0358
+   ],
+   "map_box_to_frame": [
+    [
+     1.647985,
+     -0.026916,
+     -231.722045
+    ],
+    [
+     0.08959,
+     1.855642,
+     -66.284408
+    ]
+   ]
+  },
+  {
+   "frame": 330,
+   "time_s": 13.75,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7623,
+   "ecc_fine": 0.5564,
+   "video_px_per_photo_px": 1.8235,
+   "turn_deg": 3.268,
+   "skew_deg": 0.34,
+   "axis_ratio": 1.121,
+   "photo_center_x": 2310.07,
+   "photo_center_y": 452.37,
+   "ncc": 0.5559,
+   "moved_max": 0.0462,
+   "n_moved": 7,
+   "region_pixels": 285346,
+   "accepted": true,
+   "moved": [
+    0.0154,
+    -0.0473,
+    0.0305,
+    0.0462,
+    0.003,
+    null,
+    0.038,
+    -0.0176
+   ],
+   "map_box_to_frame": [
+    [
+     1.719756,
+     -0.115379,
+     -257.332975
+    ],
+    [
+     0.092838,
+     1.927226,
+     -80.181341
+    ]
+   ]
+  },
+  {
+   "frame": 331,
+   "time_s": 13.7917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7666,
+   "ecc_fine": 0.5713,
+   "video_px_per_photo_px": 1.9115,
+   "turn_deg": 3.222,
+   "skew_deg": 0.36,
+   "axis_ratio": 1.108,
+   "photo_center_x": 2309.31,
+   "photo_center_y": 450.4,
+   "ncc": 0.5746,
+   "moved_max": 0.0254,
+   "n_moved": 7,
+   "region_pixels": 297142,
+   "accepted": true,
+   "moved": [
+    0.0254,
+    -0.0047,
+    0.0126,
+    -0.0254,
+    0.0133,
+    null,
+    -0.0177,
+    -0.0569
+   ],
+   "map_box_to_frame": [
+    [
+     1.813883,
+     -0.119091,
+     -305.809952
+    ],
+    [
+     0.096041,
+     2.008168,
+     -94.249761
+    ]
+   ]
+  },
+  {
+   "frame": 332,
+   "time_s": 13.8333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7769,
+   "ecc_fine": 0.5853,
+   "video_px_per_photo_px": 2.0053,
+   "turn_deg": 2.948,
+   "skew_deg": 0.23,
+   "axis_ratio": 1.108,
+   "photo_center_x": 2307.43,
+   "photo_center_y": 448.89,
+   "ncc": 0.5887,
+   "moved_max": 0.0325,
+   "n_moved": 7,
+   "region_pixels": 307063,
+   "accepted": true,
+   "moved": [
+    0.0325,
+    -0.0149,
+    -0.0262,
+    -0.0511,
+    -0.0044,
+    null,
+    -0.0151,
+    -0.0842
+   ],
+   "map_box_to_frame": [
+    [
+     1.902543,
+     -0.104506,
+     -352.682891
+    ],
+    [
+     0.102009,
+     2.107942,
+     -114.054044
+    ]
+   ],
+   "check_center_x": 2305.9,
+   "check_center_y": 446.8,
+   "check_score": 25.373,
+   "check_dx": 1.53,
+   "check_dy": 2.09
+  },
+  {
+   "frame": 333,
+   "time_s": 13.875,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7938,
+   "ecc_fine": 0.5999,
+   "video_px_per_photo_px": 2.0883,
+   "turn_deg": 3.503,
+   "skew_deg": 0.79,
+   "axis_ratio": 1.102,
+   "photo_center_x": 2306.32,
+   "photo_center_y": 448.99,
+   "ncc": 0.6007,
+   "moved_max": 0.0368,
+   "n_moved": 7,
+   "region_pixels": 312332,
+   "accepted": true,
+   "moved": [
+    0.0368,
+    -0.0203,
+    -0.0075,
+    -0.0795,
+    0.0021,
+    null,
+    -0.0106,
+    0.0009
+   ],
+   "map_box_to_frame": [
+    [
+     1.987229,
+     -0.148261,
+     -386.846258
+    ],
+    [
+     0.107222,
+     2.18656,
+     -132.565701
+    ]
+   ]
+  },
+  {
+   "frame": 334,
+   "time_s": 13.9167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7915,
+   "ecc_fine": 0.608,
+   "video_px_per_photo_px": 2.1617,
+   "turn_deg": 2.859,
+   "skew_deg": 0.45,
+   "axis_ratio": 1.106,
+   "photo_center_x": 2300.12,
+   "photo_center_y": 448.19,
+   "ncc": 0.6097,
+   "moved_max": 0.0781,
+   "n_moved": 7,
+   "region_pixels": 315893,
+   "accepted": true,
+   "moved": [
+    0.0532,
+    -0.0221,
+    -0.0406,
+    -0.0261,
+    -0.0455,
+    null,
+    -0.0133,
+    0.0781
+   ],
+   "map_box_to_frame": [
+    [
+     2.05249,
+     -0.104916,
+     -417.513643
+    ],
+    [
+     0.111002,
+     2.271072,
+     -148.894303
+    ]
+   ]
+  },
+  {
+   "frame": 335,
+   "time_s": 13.9583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7785,
+   "ecc_fine": 0.6122,
+   "video_px_per_photo_px": 2.2784,
+   "turn_deg": 3.126,
+   "skew_deg": 0.14,
+   "axis_ratio": 1.092,
+   "photo_center_x": 2299.92,
+   "photo_center_y": 447.84,
+   "ncc": 0.6142,
+   "moved_max": 0.1215,
+   "n_moved": 8,
+   "region_pixels": 320058,
+   "accepted": true,
+   "moved": [
+    0.0236,
+    -0.0047,
+    -0.0963,
+    -0.0007,
+    -0.0771,
+    0.0361,
+    0.0311,
+    0.1215
+   ],
+   "map_box_to_frame": [
+    [
+     2.176832,
+     -0.132679,
+     -476.902335
+    ],
+    [
+     0.116032,
+     2.377713,
+     -171.825385
+    ]
+   ]
+  },
+  {
+   "frame": 336,
+   "time_s": 14.0,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7726,
+   "ecc_fine": 0.6043,
+   "video_px_per_photo_px": 2.3955,
+   "turn_deg": 3.238,
+   "skew_deg": 0.74,
+   "axis_ratio": 1.101,
+   "photo_center_x": 2298.49,
+   "photo_center_y": 445.84,
+   "ncc": 0.6093,
+   "moved_max": 0.0605,
+   "n_moved": 8,
+   "region_pixels": 325095,
+   "accepted": true,
+   "moved": [
+    0.0507,
+    0.0136,
+    -0.0853,
+    -0.0039,
+    -0.0488,
+    0.0439,
+    0.0605,
+    0.0597
+   ],
+   "map_box_to_frame": [
+    [
+     2.281304,
+     -0.157431,
+     -523.900991
+    ],
+    [
+     0.113493,
+     2.507545,
+     -190.993817
+    ]
+   ],
+   "check_center_x": 2292.2,
+   "check_center_y": 444.8,
+   "check_score": 30.157,
+   "check_dx": 6.29,
+   "check_dy": 1.04
+  },
+  {
+   "frame": 337,
+   "time_s": 14.0417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7861,
+   "ecc_fine": 0.6481,
+   "video_px_per_photo_px": 2.4982,
+   "turn_deg": 3.081,
+   "skew_deg": 0.16,
+   "axis_ratio": 1.094,
+   "photo_center_x": 2295.47,
+   "photo_center_y": 445.58,
+   "ncc": 0.6568,
+   "moved_max": 0.0877,
+   "n_moved": 8,
+   "region_pixels": 328664,
+   "accepted": true,
+   "moved": [
+    0.0656,
+    0.0479,
+    -0.0803,
+    -0.006,
+    -0.0299,
+    0.0387,
+    0.0877,
+    -0.0318
+   ],
+   "map_box_to_frame": [
+    [
+     2.384934,
+     -0.143964,
+     -573.626323
+    ],
+    [
+     0.12484,
+     2.609324,
+     -215.808958
+    ]
+   ]
+  },
+  {
+   "frame": 338,
+   "time_s": 14.0833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7861,
+   "ecc_fine": 0.6358,
+   "video_px_per_photo_px": 2.6017,
+   "turn_deg": 3.006,
+   "skew_deg": 0.29,
+   "axis_ratio": 1.101,
+   "photo_center_x": 2294.0,
+   "photo_center_y": 444.61,
+   "ncc": 0.643,
+   "moved_max": 0.0708,
+   "n_moved": 8,
+   "region_pixels": 339208,
+   "accepted": true,
+   "moved": [
+    0.0546,
+    0.0708,
+    -0.0793,
+    -0.0067,
+    -0.0237,
+    0.055,
+    0.039,
+    -0.1056
+   ],
+   "map_box_to_frame": [
+    [
+     2.47688,
+     -0.1497,
+     -616.86274
+    ],
+    [
+     0.123508,
+     2.725428,
+     -234.997228
+    ]
+   ]
+  },
+  {
+   "frame": 339,
+   "time_s": 14.125,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.803,
+   "ecc_fine": 0.6384,
+   "video_px_per_photo_px": 2.7091,
+   "turn_deg": 3.061,
+   "skew_deg": 0.47,
+   "axis_ratio": 1.098,
+   "photo_center_x": 2291.56,
+   "photo_center_y": 444.27,
+   "ncc": 0.6505,
+   "moved_max": 0.1016,
+   "n_moved": 8,
+   "region_pixels": 340955,
+   "accepted": true,
+   "moved": [
+    0.0628,
+    0.1016,
+    -0.0606,
+    0.032,
+    -0.0069,
+    0.0441,
+    -0.0405,
+    -0.0373
+   ],
+   "map_box_to_frame": [
+    [
+     2.582369,
+     -0.16267,
+     -662.851925
+    ],
+    [
+     0.126999,
+     2.834097,
+     -256.679545
+    ]
+   ]
+  },
+  {
+   "frame": 340,
+   "time_s": 14.1667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.8017,
+   "ecc_fine": 0.6303,
+   "video_px_per_photo_px": 2.8318,
+   "turn_deg": 3.131,
+   "skew_deg": 0.71,
+   "axis_ratio": 1.097,
+   "photo_center_x": 2290.27,
+   "photo_center_y": 442.43,
+   "ncc": 0.6489,
+   "moved_max": 0.0741,
+   "n_moved": 8,
+   "region_pixels": 345906,
+   "accepted": true,
+   "moved": [
+    0.0371,
+    0.0741,
+    -0.0323,
+    -0.003,
+    0.0449,
+    0.0592,
+    -0.1085,
+    0.0173
+   ],
+   "map_box_to_frame": [
+    [
+     2.70195,
+     -0.179314,
+     -718.215105
+    ],
+    [
+     0.130358,
+     2.959138,
+     -277.105978
+    ]
+   ],
+   "check_center_x": 2284.2,
+   "check_center_y": 442.3,
+   "check_score": 20.961,
+   "check_dx": 6.07,
+   "check_dy": 0.13
+  },
+  {
+   "frame": 341,
+   "time_s": 14.2083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7874,
+   "ecc_fine": 0.638,
+   "video_px_per_photo_px": 2.9432,
+   "turn_deg": 2.941,
+   "skew_deg": 0.61,
+   "axis_ratio": 1.1,
+   "photo_center_x": 2287.91,
+   "photo_center_y": 442.33,
+   "ncc": 0.66,
+   "moved_max": 0.0603,
+   "n_moved": 8,
+   "region_pixels": 348512,
+   "accepted": true,
+   "moved": [
+    0.0047,
+    0.0414,
+    -0.0005,
+    -0.0064,
+    0.0603,
+    0.052,
+    -0.1582,
+    0.0137
+   ],
+   "map_box_to_frame": [
+    [
+     2.80452,
+     -0.173837,
+     -765.533565
+    ],
+    [
+     0.128469,
+     3.080709,
+     -298.913217
+    ]
+   ]
+  },
+  {
+   "frame": 342,
+   "time_s": 14.25,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7848,
+   "ecc_fine": 0.6418,
+   "video_px_per_photo_px": 3.0632,
+   "turn_deg": 2.803,
+   "skew_deg": 0.67,
+   "axis_ratio": 1.1,
+   "photo_center_x": 2286.89,
+   "photo_center_y": 440.69,
+   "ncc": 0.6591,
+   "moved_max": 0.0894,
+   "n_moved": 8,
+   "region_pixels": 343758,
+   "accepted": true,
+   "moved": [
+    -0.0583,
+    0.0141,
+    0.0031,
+    -0.0041,
+    0.0894,
+    0.0062,
+    -0.263,
+    0.0049
+   ],
+   "map_box_to_frame": [
+    [
+     2.918432,
+     -0.174842,
+     -821.078595
+    ],
+    [
+     0.125072,
+     3.207605,
+     -316.188122
+    ]
+   ]
+  },
+  {
+   "frame": 343,
+   "time_s": 14.2917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7924,
+   "ecc_fine": 0.6578,
+   "video_px_per_photo_px": 3.1698,
+   "turn_deg": 2.644,
+   "skew_deg": 0.4,
+   "axis_ratio": 1.099,
+   "photo_center_x": 2285.05,
+   "photo_center_y": 441.0,
+   "ncc": 0.6675,
+   "moved_max": 0.1294,
+   "n_moved": 8,
+   "region_pixels": 341444,
+   "accepted": true,
+   "moved": [
+    -0.0384,
+    -0.0066,
+    0.0136,
+    0.015,
+    0.1294,
+    0.0402,
+    -0.1693,
+    -0.0679
+   ],
+   "map_box_to_frame": [
+    [
+     3.021047,
+     -0.164392,
+     -869.976323
+    ],
+    [
+     0.128382,
+     3.318809,
+     -339.889452
+    ]
+   ]
+  },
+  {
+   "frame": 344,
+   "time_s": 14.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7988,
+   "ecc_fine": 0.6666,
+   "video_px_per_photo_px": 3.2889,
+   "turn_deg": 2.688,
+   "skew_deg": 0.51,
+   "axis_ratio": 1.09,
+   "photo_center_x": 2282.85,
+   "photo_center_y": 440.43,
+   "ncc": 0.6741,
+   "moved_max": 0.1473,
+   "n_moved": 8,
+   "region_pixels": 343777,
+   "accepted": true,
+   "moved": [
+    -0.0131,
+    -0.0204,
+    0.0021,
+    0.0551,
+    0.1473,
+    0.061,
+    -0.0444,
+    -0.1217
+   ],
+   "map_box_to_frame": [
+    [
+     3.148293,
+     -0.17558,
+     -925.919973
+    ],
+    [
+     0.133168,
+     3.428457,
+     -360.996471
+    ]
+   ],
+   "check_center_x": 2275.6,
+   "check_center_y": 439.1,
+   "check_score": 11.437,
+   "check_dx": 7.25,
+   "check_dy": 1.33
+  },
+  {
+   "frame": 345,
+   "time_s": 14.375,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.8058,
+   "ecc_fine": 0.6817,
+   "video_px_per_photo_px": 3.3973,
+   "turn_deg": 2.744,
+   "skew_deg": 0.48,
+   "axis_ratio": 1.097,
+   "photo_center_x": 2280.61,
+   "photo_center_y": 439.87,
+   "ncc": 0.6984,
+   "moved_max": 0.1412,
+   "n_moved": 8,
+   "region_pixels": 359087,
+   "accepted": true,
+   "moved": [
+    0.0078,
+    -0.0298,
+    0.0006,
+    0.0291,
+    0.1412,
+    0.0547,
+    -0.0092,
+    -0.1259
+   ],
+   "map_box_to_frame": [
+    [
+     3.240954,
+     -0.1845,
+     -964.11327
+    ],
+    [
+     0.141078,
+     3.553115,
+     -386.468762
+    ]
+   ]
+  },
+  {
+   "frame": 346,
+   "time_s": 14.4167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7945,
+   "ecc_fine": 0.663,
+   "video_px_per_photo_px": 3.5043,
+   "turn_deg": 2.567,
+   "skew_deg": 0.03,
+   "axis_ratio": 1.091,
+   "photo_center_x": 2277.62,
+   "photo_center_y": 438.48,
+   "ncc": 0.6859,
+   "moved_max": 0.1507,
+   "n_moved": 8,
+   "region_pixels": 365523,
+   "accepted": true,
+   "moved": [
+    0.0245,
+    -0.0372,
+    0.0085,
+    -0.0113,
+    0.1507,
+    0.0834,
+    0.0563,
+    -0.091
+   ],
+   "map_box_to_frame": [
+    [
+     3.351209,
+     -0.164847,
+     -1013.825322
+    ],
+    [
+     0.149383,
+     3.657101,
+     -404.859957
+    ]
+   ]
+  },
+  {
+   "frame": 347,
+   "time_s": 14.4583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7972,
+   "ecc_fine": 0.6568,
+   "video_px_per_photo_px": 3.6133,
+   "turn_deg": 2.263,
+   "skew_deg": 0.71,
+   "axis_ratio": 1.08,
+   "photo_center_x": 2273.95,
+   "photo_center_y": 437.17,
+   "ncc": 0.6838,
+   "moved_max": 0.1243,
+   "n_moved": 8,
+   "region_pixels": 369846,
+   "accepted": true,
+   "moved": [
+    0.0306,
+    -0.0446,
+    0.0065,
+    0.0055,
+    0.1243,
+    0.0842,
+    0.075,
+    -0.0442
+   ],
+   "map_box_to_frame": [
+    [
+     3.47592,
+     -0.125908,
+     -1071.24392
+    ],
+    [
+     0.15961,
+     3.750398,
+     -422.097236
+    ]
+   ]
+  },
+  {
+   "frame": 348,
+   "time_s": 14.5,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7915,
+   "ecc_fine": 0.603,
+   "video_px_per_photo_px": 3.717,
+   "turn_deg": 2.361,
+   "skew_deg": 0.63,
+   "axis_ratio": 1.07,
+   "photo_center_x": 2269.82,
+   "photo_center_y": 435.49,
+   "ncc": 0.6193,
+   "moved_max": 0.1084,
+   "n_moved": 8,
+   "region_pixels": 366800,
+   "accepted": true,
+   "moved": [
+    0.0349,
+    -0.071,
+    0.0238,
+    -0.024,
+    0.1084,
+    0.0262,
+    0.0532,
+    -0.0127
+   ],
+   "map_box_to_frame": [
+    [
+     3.591877,
+     -0.13782,
+     -1112.271929
+    ],
+    [
+     0.168569,
+     3.839981,
+     -436.192135
+    ]
+   ],
+   "check_center_x": 2270.8,
+   "check_center_y": 437.4,
+   "check_score": 10.2,
+   "check_dx": -0.98,
+   "check_dy": -1.91
+  },
+  {
+   "frame": 349,
+   "time_s": 14.5417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.8024,
+   "ecc_fine": 0.6021,
+   "video_px_per_photo_px": 3.8274,
+   "turn_deg": 2.291,
+   "skew_deg": 0.91,
+   "axis_ratio": 1.068,
+   "photo_center_x": 2266.72,
+   "photo_center_y": 433.88,
+   "ncc": 0.6248,
+   "moved_max": 0.0858,
+   "n_moved": 8,
+   "region_pixels": 372090,
+   "accepted": true,
+   "moved": [
+    -0.0135,
+    -0.0627,
+    0.0332,
+    0.0567,
+    0.0858,
+    -0.0786,
+    0.0706,
+    -0.0021
+   ],
+   "map_box_to_frame": [
+    [
+     3.703495,
+     -0.12745,
+     -1158.140277
+    ],
+    [
+     0.178716,
+     3.949307,
+     -454.592951
+    ]
+   ]
+  },
+  {
+   "frame": 350,
+   "time_s": 14.5833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7609,
+   "ecc_fine": 0.6067,
+   "video_px_per_photo_px": 3.9221,
+   "turn_deg": 2.197,
+   "skew_deg": 1.3,
+   "axis_ratio": 1.07,
+   "photo_center_x": 2260.85,
+   "photo_center_y": 432.23,
+   "ncc": 0.6359,
+   "moved_max": 0.0688,
+   "n_moved": 8,
+   "region_pixels": 387997,
+   "accepted": true,
+   "moved": [
+    -0.0657,
+    -0.0469,
+    0.025,
+    0.0293,
+    0.0688,
+    -0.1257,
+    0.0681,
+    0.0631
+   ],
+   "map_box_to_frame": [
+    [
+     3.794684,
+     -0.110865,
+     -1183.958613
+    ],
+    [
+     0.190056,
+     4.048259,
+     -470.564894
+    ]
+   ]
+  },
+  {
+   "frame": 351,
+   "time_s": 14.625,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7536,
+   "ecc_fine": 0.6183,
+   "video_px_per_photo_px": 4.0464,
+   "turn_deg": 1.97,
+   "skew_deg": 1.67,
+   "axis_ratio": 1.072,
+   "photo_center_x": 2256.05,
+   "photo_center_y": 429.15,
+   "ncc": 0.6545,
+   "moved_max": 0.0916,
+   "n_moved": 8,
+   "region_pixels": 404111,
+   "accepted": true,
+   "moved": [
+    -0.0788,
+    -0.0289,
+    0.0093,
+    0.0221,
+    0.0585,
+    -0.1447,
+    0.0767,
+    0.0916
+   ],
+   "map_box_to_frame": [
+    [
+     3.916767,
+     -0.084816,
+     -1229.456163
+    ],
+    [
+     0.193557,
+     4.176031,
+     -481.748276
+    ]
+   ]
+  },
+  {
+   "frame": 352,
+   "time_s": 14.6667,
+   "measured": true,
+   "start": "search placement",
+   "ecc_coarse": 0.7589,
+   "ecc_fine": 0.643,
+   "video_px_per_photo_px": 4.1565,
+   "turn_deg": 1.873,
+   "skew_deg": 1.73,
+   "axis_ratio": 1.074,
+   "photo_center_x": 2251.49,
+   "photo_center_y": 425.78,
+   "ncc": 0.6737,
+   "moved_max": 0.0884,
+   "n_moved": 8,
+   "region_pixels": 417458,
+   "accepted": true,
+   "moved": [
+    -0.0786,
+    -0.0254,
+    0.0005,
+    -0.0054,
+    0.0729,
+    -0.0793,
+    0.0884,
+    0.0867
+   ],
+   "map_box_to_frame": [
+    [
+     4.020819,
+     -0.07778,
+     -1262.725228
+    ],
+    [
+     0.194051,
+     4.292966,
+     -487.58477
+    ]
+   ],
+   "check_center_x": 2250.0,
+   "check_center_y": 426.6,
+   "check_score": 13.531,
+   "check_dx": 1.49,
+   "check_dy": -0.82
+  },
+  {
+   "frame": 353,
+   "time_s": 14.7083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7604,
+   "ecc_fine": 0.635,
+   "video_px_per_photo_px": 4.2531,
+   "turn_deg": 1.871,
+   "skew_deg": 1.57,
+   "axis_ratio": 1.076,
+   "photo_center_x": 2245.51,
+   "photo_center_y": 423.69,
+   "ncc": 0.673,
+   "moved_max": 0.123,
+   "n_moved": 8,
+   "region_pixels": 426606,
+   "accepted": true,
+   "moved": [
+    -0.0853,
+    -0.0274,
+    0.0392,
+    -0.0058,
+    0.0546,
+    -0.0189,
+    0.123,
+    0.0809
+   ],
+   "map_box_to_frame": [
+    [
+     4.106361,
+     -0.085511,
+     -1277.752051
+    ],
+    [
+     0.192335,
+     4.400984,
+     -495.384049
+    ]
+   ]
+  },
+  {
+   "frame": 354,
+   "time_s": 14.75,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7468,
+   "ecc_fine": 0.642,
+   "video_px_per_photo_px": 4.3568,
+   "turn_deg": 1.829,
+   "skew_deg": 1.42,
+   "axis_ratio": 1.092,
+   "photo_center_x": 2239.85,
+   "photo_center_y": 419.94,
+   "ncc": 0.6721,
+   "moved_max": 0.095,
+   "n_moved": 8,
+   "region_pixels": 445021,
+   "accepted": true,
+   "moved": [
+    -0.0585,
+    -0.0033,
+    0.0291,
+    -0.0037,
+    0.0667,
+    -0.0073,
+    0.0637,
+    0.095
+   ],
+   "map_box_to_frame": [
+    [
+     4.172876,
+     -0.090964,
+     -1284.803339
+    ],
+    [
+     0.187354,
+     4.54483,
+     -499.938681
+    ]
+   ]
+  },
+  {
+   "frame": 355,
+   "time_s": 14.7917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.725,
+   "ecc_fine": 0.6212,
+   "video_px_per_photo_px": 4.4696,
+   "turn_deg": 1.753,
+   "skew_deg": 1.1,
+   "axis_ratio": 1.088,
+   "photo_center_x": 2234.36,
+   "photo_center_y": 416.69,
+   "ncc": 0.6475,
+   "moved_max": 0.0812,
+   "n_moved": 8,
+   "region_pixels": 466300,
+   "accepted": true,
+   "moved": [
+    -0.0188,
+    -0.0221,
+    -0.0024,
+    -0.0522,
+    0.0237,
+    0.0136,
+    -0.0031,
+    0.0812
+   ],
+   "map_box_to_frame": [
+    [
+     4.28754,
+     -0.099654,
+     -1313.404736
+    ],
+    [
+     0.174101,
+     4.655338,
+     -496.460184
+    ]
+   ]
+  },
+  {
+   "frame": 356,
+   "time_s": 14.8333,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7256,
+   "ecc_fine": 0.5998,
+   "video_px_per_photo_px": 4.5523,
+   "turn_deg": 1.519,
+   "skew_deg": 2.11,
+   "axis_ratio": 1.087,
+   "photo_center_x": 2227.79,
+   "photo_center_y": 413.64,
+   "ncc": 0.627,
+   "moved_max": 0.1144,
+   "n_moved": 8,
+   "region_pixels": 476433,
+   "accepted": true,
+   "moved": [
+    -0.0118,
+    -0.0253,
+    -0.0078,
+    -0.0095,
+    0.0199,
+    0.0639,
+    -0.0494,
+    0.1144
+   ],
+   "map_box_to_frame": [
+    [
+     4.382076,
+     -0.041474,
+     -1337.852481
+    ],
+    [
+     0.200028,
+     4.727324,
+     -504.652279
+    ]
+   ],
+   "check_center_x": 2227.2,
+   "check_center_y": 414.1,
+   "check_score": 20.478,
+   "check_dx": 0.59,
+   "check_dy": -0.46
+  },
+  {
+   "frame": 357,
+   "time_s": 14.875,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6957,
+   "ecc_fine": 0.5739,
+   "video_px_per_photo_px": 4.6232,
+   "turn_deg": 1.508,
+   "skew_deg": 2.18,
+   "axis_ratio": 1.082,
+   "photo_center_x": 2221.4,
+   "photo_center_y": 410.37,
+   "ncc": 0.6061,
+   "moved_max": 0.1447,
+   "n_moved": 8,
+   "region_pixels": 491635,
+   "accepted": true,
+   "moved": [
+    0.0081,
+    -0.0124,
+    0.0189,
+    -0.0015,
+    -0.0015,
+    0.1363,
+    -0.0835,
+    0.1447
+   ],
+   "map_box_to_frame": [
+    [
+     4.463462,
+     -0.037837,
+     -1346.938998
+    ],
+    [
+     0.205638,
+     4.786824,
+     -499.954622
+    ]
+   ]
+  },
+  {
+   "frame": 358,
+   "time_s": 14.9167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6793,
+   "ecc_fine": 0.5574,
+   "video_px_per_photo_px": 4.7131,
+   "turn_deg": 1.82,
+   "skew_deg": 1.43,
+   "axis_ratio": 1.069,
+   "photo_center_x": 2215.67,
+   "photo_center_y": 407.47,
+   "ncc": 0.5946,
+   "moved_max": 0.1451,
+   "n_moved": 8,
+   "region_pixels": 501769,
+   "accepted": true,
+   "moved": [
+    0.0238,
+    -0.0005,
+    0.0261,
+    -0.0161,
+    -0.0321,
+    0.1451,
+    -0.0632,
+    0.1318
+   ],
+   "map_box_to_frame": [
+    [
+     4.566535,
+     -0.095472,
+     -1357.782506
+    ],
+    [
+     0.204122,
+     4.860182,
+     -495.802545
+    ]
+   ]
+  },
+  {
+   "frame": 359,
+   "time_s": 14.9583,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6434,
+   "ecc_fine": 0.5437,
+   "video_px_per_photo_px": 4.783,
+   "turn_deg": 1.59,
+   "skew_deg": 1.63,
+   "axis_ratio": 1.059,
+   "photo_center_x": 2208.91,
+   "photo_center_y": 403.88,
+   "ncc": 0.5812,
+   "moved_max": 0.1741,
+   "n_moved": 8,
+   "region_pixels": 516908,
+   "accepted": true,
+   "moved": [
+    0.0558,
+    0.0452,
+    0.0087,
+    -0.0208,
+    -0.0304,
+    0.1741,
+    -0.0448,
+    0.1063
+   ],
+   "map_box_to_frame": [
+    [
+     4.663376,
+     -0.068062,
+     -1373.514766
+    ],
+    [
+     0.19756,
+     4.9029,
+     -480.693673
+    ]
+   ]
+  },
+  {
+   "frame": 360,
+   "time_s": 15.0,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6336,
+   "ecc_fine": 0.5661,
+   "video_px_per_photo_px": 4.851,
+   "turn_deg": 1.858,
+   "skew_deg": 1.04,
+   "axis_ratio": 1.064,
+   "photo_center_x": 2204.24,
+   "photo_center_y": 400.22,
+   "ncc": 0.6028,
+   "moved_max": 0.1995,
+   "n_moved": 8,
+   "region_pixels": 536507,
+   "accepted": true,
+   "moved": [
+    0.0956,
+    0.0544,
+    0.0041,
+    -0.0059,
+    -0.0402,
+    0.1995,
+    -0.0952,
+    0.0849
+   ],
+   "map_box_to_frame": [
+    [
+     4.705746,
+     -0.117823,
+     -1362.7018
+    ],
+    [
+     0.196901,
+     4.995723,
+     -475.47002
+    ]
+   ],
+   "check_center_x": 2205.6,
+   "check_center_y": 400.4,
+   "check_score": 14.726,
+   "check_dx": -1.36,
+   "check_dy": -0.18
+  },
+  {
+   "frame": 361,
+   "time_s": 15.0417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6402,
+   "ecc_fine": 0.5682,
+   "video_px_per_photo_px": 4.8644,
+   "turn_deg": 1.337,
+   "skew_deg": 2.06,
+   "axis_ratio": 1.077,
+   "photo_center_x": 2197.55,
+   "photo_center_y": 398.19,
+   "ncc": 0.6029,
+   "moved_max": 0.1929,
+   "n_moved": 8,
+   "region_pixels": 546037,
+   "accepted": true,
+   "moved": [
+    0.1027,
+    0.0563,
+    0.0011,
+    0.01,
+    -0.0431,
+    0.1929,
+    -0.0751,
+    0.0698
+   ],
+   "map_box_to_frame": [
+    [
+     4.706223,
+     -0.030022,
+     -1344.677775
+    ],
+    [
+     0.197147,
+     5.026614,
+     -468.676487
+    ]
+   ]
+  },
+  {
+   "frame": 362,
+   "time_s": 15.0833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6495,
+   "ecc_fine": 0.5659,
+   "video_px_per_photo_px": 4.9252,
+   "turn_deg": 1.229,
+   "skew_deg": 2.17,
+   "axis_ratio": 1.073,
+   "photo_center_x": 2192.67,
+   "photo_center_y": 395.52,
+   "ncc": 0.5921,
+   "moved_max": 0.184,
+   "n_moved": 8,
+   "region_pixels": 546311,
+   "accepted": true,
+   "moved": [
+    0.0928,
+    0.0645,
+    0.0024,
+    -0.0471,
+    -0.0228,
+    0.184,
+    -0.0569,
+    0.1167
+   ],
+   "map_box_to_frame": [
+    [
+     4.779928,
+     -0.015481,
+     -1354.65592
+    ],
+    [
+     0.195843,
+     5.074198,
+     -460.676992
+    ]
+   ]
+  },
+  {
+   "frame": 363,
+   "time_s": 15.125,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6618,
+   "ecc_fine": 0.5681,
+   "video_px_per_photo_px": 4.972,
+   "turn_deg": 1.498,
+   "skew_deg": 1.25,
+   "axis_ratio": 1.067,
+   "photo_center_x": 2188.59,
+   "photo_center_y": 393.13,
+   "ncc": 0.593,
+   "moved_max": 0.1491,
+   "n_moved": 8,
+   "region_pixels": 562708,
+   "accepted": true,
+   "moved": [
+    0.1281,
+    0.0369,
+    -0.0123,
+    -0.0345,
+    -0.0206,
+    0.1491,
+    -0.0744,
+    0.1246
+   ],
+   "map_box_to_frame": [
+    [
+     4.820843,
+     -0.079588,
+     -1342.960862
+    ],
+    [
+     0.180518,
+     5.124844,
+     -448.656549
+    ]
+   ]
+  },
+  {
+   "frame": 364,
+   "time_s": 15.1667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6816,
+   "ecc_fine": 0.5784,
+   "video_px_per_photo_px": 4.9708,
+   "turn_deg": 1.21,
+   "skew_deg": 1.79,
+   "axis_ratio": 1.071,
+   "photo_center_x": 2185.02,
+   "photo_center_y": 391.19,
+   "ncc": 0.6075,
+   "moved_max": 0.1353,
+   "n_moved": 8,
+   "region_pixels": 570109,
+   "accepted": true,
+   "moved": [
+    0.1353,
+    0.0261,
+    0.0052,
+    0.0028,
+    -0.0064,
+    0.1242,
+    -0.0689,
+    0.1268
+   ],
+   "map_box_to_frame": [
+    [
+     4.819813,
+     -0.030487,
+     -1332.395767
+    ],
+    [
+     0.179546,
+     5.125449,
+     -437.769329
+    ]
+   ],
+   "check_center_x": 2177.5,
+   "check_center_y": 397.0,
+   "check_score": 4.678,
+   "check_dx": 7.52,
+   "check_dy": -5.81
+  },
+  {
+   "frame": 365,
+   "time_s": 15.2083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6884,
+   "ecc_fine": 0.5762,
+   "video_px_per_photo_px": 4.962,
+   "turn_deg": 0.802,
+   "skew_deg": 2.63,
+   "axis_ratio": 1.081,
+   "photo_center_x": 2180.22,
+   "photo_center_y": 389.16,
+   "ncc": 0.5945,
+   "moved_max": 0.1312,
+   "n_moved": 8,
+   "region_pixels": 577548,
+   "accepted": true,
+   "moved": [
+    0.1264,
+    0.035,
+    0.0141,
+    0.0456,
+    0.0135,
+    0.0812,
+    -0.0419,
+    0.1312
+   ],
+   "map_box_to_frame": [
+    [
+     4.806919,
+     0.042065,
+     -1314.197699
+    ],
+    [
+     0.181106,
+     5.123672,
+     -426.907332
+    ]
+   ]
+  },
+  {
+   "frame": 366,
+   "time_s": 15.25,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6929,
+   "ecc_fine": 0.581,
+   "video_px_per_photo_px": 4.9997,
+   "turn_deg": 1.115,
+   "skew_deg": 1.75,
+   "axis_ratio": 1.069,
+   "photo_center_x": 2177.56,
+   "photo_center_y": 387.58,
+   "ncc": 0.6022,
+   "moved_max": 0.147,
+   "n_moved": 8,
+   "region_pixels": 581432,
+   "accepted": true,
+   "moved": [
+    0.1287,
+    0.0308,
+    0.0217,
+    0.0349,
+    0.0124,
+    0.1047,
+    -0.0145,
+    0.147
+   ],
+   "map_box_to_frame": [
+    [
+     4.850647,
+     -0.023839,
+     -1309.894025
+    ],
+    [
+     0.170928,
+     5.152486,
+     -418.184608
+    ]
+   ]
+  },
+  {
+   "frame": 367,
+   "time_s": 15.2917,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7015,
+   "ecc_fine": 0.589,
+   "video_px_per_photo_px": 4.9791,
+   "turn_deg": 0.484,
+   "skew_deg": 2.65,
+   "axis_ratio": 1.085,
+   "photo_center_x": 2174.27,
+   "photo_center_y": 386.6,
+   "ncc": 0.6057,
+   "moved_max": 0.1139,
+   "n_moved": 8,
+   "region_pixels": 597694,
+   "accepted": true,
+   "moved": [
+    0.1139,
+    0.0475,
+    0.0325,
+    0.0317,
+    -0.0178,
+    0.0171,
+    0.0154,
+    0.0992
+   ],
+   "map_box_to_frame": [
+    [
+     4.815302,
+     0.071701,
+     -1292.907135
+    ],
+    [
+     0.155957,
+     5.150782,
+     -406.389245
+    ]
+   ]
+  },
+  {
+   "frame": 368,
+   "time_s": 15.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7135,
+   "ecc_fine": 0.5861,
+   "video_px_per_photo_px": 5.0305,
+   "turn_deg": 1.078,
+   "skew_deg": 1.43,
+   "axis_ratio": 1.066,
+   "photo_center_x": 2172.33,
+   "photo_center_y": 384.6,
+   "ncc": 0.6065,
+   "moved_max": 0.1132,
+   "n_moved": 8,
+   "region_pixels": 605346,
+   "accepted": true,
+   "moved": [
+    0.1132,
+    0.0515,
+    0.0466,
+    0.0224,
+    -0.0252,
+    0.0183,
+    0.016,
+    0.0915
+   ],
+   "map_box_to_frame": [
+    [
+     4.881759,
+     -0.034968,
+     -1295.455713
+    ],
+    [
+     0.154446,
+     5.1826,
+     -399.444633
+    ]
+   ],
+   "check_center_x": 2173.5,
+   "check_center_y": 384.5,
+   "check_score": 8.437,
+   "check_dx": -1.17,
+   "check_dy": 0.1
+  },
+  {
+   "frame": 369,
+   "time_s": 15.375,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.71,
+   "ecc_fine": 0.5854,
+   "video_px_per_photo_px": 5.0098,
+   "turn_deg": 0.81,
+   "skew_deg": 1.82,
+   "axis_ratio": 1.077,
+   "photo_center_x": 2169.96,
+   "photo_center_y": 383.97,
+   "ncc": 0.6054,
+   "moved_max": 0.1238,
+   "n_moved": 8,
+   "region_pixels": 609182,
+   "accepted": true,
+   "moved": [
+    0.1045,
+    0.0557,
+    0.0271,
+    0.0521,
+    -0.0219,
+    0.0101,
+    0.0399,
+    0.1238
+   ],
+   "map_box_to_frame": [
+    [
+     4.84245,
+     0.006117,
+     -1273.895805
+    ],
+    [
+     0.147791,
+     5.183068,
+     -393.239549
+    ]
+   ]
+  },
+  {
+   "frame": 370,
+   "time_s": 15.4167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7012,
+   "ecc_fine": 0.5934,
+   "video_px_per_photo_px": 5.0133,
+   "turn_deg": 0.527,
+   "skew_deg": 2.3,
+   "axis_ratio": 1.078,
+   "photo_center_x": 2168.2,
+   "photo_center_y": 383.35,
+   "ncc": 0.6112,
+   "moved_max": 0.1381,
+   "n_moved": 8,
+   "region_pixels": 596591,
+   "accepted": true,
+   "moved": [
+    0.0981,
+    0.044,
+    0.0222,
+    0.0315,
+    -0.0062,
+    0.0313,
+    0.018,
+    0.1381
+   ],
+   "map_box_to_frame": [
+    [
+     4.856495,
+     0.053019,
+     -1277.146377
+    ],
+    [
+     0.145249,
+     5.176764,
+     -387.934555
+    ]
+   ]
+  },
+  {
+   "frame": 371,
+   "time_s": 15.4583,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6988,
+   "ecc_fine": 0.6047,
+   "video_px_per_photo_px": 5.0113,
+   "turn_deg": 0.471,
+   "skew_deg": 2.56,
+   "axis_ratio": 1.08,
+   "photo_center_x": 2166.52,
+   "photo_center_y": 383.1,
+   "ncc": 0.6207,
+   "moved_max": 0.1261,
+   "n_moved": 8,
+   "region_pixels": 599412,
+   "accepted": true,
+   "moved": [
+    0.099,
+    0.0331,
+    0.0275,
+    0.0385,
+    -0.0094,
+    0.0194,
+    0.0259,
+    0.1261
+   ],
+   "map_box_to_frame": [
+    [
+     4.855458,
+     0.069239,
+     -1270.729004
+    ],
+    [
+     0.15165,
+     5.174309,
+     -388.554763
+    ]
+   ]
+  },
+  {
+   "frame": 372,
+   "time_s": 15.5,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.71,
+   "ecc_fine": 0.595,
+   "video_px_per_photo_px": 5.0337,
+   "turn_deg": 0.66,
+   "skew_deg": 2.16,
+   "axis_ratio": 1.079,
+   "photo_center_x": 2165.35,
+   "photo_center_y": 382.39,
+   "ncc": 0.6174,
+   "moved_max": 0.1167,
+   "n_moved": 8,
+   "region_pixels": 596281,
+   "accepted": true,
+   "moved": [
+    0.0985,
+    0.0494,
+    0.0151,
+    0.0528,
+    0.0188,
+    0.054,
+    -0.0022,
+    0.1167
+   ],
+   "map_box_to_frame": [
+    [
+     4.869467,
+     0.034952,
+     -1265.931653
+    ],
+    [
+     0.150973,
+     5.204461,
+     -388.459927
+    ]
+   ],
+   "check_center_x": 2164.1,
+   "check_center_y": 383.7,
+   "check_score": 8.084,
+   "check_dx": 1.25,
+   "check_dy": -1.31
+  },
+  {
+   "frame": 373,
+   "time_s": 15.5417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6921,
+   "ecc_fine": 0.596,
+   "video_px_per_photo_px": 5.0319,
+   "turn_deg": 0.683,
+   "skew_deg": 2.24,
+   "axis_ratio": 1.08,
+   "photo_center_x": 2165.03,
+   "photo_center_y": 382.32,
+   "ncc": 0.6106,
+   "moved_max": 0.1188,
+   "n_moved": 8,
+   "region_pixels": 599652,
+   "accepted": true,
+   "moved": [
+    0.1006,
+    0.0346,
+    -0.0046,
+    0.0258,
+    0.0139,
+    0.0744,
+    0.0037,
+    0.1188
+   ],
+   "map_box_to_frame": [
+    [
+     4.866796,
+     0.036485,
+     -1263.538715
+    ],
+    [
+     0.156482,
+     5.20383,
+     -390.115825
+    ]
+   ]
+  },
+  {
+   "frame": 374,
+   "time_s": 15.5833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6961,
+   "ecc_fine": 0.5912,
+   "video_px_per_photo_px": 5.0292,
+   "turn_deg": 0.655,
+   "skew_deg": 2.26,
+   "axis_ratio": 1.085,
+   "photo_center_x": 2162.67,
+   "photo_center_y": 382.1,
+   "ncc": 0.6048,
+   "moved_max": 0.1183,
+   "n_moved": 8,
+   "region_pixels": 596697,
+   "accepted": true,
+   "moved": [
+    0.0963,
+    0.0385,
+    0.0125,
+    0.0311,
+    0.0129,
+    0.0773,
+    0.0035,
+    0.1183
+   ],
+   "map_box_to_frame": [
+    [
+     4.852914,
+     0.039702,
+     -1247.095552
+    ],
+    [
+     0.15482,
+     5.213107,
+     -389.148084
+    ]
+   ]
+  },
+  {
+   "frame": 375,
+   "time_s": 15.625,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.688,
+   "ecc_fine": 0.5944,
+   "video_px_per_photo_px": 5.034,
+   "turn_deg": 0.912,
+   "skew_deg": 1.85,
+   "axis_ratio": 1.081,
+   "photo_center_x": 2161.79,
+   "photo_center_y": 381.57,
+   "ncc": 0.6071,
+   "moved_max": 0.1045,
+   "n_moved": 8,
+   "region_pixels": 609413,
+   "accepted": true,
+   "moved": [
+    0.1045,
+    0.0426,
+    0.0364,
+    0.0195,
+    0.0279,
+    0.0527,
+    0.0271,
+    0.0924
+   ],
+   "map_box_to_frame": [
+    [
+     4.857297,
+     -0.00158,
+     -1239.039623
+    ],
+    [
+     0.158748,
+     5.217147,
+     -388.318099
+    ]
+   ]
+  },
+  {
+   "frame": 376,
+   "time_s": 15.6667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6873,
+   "ecc_fine": 0.5836,
+   "video_px_per_photo_px": 5.0354,
+   "turn_deg": 0.588,
+   "skew_deg": 2.31,
+   "axis_ratio": 1.086,
+   "photo_center_x": 2160.63,
+   "photo_center_y": 380.4,
+   "ncc": 0.5963,
+   "moved_max": 0.1018,
+   "n_moved": 8,
+   "region_pixels": 604043,
+   "accepted": true,
+   "moved": [
+    0.1018,
+    0.0546,
+    0.0493,
+    0.0275,
+    0.0468,
+    0.0627,
+    0.0337,
+    0.0795
+   ],
+   "map_box_to_frame": [
+    [
+     4.857952,
+     0.047913,
+     -1240.096911
+    ],
+    [
+     0.151266,
+     5.220851,
+     -379.632173
+    ]
+   ],
+   "check_center_x": 2163.7,
+   "check_center_y": 380.6,
+   "check_score": 16.391,
+   "check_dx": -3.07,
+   "check_dy": -0.2
+  },
+  {
+   "frame": 377,
+   "time_s": 15.7083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6785,
+   "ecc_fine": 0.5913,
+   "video_px_per_photo_px": 5.0542,
+   "turn_deg": 0.617,
+   "skew_deg": 2.31,
+   "axis_ratio": 1.085,
+   "photo_center_x": 2159.01,
+   "photo_center_y": 379.85,
+   "ncc": 0.6057,
+   "moved_max": 0.0965,
+   "n_moved": 8,
+   "region_pixels": 603018,
+   "accepted": true,
+   "moved": [
+    0.0965,
+    0.0361,
+    0.0348,
+    0.0236,
+    0.0613,
+    0.0739,
+    0.0229,
+    0.0841
+   ],
+   "map_box_to_frame": [
+    [
+     4.878612,
+     0.045406,
+     -1239.853515
+    ],
+    [
+     0.154369,
+     5.237462,
+     -379.852514
+    ]
+   ]
+  },
+  {
+   "frame": 378,
+   "time_s": 15.75,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6687,
+   "ecc_fine": 0.5894,
+   "video_px_per_photo_px": 5.0641,
+   "turn_deg": 0.986,
+   "skew_deg": 1.66,
+   "axis_ratio": 1.083,
+   "photo_center_x": 2158.16,
+   "photo_center_y": 379.31,
+   "ncc": 0.6097,
+   "moved_max": 0.1456,
+   "n_moved": 8,
+   "region_pixels": 593326,
+   "accepted": true,
+   "moved": [
+    0.0991,
+    0.0282,
+    0.0278,
+    0.0272,
+    0.0784,
+    0.1456,
+    -0.0073,
+    0.083
+   ],
+   "map_box_to_frame": [
+    [
+     4.87857,
+     -0.017252,
+     -1227.546783
+    ],
+    [
+     0.157236,
+     5.256142,
+     -380.420465
+    ]
+   ]
+  },
+  {
+   "frame": 379,
+   "time_s": 15.7917,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.651,
+   "ecc_fine": 0.5743,
+   "video_px_per_photo_px": 5.0614,
+   "turn_deg": 0.39,
+   "skew_deg": 2.66,
+   "axis_ratio": 1.093,
+   "photo_center_x": 2156.88,
+   "photo_center_y": 379.46,
+   "ncc": 0.5933,
+   "moved_max": 0.0882,
+   "n_moved": 8,
+   "region_pixels": 605419,
+   "accepted": true,
+   "moved": [
+    0.0882,
+    0.0228,
+    0.0113,
+    0.0257,
+    0.0781,
+    0.0715,
+    0.0303,
+    0.0708
+   ],
+   "map_box_to_frame": [
+    [
+     4.874455,
+     0.081745,
+     -1232.549084
+    ],
+    [
+     0.150707,
+     5.257954,
+     -378.765063
+    ]
+   ]
+  },
+  {
+   "frame": 380,
+   "time_s": 15.8333,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6673,
+   "ecc_fine": 0.5932,
+   "video_px_per_photo_px": 5.0721,
+   "turn_deg": 0.999,
+   "skew_deg": 1.67,
+   "axis_ratio": 1.078,
+   "photo_center_x": 2156.44,
+   "photo_center_y": 378.66,
+   "ncc": 0.6172,
+   "moved_max": 0.1112,
+   "n_moved": 8,
+   "region_pixels": 602754,
+   "accepted": true,
+   "moved": [
+    0.1112,
+    0.0334,
+    0.0139,
+    0.0421,
+    0.1046,
+    0.0995,
+    0.0365,
+    0.0752
+   ],
+   "map_box_to_frame": [
+    [
+     4.89785,
+     -0.017822,
+     -1226.446284
+    ],
+    [
+     0.159224,
+     5.252016,
+     -376.970088
+    ]
+   ],
+   "check_center_x": 2157.3,
+   "check_center_y": 378.4,
+   "check_score": 5.957,
+   "check_dx": -0.86,
+   "check_dy": 0.26
+  },
+  {
+   "frame": 381,
+   "time_s": 15.875,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6621,
+   "ecc_fine": 0.5888,
+   "video_px_per_photo_px": 5.0853,
+   "turn_deg": 1.582,
+   "skew_deg": 0.49,
+   "axis_ratio": 1.066,
+   "photo_center_x": 2156.31,
+   "photo_center_y": 378.28,
+   "ncc": 0.6165,
+   "moved_max": 0.1286,
+   "n_moved": 8,
+   "region_pixels": 601027,
+   "accepted": true,
+   "moved": [
+    0.0802,
+    0.0092,
+    0.0019,
+    0.0006,
+    0.1286,
+    0.1136,
+    0.0462,
+    0.0588
+   ],
+   "map_box_to_frame": [
+    [
+     4.925251,
+     -0.123139,
+     -1222.763824
+    ],
+    [
+     0.157761,
+     5.246694,
+     -373.71242
+    ]
+   ]
+  },
+  {
+   "frame": 382,
+   "time_s": 15.9167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6485,
+   "ecc_fine": 0.5696,
+   "video_px_per_photo_px": 5.0785,
+   "turn_deg": 1.534,
+   "skew_deg": 0.58,
+   "axis_ratio": 1.068,
+   "photo_center_x": 2155.72,
+   "photo_center_y": 378.0,
+   "ncc": 0.5927,
+   "moved_max": 0.1353,
+   "n_moved": 8,
+   "region_pixels": 601875,
+   "accepted": true,
+   "moved": [
+    0.0804,
+    0.0143,
+    0.0171,
+    0.0052,
+    0.1353,
+    0.132,
+    0.0238,
+    0.0652
+   ],
+   "map_box_to_frame": [
+    [
+     4.914531,
+     -0.114834,
+     -1216.864159
+    ],
+    [
+     0.157204,
+     5.244208,
+     -371.608906
+    ]
+   ]
+  },
+  {
+   "frame": 383,
+   "time_s": 15.9583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6458,
+   "ecc_fine": 0.5773,
+   "video_px_per_photo_px": 5.0942,
+   "turn_deg": 1.638,
+   "skew_deg": 0.47,
+   "axis_ratio": 1.063,
+   "photo_center_x": 2154.72,
+   "photo_center_y": 377.77,
+   "ncc": 0.5956,
+   "moved_max": 0.1432,
+   "n_moved": 8,
+   "region_pixels": 605078,
+   "accepted": true,
+   "moved": [
+    0.0749,
+    -0.0065,
+    0.0116,
+    0.0011,
+    0.1432,
+    0.1142,
+    0.036,
+    0.0596
+   ],
+   "map_box_to_frame": [
+    [
+     4.939414,
+     -0.129364,
+     -1219.582825
+    ],
+    [
+     0.161957,
+     5.249645,
+     -372.765827
+    ]
+   ]
+  },
+  {
+   "frame": 384,
+   "time_s": 16.0,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6386,
+   "ecc_fine": 0.5704,
+   "video_px_per_photo_px": 5.0815,
+   "turn_deg": 1.456,
+   "skew_deg": 0.85,
+   "axis_ratio": 1.064,
+   "photo_center_x": 2153.89,
+   "photo_center_y": 377.35,
+   "ncc": 0.5921,
+   "moved_max": 0.1462,
+   "n_moved": 8,
+   "region_pixels": 596796,
+   "accepted": true,
+   "moved": [
+    0.0688,
+    0.0027,
+    0.0027,
+    0.0001,
+    0.1462,
+    0.143,
+    0.034,
+    0.0471
+   ],
+   "map_box_to_frame": [
+    [
+     4.927507,
+     -0.095447,
+     -1215.345297
+    ],
+    [
+     0.162952,
+     5.237063,
+     -369.179901
+    ]
+   ],
+   "check_center_x": 2154.9,
+   "check_center_y": 376.4,
+   "check_score": 11.727,
+   "check_dx": -1.01,
+   "check_dy": 0.95
+  },
+  {
+   "frame": 385,
+   "time_s": 16.0417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6346,
+   "ecc_fine": 0.5669,
+   "video_px_per_photo_px": 5.0778,
+   "turn_deg": 1.4,
+   "skew_deg": 0.91,
+   "axis_ratio": 1.065,
+   "photo_center_x": 2153.71,
+   "photo_center_y": 377.82,
+   "ncc": 0.5859,
+   "moved_max": 0.1403,
+   "n_moved": 8,
+   "region_pixels": 604419,
+   "accepted": true,
+   "moved": [
+    0.0675,
+    0.0136,
+    0.0225,
+    0.0153,
+    0.1403,
+    0.0776,
+    0.045,
+    0.0728
+   ],
+   "map_box_to_frame": [
+    [
+     4.922419,
+     -0.087774,
+     -1213.425335
+    ],
+    [
+     0.1604,
+     5.235144,
+     -370.410759
+    ]
+   ]
+  },
+  {
+   "frame": 386,
+   "time_s": 16.0833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6509,
+   "ecc_fine": 0.5742,
+   "video_px_per_photo_px": 5.0799,
+   "turn_deg": 1.059,
+   "skew_deg": 1.64,
+   "axis_ratio": 1.073,
+   "photo_center_x": 2152.91,
+   "photo_center_y": 377.11,
+   "ncc": 0.5893,
+   "moved_max": 0.1856,
+   "n_moved": 8,
+   "region_pixels": 606349,
+   "accepted": true,
+   "moved": [
+    0.0585,
+    -0.0068,
+    0.0188,
+    0.0453,
+    0.1856,
+    0.1024,
+    0.0548,
+    0.0599
+   ],
+   "map_box_to_frame": [
+    [
+     4.916905,
+     -0.024478,
+     -1215.512727
+    ],
+    [
+     0.163462,
+     5.247415,
+     -369.256017
+    ]
+   ]
+  },
+  {
+   "frame": 387,
+   "time_s": 16.125,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6436,
+   "ecc_fine": 0.5655,
+   "video_px_per_photo_px": 5.0945,
+   "turn_deg": 1.247,
+   "skew_deg": 1.33,
+   "axis_ratio": 1.072,
+   "photo_center_x": 2152.02,
+   "photo_center_y": 376.63,
+   "ncc": 0.5801,
+   "moved_max": 0.1695,
+   "n_moved": 8,
+   "region_pixels": 605997,
+   "accepted": true,
+   "moved": [
+    0.0471,
+    -0.0242,
+    0.0297,
+    0.0515,
+    0.1695,
+    0.1099,
+    0.0592,
+    0.0561
+   ],
+   "map_box_to_frame": [
+    [
+     4.929049,
+     -0.055359,
+     -1211.824563
+    ],
+    [
+     0.166518,
+     5.26371,
+     -369.823101
+    ]
+   ]
+  },
+  {
+   "frame": 388,
+   "time_s": 16.1667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6444,
+   "ecc_fine": 0.5538,
+   "video_px_per_photo_px": 5.0893,
+   "turn_deg": 1.786,
+   "skew_deg": 0.38,
+   "axis_ratio": 1.06,
+   "photo_center_x": 2152.48,
+   "photo_center_y": 376.65,
+   "ncc": 0.5721,
+   "moved_max": 0.1941,
+   "n_moved": 8,
+   "region_pixels": 604733,
+   "accepted": true,
+   "moved": [
+    0.0456,
+    -0.014,
+    0.0014,
+    0.0283,
+    0.1941,
+    0.1438,
+    0.0476,
+    0.0662
+   ],
+   "map_box_to_frame": [
+    [
+     4.940222,
+     -0.146653,
+     -1206.781471
+    ],
+    [
+     0.170802,
+     5.237848,
+     -368.339229
+    ]
+   ],
+   "check_center_x": 2153.1,
+   "check_center_y": 377.2,
+   "check_score": 9.003,
+   "check_dx": -0.62,
+   "check_dy": -0.55
+  },
+  {
+   "frame": 389,
+   "time_s": 16.2083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6631,
+   "ecc_fine": 0.5751,
+   "video_px_per_photo_px": 5.0754,
+   "turn_deg": 1.455,
+   "skew_deg": 1.05,
+   "axis_ratio": 1.064,
+   "photo_center_x": 2151.18,
+   "photo_center_y": 376.8,
+   "ncc": 0.5954,
+   "moved_max": 0.2009,
+   "n_moved": 8,
+   "region_pixels": 606909,
+   "accepted": true,
+   "moved": [
+    0.0313,
+    -0.0026,
+    0.0254,
+    0.0666,
+    0.2009,
+    0.1089,
+    0.0705,
+    0.0472
+   ],
+   "map_box_to_frame": [
+    [
+     4.925046,
+     -0.086433,
+     -1202.256074
+    ],
+    [
+     0.171402,
+     5.227381,
+     -367.802287
+    ]
+   ]
+  },
+  {
+   "frame": 390,
+   "time_s": 16.25,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.65,
+   "ecc_fine": 0.5578,
+   "video_px_per_photo_px": 5.0786,
+   "turn_deg": 1.391,
+   "skew_deg": 1.32,
+   "axis_ratio": 1.066,
+   "photo_center_x": 2151.4,
+   "photo_center_y": 376.27,
+   "ncc": 0.5758,
+   "moved_max": 0.202,
+   "n_moved": 8,
+   "region_pixels": 608759,
+   "accepted": true,
+   "moved": [
+    0.0359,
+    0.0033,
+    0.0161,
+    0.0428,
+    0.202,
+    0.1333,
+    0.0763,
+    0.0429
+   ],
+   "map_box_to_frame": [
+    [
+     4.927003,
+     -0.068408,
+     -1206.386003
+    ],
+    [
+     0.178214,
+     5.232457,
+     -368.267809
+    ]
+   ]
+  },
+  {
+   "frame": 391,
+   "time_s": 16.2917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6504,
+   "ecc_fine": 0.5681,
+   "video_px_per_photo_px": 5.096,
+   "turn_deg": 1.702,
+   "skew_deg": 0.54,
+   "axis_ratio": 1.065,
+   "photo_center_x": 2151.54,
+   "photo_center_y": 376.19,
+   "ncc": 0.5886,
+   "moved_max": 0.2228,
+   "n_moved": 8,
+   "region_pixels": 607399,
+   "accepted": true,
+   "moved": [
+    0.0342,
+    -0.0103,
+    0.0197,
+    0.0657,
+    0.2228,
+    0.1135,
+    0.0809,
+    0.0406
+   ],
+   "map_box_to_frame": [
+    [
+     4.936775,
+     -0.132375,
+     -1202.678121
+    ],
+    [
+     0.170523,
+     5.255882,
+     -367.971794
+    ]
+   ]
+  },
+  {
+   "frame": 392,
+   "time_s": 16.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6515,
+   "ecc_fine": 0.5559,
+   "video_px_per_photo_px": 5.0731,
+   "turn_deg": 0.681,
+   "skew_deg": 2.45,
+   "axis_ratio": 1.083,
+   "photo_center_x": 2149.96,
+   "photo_center_y": 375.85,
+   "ncc": 0.572,
+   "moved_max": 0.2127,
+   "n_moved": 8,
+   "region_pixels": 600880,
+   "accepted": true,
+   "moved": [
+    0.0315,
+    -0.0161,
+    0.0069,
+    0.0557,
+    0.2127,
+    0.1336,
+    0.0835,
+    0.0465
+   ],
+   "map_box_to_frame": [
+    [
+     4.904662,
+     0.046163,
+     -1205.364227
+    ],
+    [
+     0.166844,
+     5.248919,
+     -363.612206
+    ]
+   ],
+   "check_center_x": 2143.2,
+   "check_center_y": 381.1,
+   "check_score": 6.484,
+   "check_dx": 6.76,
+   "check_dy": -5.25
+  },
+  {
+   "frame": 393,
+   "time_s": 16.375,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6472,
+   "ecc_fine": 0.5645,
+   "video_px_per_photo_px": 5.087,
+   "turn_deg": 1.546,
+   "skew_deg": 0.86,
+   "axis_ratio": 1.063,
+   "photo_center_x": 2150.6,
+   "photo_center_y": 376.21,
+   "ncc": 0.5838,
+   "moved_max": 0.2335,
+   "n_moved": 8,
+   "region_pixels": 597376,
+   "accepted": true,
+   "moved": [
+    0.0293,
+    -0.0086,
+    0.0154,
+    0.0547,
+    0.2335,
+    0.152,
+    0.0684,
+    0.0456
+   ],
+   "map_box_to_frame": [
+    [
+     4.935282,
+     -0.103293,
+     -1201.169177
+    ],
+    [
+     0.171246,
+     5.239716,
+     -366.150784
+    ]
+   ]
+  },
+  {
+   "frame": 394,
+   "time_s": 16.4167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6446,
+   "ecc_fine": 0.5502,
+   "video_px_per_photo_px": 5.0839,
+   "turn_deg": 1.147,
+   "skew_deg": 1.63,
+   "axis_ratio": 1.07,
+   "photo_center_x": 2149.57,
+   "photo_center_y": 376.32,
+   "ncc": 0.5635,
+   "moved_max": 0.2152,
+   "n_moved": 8,
+   "region_pixels": 597745,
+   "accepted": true,
+   "moved": [
+    0.0263,
+    -0.0226,
+    0.0005,
+    0.0332,
+    0.2152,
+    0.1612,
+    0.0839,
+    0.0399
+   ],
+   "map_box_to_frame": [
+    [
+     4.928158,
+     -0.032728,
+     -1202.321699
+    ],
+    [
+     0.170874,
+     5.243519,
+     -366.891669
+    ]
+   ]
+  },
+  {
+   "frame": 395,
+   "time_s": 16.4583,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6456,
+   "ecc_fine": 0.5498,
+   "video_px_per_photo_px": 5.0864,
+   "turn_deg": 1.212,
+   "skew_deg": 1.51,
+   "axis_ratio": 1.07,
+   "photo_center_x": 2149.83,
+   "photo_center_y": 376.45,
+   "ncc": 0.5716,
+   "moved_max": 0.2247,
+   "n_moved": 8,
+   "region_pixels": 604936,
+   "accepted": true,
+   "moved": [
+    0.0307,
+    0.0033,
+    0.0115,
+    0.0496,
+    0.2247,
+    0.1372,
+    0.0859,
+    0.0351
+   ],
+   "map_box_to_frame": [
+    [
+     4.928409,
+     -0.04417,
+     -1202.253884
+    ],
+    [
+     0.171192,
+     5.247881,
+     -368.270796
+    ]
+   ]
+  },
+  {
+   "frame": 396,
+   "time_s": 16.5,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6471,
+   "ecc_fine": 0.5462,
+   "video_px_per_photo_px": 5.1054,
+   "turn_deg": 1.982,
+   "skew_deg": 0.18,
+   "axis_ratio": 1.056,
+   "photo_center_x": 2150.54,
+   "photo_center_y": 376.01,
+   "ncc": 0.5662,
+   "moved_max": 0.2329,
+   "n_moved": 8,
+   "region_pixels": 601512,
+   "accepted": true,
+   "moved": [
+    0.0183,
+    -0.0309,
+    0.0087,
+    0.0541,
+    0.2329,
+    0.1339,
+    0.0899,
+    0.0293
+   ],
+   "map_box_to_frame": [
+    [
+     4.965759,
+     -0.173423,
+     -1203.480594
+    ],
+    [
+     0.179933,
+     5.242742,
+     -368.702074
+    ]
+   ],
+   "check_center_x": 2149.1,
+   "check_center_y": 376.8,
+   "check_score": 5.986,
+   "check_dx": 1.44,
+   "check_dy": -0.79
+  },
+  {
+   "frame": 397,
+   "time_s": 16.5417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.647,
+   "ecc_fine": 0.5392,
+   "video_px_per_photo_px": 5.0853,
+   "turn_deg": 0.986,
+   "skew_deg": 2.03,
+   "axis_ratio": 1.078,
+   "photo_center_x": 2148.69,
+   "photo_center_y": 376.23,
+   "ncc": 0.5598,
+   "moved_max": 0.2279,
+   "n_moved": 8,
+   "region_pixels": 599484,
+   "accepted": true,
+   "moved": [
+    0.0272,
+    -0.0152,
+    -0.0041,
+    0.063,
+    0.2279,
+    0.1327,
+    0.0867,
+    0.0477
+   ],
+   "map_box_to_frame": [
+    [
+     4.917716,
+     -0.000384,
+     -1198.148111
+    ],
+    [
+     0.174713,
+     5.258499,
+     -369.585179
+    ]
+   ]
+  },
+  {
+   "frame": 398,
+   "time_s": 16.5833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6348,
+   "ecc_fine": 0.5401,
+   "video_px_per_photo_px": 5.0967,
+   "turn_deg": 1.575,
+   "skew_deg": 0.95,
+   "axis_ratio": 1.061,
+   "photo_center_x": 2149.57,
+   "photo_center_y": 376.13,
+   "ncc": 0.5579,
+   "moved_max": 0.2157,
+   "n_moved": 8,
+   "region_pixels": 603526,
+   "accepted": true,
+   "moved": [
+    0.0179,
+    -0.0047,
+    0.0221,
+    0.0625,
+    0.2157,
+    0.1198,
+    0.097,
+    0.0471
+   ],
+   "map_box_to_frame": [
+    [
+     4.950072,
+     -0.101941,
+     -1201.776788
+    ],
+    [
+     0.178325,
+     5.244056,
+     -368.745594
+    ]
+   ]
+  },
+  {
+   "frame": 399,
+   "time_s": 16.625,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6462,
+   "ecc_fine": 0.5469,
+   "video_px_per_photo_px": 5.1127,
+   "turn_deg": 2.026,
+   "skew_deg": 0.06,
+   "axis_ratio": 1.057,
+   "photo_center_x": 2150.08,
+   "photo_center_y": 376.26,
+   "ncc": 0.5627,
+   "moved_max": 0.2219,
+   "n_moved": 8,
+   "region_pixels": 607949,
+   "accepted": true,
+   "moved": [
+    0.0037,
+    -0.0093,
+    0.0246,
+    0.0669,
+    0.2219,
+    0.1205,
+    0.1029,
+    0.0334
+   ],
+   "map_box_to_frame": [
+    [
+     4.968624,
+     -0.183232,
+     -1201.016209
+    ],
+    [
+     0.178334,
+     5.254277,
+     -370.811505
+    ]
+   ]
+  },
+  {
+   "frame": 400,
+   "time_s": 16.6667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6477,
+   "ecc_fine": 0.5411,
+   "video_px_per_photo_px": 5.1149,
+   "turn_deg": 2.444,
+   "skew_deg": 0.56,
+   "axis_ratio": 1.055,
+   "photo_center_x": 2149.95,
+   "photo_center_y": 375.75,
+   "ncc": 0.5549,
+   "moved_max": 0.2123,
+   "n_moved": 8,
+   "region_pixels": 605338,
+   "accepted": true,
+   "moved": [
+    0.0069,
+    -0.0088,
+    0.02,
+    0.0461,
+    0.2123,
+    0.108,
+    0.1015,
+    0.0399
+   ],
+   "map_box_to_frame": [
+    [
+     4.978636,
+     -0.249113,
+     -1195.913894
+    ],
+    [
+     0.187363,
+     5.245576,
+     -370.388786
+    ]
+   ],
+   "check_center_x": 2149.8,
+   "check_center_y": 376.2,
+   "check_score": 6.965,
+   "check_dx": 0.15,
+   "check_dy": -0.45
+  },
+  {
+   "frame": 401,
+   "time_s": 16.7083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6495,
+   "ecc_fine": 0.5432,
+   "video_px_per_photo_px": 5.1038,
+   "turn_deg": 1.726,
+   "skew_deg": 0.86,
+   "axis_ratio": 1.059,
+   "photo_center_x": 2149.2,
+   "photo_center_y": 376.18,
+   "ncc": 0.5596,
+   "moved_max": 0.2089,
+   "n_moved": 8,
+   "region_pixels": 598239,
+   "accepted": true,
+   "moved": [
+    -0.0001,
+    -0.0101,
+    0.0226,
+    0.0474,
+    0.2089,
+    0.1369,
+    0.0837,
+    0.0403
+   ],
+   "map_box_to_frame": [
+    [
+     4.960478,
+     -0.119604,
+     -1201.612561
+    ],
+    [
+     0.188025,
+     5.246827,
+     -372.897614
+    ]
+   ]
+  },
+  {
+   "frame": 402,
+   "time_s": 16.75,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6247,
+   "ecc_fine": 0.5316,
+   "video_px_per_photo_px": 5.1155,
+   "turn_deg": 2.097,
+   "skew_deg": 0.09,
+   "axis_ratio": 1.059,
+   "photo_center_x": 2149.47,
+   "photo_center_y": 376.09,
+   "ncc": 0.543,
+   "moved_max": 0.2074,
+   "n_moved": 8,
+   "region_pixels": 604461,
+   "accepted": true,
+   "moved": [
+    -0.0004,
+    0.009,
+    0.0196,
+    0.0535,
+    0.2074,
+    0.1336,
+    0.1002,
+    0.0383
+   ],
+   "map_box_to_frame": [
+    [
+     4.966411,
+     -0.188636,
+     -1196.476301
+    ],
+    [
+     0.185843,
+     5.262097,
+     -373.59896
+    ]
+   ]
+  },
+  {
+   "frame": 403,
+   "time_s": 16.7917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6339,
+   "ecc_fine": 0.5439,
+   "video_px_per_photo_px": 5.1113,
+   "turn_deg": 1.798,
+   "skew_deg": 0.65,
+   "axis_ratio": 1.061,
+   "photo_center_x": 2148.57,
+   "photo_center_y": 376.0,
+   "ncc": 0.5563,
+   "moved_max": 0.21,
+   "n_moved": 8,
+   "region_pixels": 601420,
+   "accepted": true,
+   "moved": [
+    -0.0047,
+    -0.0085,
+    -0.0004,
+    0.0778,
+    0.21,
+    0.12,
+    0.0896,
+    0.0369
+   ],
+   "map_box_to_frame": [
+    [
+     4.962599,
+     -0.135983,
+     -1197.220493
+    ],
+    [
+     0.184921,
+     5.259456,
+     -372.26814
+    ]
+   ]
+  },
+  {
+   "frame": 404,
+   "time_s": 16.8333,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.624,
+   "ecc_fine": 0.5282,
+   "video_px_per_photo_px": 5.1029,
+   "turn_deg": 2.409,
+   "skew_deg": 0.59,
+   "axis_ratio": 1.052,
+   "photo_center_x": 2149.24,
+   "photo_center_y": 376.32,
+   "ncc": 0.545,
+   "moved_max": 0.2023,
+   "n_moved": 8,
+   "region_pixels": 595475,
+   "accepted": true,
+   "moved": [
+    0.0017,
+    -0.0095,
+    0.0184,
+    0.0832,
+    0.2023,
+    0.1421,
+    0.0823,
+    0.0487
+   ],
+   "map_box_to_frame": [
+    [
+     4.975665,
+     -0.246165,
+     -1191.47348
+    ],
+    [
+     0.183023,
+     5.224369,
+     -368.924668
+    ]
+   ],
+   "check_center_x": 2146.9,
+   "check_center_y": 377.4,
+   "check_score": 2.986,
+   "check_dx": 2.34,
+   "check_dy": -1.08
+  },
+  {
+   "frame": 405,
+   "time_s": 16.875,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6317,
+   "ecc_fine": 0.5234,
+   "video_px_per_photo_px": 5.1148,
+   "turn_deg": 2.536,
+   "skew_deg": 0.77,
+   "axis_ratio": 1.058,
+   "photo_center_x": 2148.75,
+   "photo_center_y": 376.51,
+   "ncc": 0.5378,
+   "moved_max": 0.19,
+   "n_moved": 8,
+   "region_pixels": 601882,
+   "accepted": true,
+   "moved": [
+    0.0031,
+    -0.0147,
+    0.0406,
+    0.0614,
+    0.19,
+    0.1312,
+    0.106,
+    0.0421
+   ],
+   "map_box_to_frame": [
+    [
+     4.973276,
+     -0.267009,
+     -1185.502968
+    ],
+    [
+     0.185756,
+     5.250358,
+     -374.154028
+    ]
+   ]
+  },
+  {
+   "frame": 406,
+   "time_s": 16.9167,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6335,
+   "ecc_fine": 0.518,
+   "video_px_per_photo_px": 5.1164,
+   "turn_deg": 3.187,
+   "skew_deg": 1.98,
+   "axis_ratio": 1.062,
+   "photo_center_x": 2149.15,
+   "photo_center_y": 376.32,
+   "ncc": 0.5327,
+   "moved_max": 0.184,
+   "n_moved": 8,
+   "region_pixels": 612150,
+   "accepted": true,
+   "moved": [
+    -0.0015,
+    0.0075,
+    0.0779,
+    0.0603,
+    0.184,
+    0.1278,
+    0.107,
+    0.0279
+   ],
+   "map_box_to_frame": [
+    [
+     4.990592,
+     -0.379736,
+     -1179.78278
+    ],
+    [
+     0.189442,
+     5.230922,
+     -372.144514
+    ]
+   ]
+  },
+  {
+   "frame": 407,
+   "time_s": 16.9583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6298,
+   "ecc_fine": 0.5229,
+   "video_px_per_photo_px": 5.1107,
+   "turn_deg": 3.196,
+   "skew_deg": 1.95,
+   "axis_ratio": 1.063,
+   "photo_center_x": 2148.34,
+   "photo_center_y": 376.27,
+   "ncc": 0.5409,
+   "moved_max": 0.1626,
+   "n_moved": 8,
+   "region_pixels": 607400,
+   "accepted": true,
+   "moved": [
+    0.0007,
+    0.0183,
+    0.0761,
+    0.0649,
+    0.1626,
+    0.1052,
+    0.1088,
+    0.0408
+   ],
+   "map_box_to_frame": [
+    [
+     4.979318,
+     -0.379016,
+     -1171.63836
+    ],
+    [
+     0.191044,
+     5.231101,
+     -372.364998
+    ]
+   ]
+  },
+  {
+   "frame": 408,
+   "time_s": 17.0,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6179,
+   "ecc_fine": 0.5103,
+   "video_px_per_photo_px": 5.0959,
+   "turn_deg": 1.511,
+   "skew_deg": 1.33,
+   "axis_ratio": 1.064,
+   "photo_center_x": 2145.97,
+   "photo_center_y": 376.51,
+   "ncc": 0.5216,
+   "moved_max": 0.1629,
+   "n_moved": 8,
+   "region_pixels": 612839,
+   "accepted": true,
+   "moved": [
+    -0.0136,
+    0.0129,
+    0.0644,
+    0.0492,
+    0.1629,
+    0.0814,
+    0.1108,
+    0.0445
+   ],
+   "map_box_to_frame": [
+    [
+     4.949291,
+     -0.079027,
+     -1186.542892
+    ],
+    [
+     0.189841,
+     5.243911,
+     -374.340903
+    ]
+   ],
+   "check_center_x": 2147.3,
+   "check_center_y": 376.8,
+   "check_score": 6.737,
+   "check_dx": -1.33,
+   "check_dy": -0.29
+  },
+  {
+   "frame": 409,
+   "time_s": 17.0417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6302,
+   "ecc_fine": 0.5249,
+   "video_px_per_photo_px": 5.1167,
+   "turn_deg": 3.144,
+   "skew_deg": 1.84,
+   "axis_ratio": 1.065,
+   "photo_center_x": 2146.96,
+   "photo_center_y": 376.29,
+   "ncc": 0.5393,
+   "moved_max": 0.1612,
+   "n_moved": 8,
+   "region_pixels": 603485,
+   "accepted": true,
+   "moved": [
+    -0.0036,
+    -0.0037,
+    0.0891,
+    0.0691,
+    0.1612,
+    0.1022,
+    0.1207,
+    0.0511
+   ],
+   "map_box_to_frame": [
+    [
+     4.978778,
+     -0.370512,
+     -1165.63099
+    ],
+    [
+     0.190946,
+     5.244318,
+     -373.849092
+    ]
+   ]
+  },
+  {
+   "frame": 410,
+   "time_s": 17.0833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6237,
+   "ecc_fine": 0.5212,
+   "video_px_per_photo_px": 5.1171,
+   "turn_deg": 2.968,
+   "skew_deg": 1.47,
+   "axis_ratio": 1.061,
+   "photo_center_x": 2146.78,
+   "photo_center_y": 376.38,
+   "ncc": 0.5319,
+   "moved_max": 0.1385,
+   "n_moved": 8,
+   "region_pixels": 600786,
+   "accepted": true,
+   "moved": [
+    -0.0007,
+    -0.0268,
+    0.0554,
+    0.064,
+    0.1385,
+    0.1385,
+    0.0948,
+    0.0643
+   ],
+   "map_box_to_frame": [
+    [
+     4.978645,
+     -0.337578,
+     -1168.778925
+    ],
+    [
+     0.192618,
+     5.246331,
+     -375.151565
+    ]
+   ]
+  },
+  {
+   "frame": 411,
+   "time_s": 17.125,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6155,
+   "ecc_fine": 0.5221,
+   "video_px_per_photo_px": 5.1076,
+   "turn_deg": 2.459,
+   "skew_deg": 0.58,
+   "axis_ratio": 1.059,
+   "photo_center_x": 2145.24,
+   "photo_center_y": 376.94,
+   "ncc": 0.5319,
+   "moved_max": 0.1494,
+   "n_moved": 8,
+   "region_pixels": 601199,
+   "accepted": true,
+   "moved": [
+    -0.0061,
+    -0.0137,
+    0.0677,
+    0.0783,
+    0.1494,
+    0.1105,
+    0.1033,
+    0.0455
+   ],
+   "map_box_to_frame": [
+    [
+     4.962373,
+     -0.251161,
+     -1165.863063
+    ],
+    [
+     0.187326,
+     5.247499,
+     -375.955565
+    ]
+   ]
+  },
+  {
+   "frame": 412,
+   "time_s": 17.1667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6201,
+   "ecc_fine": 0.5222,
+   "video_px_per_photo_px": 5.1211,
+   "turn_deg": 2.725,
+   "skew_deg": 0.88,
+   "axis_ratio": 1.063,
+   "photo_center_x": 2145.16,
+   "photo_center_y": 376.25,
+   "ncc": 0.5422,
+   "moved_max": 0.1358,
+   "n_moved": 8,
+   "region_pixels": 602548,
+   "accepted": true,
+   "moved": [
+    0.0095,
+    -0.0458,
+    0.0759,
+    0.0415,
+    0.1188,
+    0.1358,
+    0.1058,
+    0.0578
+   ],
+   "map_box_to_frame": [
+    [
+     4.9683,
+     -0.290169,
+     -1162.938866
+    ],
+    [
+     0.196916,
+     5.267141,
+     -378.385186
+    ]
+   ],
+   "check_center_x": 2146.6,
+   "check_center_y": 376.0,
+   "check_score": 10.194,
+   "check_dx": -1.44,
+   "check_dy": 0.25
+  },
+  {
+   "frame": 413,
+   "time_s": 17.2083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6212,
+   "ecc_fine": 0.5142,
+   "video_px_per_photo_px": 5.1156,
+   "turn_deg": 3.109,
+   "skew_deg": 1.79,
+   "axis_ratio": 1.068,
+   "photo_center_x": 2144.13,
+   "photo_center_y": 376.23,
+   "ncc": 0.5288,
+   "moved_max": 0.129,
+   "n_moved": 8,
+   "region_pixels": 608377,
+   "accepted": true,
+   "moved": [
+    -0.0083,
+    -0.0228,
+    0.0697,
+    0.0206,
+    0.129,
+    0.116,
+    0.1195,
+    0.0423
+   ],
+   "map_box_to_frame": [
+    [
+     4.96591,
+     -0.365261,
+     -1147.478023
+    ],
+    [
+     0.189922,
+     5.255787,
+     -374.053814
+    ]
+   ]
+  },
+  {
+   "frame": 414,
+   "time_s": 17.25,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6088,
+   "ecc_fine": 0.5179,
+   "video_px_per_photo_px": 5.1081,
+   "turn_deg": 2.404,
+   "skew_deg": 0.38,
+   "axis_ratio": 1.053,
+   "photo_center_x": 2143.17,
+   "photo_center_y": 377.04,
+   "ncc": 0.5235,
+   "moved_max": 0.1389,
+   "n_moved": 8,
+   "region_pixels": 605612,
+   "accepted": true,
+   "moved": [
+    -0.0109,
+    0.0005,
+    0.0887,
+    0.052,
+    0.1208,
+    0.1066,
+    0.1389,
+    0.0429
+   ],
+   "map_box_to_frame": [
+    [
+     4.975663,
+     -0.236884,
+     -1162.295657
+    ],
+    [
+     0.191859,
+     5.234936,
+     -376.196825
+    ]
+   ]
+  },
+  {
+   "frame": 415,
+   "time_s": 17.2917,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6123,
+   "ecc_fine": 0.5323,
+   "video_px_per_photo_px": 5.1305,
+   "turn_deg": 2.826,
+   "skew_deg": 1.16,
+   "axis_ratio": 1.051,
+   "photo_center_x": 2142.23,
+   "photo_center_y": 376.52,
+   "ncc": 0.547,
+   "moved_max": 0.1571,
+   "n_moved": 8,
+   "region_pixels": 598926,
+   "accepted": true,
+   "moved": [
+    -0.0122,
+    -0.0437,
+    0.0711,
+    0.0593,
+    0.1133,
+    0.1571,
+    0.116,
+    0.0572
+   ],
+   "map_box_to_frame": [
+    [
+     5.013076,
+     -0.310606,
+     -1162.16652
+    ],
+    [
+     0.195477,
+     5.238544,
+     -375.07048
+    ]
+   ]
+  },
+  {
+   "frame": 416,
+   "time_s": 17.3333,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6148,
+   "ecc_fine": 0.5206,
+   "video_px_per_photo_px": 5.1273,
+   "turn_deg": 1.031,
+   "skew_deg": 2.03,
+   "axis_ratio": 1.06,
+   "photo_center_x": 2138.67,
+   "photo_center_y": 376.38,
+   "ncc": 0.532,
+   "moved_max": 0.1341,
+   "n_moved": 8,
+   "region_pixels": 602779,
+   "accepted": true,
+   "moved": [
+    -0.0212,
+    -0.0276,
+    0.0728,
+    0.0636,
+    0.1341,
+    0.133,
+    0.1167,
+    0.0359
+   ],
+   "map_box_to_frame": [
+    [
+     5.007057,
+     -0.003754,
+     -1180.95376
+    ],
+    [
+     0.180784,
+     5.250213,
+     -369.790977
+    ]
+   ],
+   "check_center_x": 2140.0,
+   "check_center_y": 376.0,
+   "check_score": 3.744,
+   "check_dx": -1.33,
+   "check_dy": 0.38
+  },
+  {
+   "frame": 417,
+   "time_s": 17.375,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6098,
+   "ecc_fine": 0.5069,
+   "video_px_per_photo_px": 5.1359,
+   "turn_deg": 2.827,
+   "skew_deg": 1.07,
+   "axis_ratio": 1.052,
+   "photo_center_x": 2139.48,
+   "photo_center_y": 376.69,
+   "ncc": 0.5171,
+   "moved_max": 0.1571,
+   "n_moved": 8,
+   "region_pixels": 600725,
+   "accepted": true,
+   "moved": [
+    -0.0098,
+    -0.0646,
+    0.0642,
+    0.0527,
+    0.0969,
+    0.1571,
+    0.1263,
+    0.0466
+   ],
+   "map_box_to_frame": [
+    [
+     5.012961,
+     -0.307388,
+     -1148.698742
+    ],
+    [
+     0.199392,
+     5.249712,
+     -378.279926
+    ]
+   ]
+  },
+  {
+   "frame": 418,
+   "time_s": 17.4167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.615,
+   "ecc_fine": 0.5065,
+   "video_px_per_photo_px": 5.1408,
+   "turn_deg": 1.916,
+   "skew_deg": 0.7,
+   "axis_ratio": 1.052,
+   "photo_center_x": 2137.59,
+   "photo_center_y": 376.16,
+   "ncc": 0.5191,
+   "moved_max": 0.1643,
+   "n_moved": 8,
+   "region_pixels": 603933,
+   "accepted": true,
+   "moved": [
+    -0.0162,
+    -0.0499,
+    0.0779,
+    0.0356,
+    0.0943,
+    0.1643,
+    0.12,
+    0.0523
+   ],
+   "map_box_to_frame": [
+    [
+     5.011673,
+     -0.144815,
+     -1159.412456
+    ],
+    [
+     0.199034,
+     5.267484,
+     -377.215793
+    ]
+   ]
+  },
+  {
+   "frame": 419,
+   "time_s": 17.4583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6117,
+   "ecc_fine": 0.5208,
+   "video_px_per_photo_px": 5.1139,
+   "turn_deg": 1.725,
+   "skew_deg": 0.89,
+   "axis_ratio": 1.05,
+   "photo_center_x": 2136.19,
+   "photo_center_y": 376.88,
+   "ncc": 0.5334,
+   "moved_max": 0.1647,
+   "n_moved": 8,
+   "region_pixels": 597470,
+   "accepted": true,
+   "moved": [
+    -0.015,
+    -0.0381,
+    0.085,
+    0.0742,
+    0.1076,
+    0.1647,
+    0.1112,
+    0.0596
+   ],
+   "map_box_to_frame": [
+    [
+     4.993578,
+     -0.117939,
+     -1149.18518
+    ],
+    [
+     0.190119,
+     5.232583,
+     -373.094155
+    ]
+   ]
+  },
+  {
+   "frame": 420,
+   "time_s": 17.5,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6035,
+   "ecc_fine": 0.5112,
+   "video_px_per_photo_px": 5.1372,
+   "turn_deg": 2.424,
+   "skew_deg": 0.42,
+   "axis_ratio": 1.059,
+   "photo_center_x": 2134.72,
+   "photo_center_y": 376.27,
+   "ncc": 0.524,
+   "moved_max": 0.1821,
+   "n_moved": 8,
+   "region_pixels": 600118,
+   "accepted": true,
+   "moved": [
+    -0.0102,
+    -0.0814,
+    0.0635,
+    0.0445,
+    0.0953,
+    0.1821,
+    0.1055,
+    0.0706
+   ],
+   "map_box_to_frame": [
+    [
+     4.990657,
+     -0.242442,
+     -1125.143006
+    ],
+    [
+     0.192217,
+     5.278609,
+     -376.163644
+    ]
+   ]
+  },
+  {
+   "frame": 421,
+   "time_s": 17.5417,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.615,
+   "ecc_fine": 0.518,
+   "video_px_per_photo_px": 5.1309,
+   "turn_deg": 2.632,
+   "skew_deg": 0.9,
+   "axis_ratio": 1.052,
+   "photo_center_x": 2133.51,
+   "photo_center_y": 376.47,
+   "ncc": 0.5341,
+   "moved_max": 0.1618,
+   "n_moved": 8,
+   "region_pixels": 595242,
+   "accepted": true,
+   "moved": [
+    -0.0175,
+    -0.0639,
+    0.0776,
+    0.0582,
+    0.097,
+    0.1618,
+    0.1204,
+    0.0576
+   ],
+   "map_box_to_frame": [
+    [
+     5.006194,
+     -0.281376,
+     -1119.662818
+    ],
+    [
+     0.189989,
+     5.248117,
+     -372.329467
+    ]
+   ]
+  },
+  {
+   "frame": 422,
+   "time_s": 17.5833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6146,
+   "ecc_fine": 0.5214,
+   "video_px_per_photo_px": 5.1236,
+   "turn_deg": 2.454,
+   "skew_deg": 0.74,
+   "axis_ratio": 1.052,
+   "photo_center_x": 2130.8,
+   "photo_center_y": 375.78,
+   "ncc": 0.5359,
+   "moved_max": 0.1733,
+   "n_moved": 8,
+   "region_pixels": 602646,
+   "accepted": true,
+   "moved": [
+    -0.0034,
+    -0.06,
+    0.082,
+    0.0517,
+    0.1006,
+    0.1733,
+    0.123,
+    0.0711
+   ],
+   "map_box_to_frame": [
+    [
+     4.996506,
+     -0.257874,
+     -1105.844283
+    ],
+    [
+     0.181024,
+     5.244665,
+     -364.586997
+    ]
+   ]
+  },
+  {
+   "frame": 423,
+   "time_s": 17.625,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.6269,
+   "ecc_fine": 0.5134,
+   "video_px_per_photo_px": 5.1333,
+   "turn_deg": 2.71,
+   "skew_deg": 1.09,
+   "axis_ratio": 1.054,
+   "photo_center_x": 2129.8,
+   "photo_center_y": 375.68,
+   "ncc": 0.5297,
+   "moved_max": 0.1787,
+   "n_moved": 8,
+   "region_pixels": 605130,
+   "accepted": true,
+   "moved": [
+    0.0017,
+    -0.0438,
+    0.0765,
+    0.036,
+    0.0896,
+    0.1787,
+    0.1264,
+    0.0831
+   ],
+   "map_box_to_frame": [
+    [
+     5.006127,
+     -0.297658,
+     -1099.250607
+    ],
+    [
+     0.187838,
+     5.252558,
+     -367.311389
+    ]
+   ]
+  },
+  {
+   "frame": 424,
+   "time_s": 17.6667,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6312,
+   "ecc_fine": 0.5211,
+   "video_px_per_photo_px": 5.1326,
+   "turn_deg": 2.12,
+   "skew_deg": 0.22,
+   "axis_ratio": 1.045,
+   "photo_center_x": 2127.07,
+   "photo_center_y": 376.22,
+   "ncc": 0.5351,
+   "moved_max": 0.1788,
+   "n_moved": 8,
+   "region_pixels": 597503,
+   "accepted": true,
+   "moved": [
+    0.0137,
+    -0.0664,
+    0.0854,
+    0.0546,
+    0.1088,
+    0.1788,
+    0.1088,
+    0.1001
+   ],
+   "map_box_to_frame": [
+    [
+     5.01765,
+     -0.203803,
+     -1101.3397
+    ],
+    [
+     0.176024,
+     5.242947,
+     -364.226044
+    ]
+   ],
+   "check_center_x": 1907.7,
+   "check_center_y": 343.6,
+   "check_score": 0.0,
+   "check_dx": 219.37,
+   "check_dy": 32.62
+  },
+  {
+   "frame": 425,
+   "time_s": 17.7083,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.6042,
+   "ecc_fine": 0.5069,
+   "video_px_per_photo_px": 5.1378,
+   "turn_deg": 1.865,
+   "skew_deg": 0.33,
+   "axis_ratio": 1.038,
+   "photo_center_x": 2124.65,
+   "photo_center_y": 376.45,
+   "ncc": 0.518,
+   "moved_max": 0.1491,
+   "n_moved": 8,
+   "region_pixels": 605932,
+   "accepted": true,
+   "moved": [
+    0.0111,
+    -0.0549,
+    0.1048,
+    0.0696,
+    0.132,
+    0.1491,
+    0.1122,
+    0.0933
+   ],
+   "map_box_to_frame": [
+    [
+     5.041153,
+     -0.15566,
+     -1103.451542
+    ],
+    [
+     0.178807,
+     5.230776,
+     -364.475751
+    ]
+   ]
+  },
+  {
+   "frame": 426,
+   "time_s": 17.75,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5888,
+   "ecc_fine": 0.5065,
+   "video_px_per_photo_px": 5.1367,
+   "turn_deg": 2.54,
+   "skew_deg": 0.97,
+   "axis_ratio": 1.05,
+   "photo_center_x": 2122.98,
+   "photo_center_y": 375.86,
+   "ncc": 0.5215,
+   "moved_max": 0.1688,
+   "n_moved": 8,
+   "region_pixels": 602830,
+   "accepted": true,
+   "moved": [
+    -0.0043,
+    -0.0355,
+    0.0882,
+    0.0341,
+    0.1226,
+    0.1688,
+    0.1283,
+    0.1046
+   ],
+   "map_box_to_frame": [
+    [
+     5.016906,
+     -0.27657,
+     -1071.451133
+    ],
+    [
+     0.178886,
+     5.249411,
+     -363.452718
+    ]
+   ]
+  },
+  {
+   "frame": 427,
+   "time_s": 17.7917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5759,
+   "ecc_fine": 0.5171,
+   "video_px_per_photo_px": 5.1378,
+   "turn_deg": 2.163,
+   "skew_deg": 0.24,
+   "axis_ratio": 1.036,
+   "photo_center_x": 2120.16,
+   "photo_center_y": 375.79,
+   "ncc": 0.5252,
+   "moved_max": 0.1657,
+   "n_moved": 8,
+   "region_pixels": 601473,
+   "accepted": true,
+   "moved": [
+    -0.0014,
+    -0.0421,
+    0.0983,
+    0.0365,
+    0.1277,
+    0.1657,
+    0.14,
+    0.0976
+   ],
+   "map_box_to_frame": [
+    [
+     5.046243,
+     -0.208114,
+     -1076.059824
+    ],
+    [
+     0.179777,
+     5.223639,
+     -359.623236
+    ]
+   ]
+  },
+  {
+   "frame": 428,
+   "time_s": 17.8333,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5755,
+   "ecc_fine": 0.5326,
+   "video_px_per_photo_px": 5.1366,
+   "turn_deg": 1.954,
+   "skew_deg": 0.09,
+   "axis_ratio": 1.031,
+   "photo_center_x": 2117.03,
+   "photo_center_y": 375.12,
+   "ncc": 0.5455,
+   "moved_max": 0.1494,
+   "n_moved": 8,
+   "region_pixels": 599793,
+   "accepted": true,
+   "moved": [
+    0.0159,
+    -0.0153,
+    0.1286,
+    0.0449,
+    0.1435,
+    0.1494,
+    0.1169,
+    0.0906
+   ],
+   "map_box_to_frame": [
+    [
+     5.055304,
+     -0.173695,
+     -1067.845527
+    ],
+    [
+     0.176711,
+     5.213112,
+     -353.181124
+    ]
+   ]
+  },
+  {
+   "frame": 429,
+   "time_s": 17.875,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5749,
+   "ecc_fine": 0.5347,
+   "video_px_per_photo_px": 5.1456,
+   "turn_deg": 2.23,
+   "skew_deg": 0.37,
+   "axis_ratio": 1.04,
+   "photo_center_x": 2115.54,
+   "photo_center_y": 375.05,
+   "ncc": 0.5467,
+   "moved_max": 0.1857,
+   "n_moved": 8,
+   "region_pixels": 606835,
+   "accepted": true,
+   "moved": [
+    0.0163,
+    -0.0174,
+    0.1194,
+    0.0466,
+    0.1373,
+    0.1857,
+    0.1301,
+    0.1016
+   ],
+   "map_box_to_frame": [
+    [
+     5.043562,
+     -0.220676,
+     -1050.456515
+    ],
+    [
+     0.179809,
+     5.24174,
+     -357.23053
+    ]
+   ]
+  },
+  {
+   "frame": 430,
+   "time_s": 17.9167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5743,
+   "ecc_fine": 0.5215,
+   "video_px_per_photo_px": 5.1392,
+   "turn_deg": 2.048,
+   "skew_deg": 0.08,
+   "axis_ratio": 1.034,
+   "photo_center_x": 2114.55,
+   "photo_center_y": 374.83,
+   "ncc": 0.5323,
+   "moved_max": 0.1981,
+   "n_moved": 8,
+   "region_pixels": 597924,
+   "accepted": true,
+   "moved": [
+    0.0106,
+    -0.0208,
+    0.1284,
+    0.0619,
+    0.1481,
+    0.1981,
+    0.1333,
+    0.1426
+   ],
+   "map_box_to_frame": [
+    [
+     5.051683,
+     -0.190272,
+     -1052.026957
+    ],
+    [
+     0.177108,
+     5.22147,
+     -352.426675
+    ]
+   ]
+  },
+  {
+   "frame": 431,
+   "time_s": 17.9583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5734,
+   "ecc_fine": 0.5312,
+   "video_px_per_photo_px": 5.1366,
+   "turn_deg": 1.904,
+   "skew_deg": 0.08,
+   "axis_ratio": 1.032,
+   "photo_center_x": 2111.82,
+   "photo_center_y": 375.11,
+   "ncc": 0.5392,
+   "moved_max": 0.1888,
+   "n_moved": 8,
+   "region_pixels": 599074,
+   "accepted": true,
+   "moved": [
+    0.0101,
+    -0.0101,
+    0.1306,
+    0.0668,
+    0.1564,
+    0.1888,
+    0.1457,
+    0.1239
+   ],
+   "map_box_to_frame": [
+    [
+     5.053718,
+     -0.169954,
+     -1041.443965
+    ],
+    [
+     0.171354,
+     5.214979,
+     -350.662004
+    ]
+   ]
+  },
+  {
+   "frame": 432,
+   "time_s": 18.0,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5491,
+   "ecc_fine": 0.5343,
+   "video_px_per_photo_px": 5.1567,
+   "turn_deg": 2.013,
+   "skew_deg": 0.05,
+   "axis_ratio": 1.045,
+   "photo_center_x": 2109.62,
+   "photo_center_y": 374.58,
+   "ncc": 0.5381,
+   "moved_max": 0.2107,
+   "n_moved": 8,
+   "region_pixels": 601962,
+   "accepted": true,
+   "moved": [
+    0.0116,
+    -0.0363,
+    0.0948,
+    0.0426,
+    0.1574,
+    0.2107,
+    0.1199,
+    0.1444
+   ],
+   "map_box_to_frame": [
+    [
+     5.041093,
+     -0.182879,
+     -1024.588329
+    ],
+    [
+     0.179563,
+     5.268403,
+     -356.935588
+    ]
+   ],
+   "check_center_x": 1910.3,
+   "check_center_y": 476.8,
+   "check_score": 0.108,
+   "check_dx": 199.32,
+   "check_dy": -102.22
+  },
+  {
+   "frame": 433,
+   "time_s": 18.0417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5487,
+   "ecc_fine": 0.5529,
+   "video_px_per_photo_px": 5.1592,
+   "turn_deg": 2.207,
+   "skew_deg": 0.2,
+   "axis_ratio": 1.053,
+   "photo_center_x": 2105.66,
+   "photo_center_y": 374.24,
+   "ncc": 0.5622,
+   "moved_max": 0.1887,
+   "n_moved": 8,
+   "region_pixels": 605803,
+   "accepted": true,
+   "moved": [
+    0.028,
+    -0.0419,
+    0.0802,
+    0.0256,
+    0.1588,
+    0.1887,
+    0.1215,
+    0.1272
+   ],
+   "map_box_to_frame": [
+    [
+     5.024037,
+     -0.212788,
+     -995.335892
+    ],
+    [
+     0.184629,
+     5.290207,
+     -358.802199
+    ]
+   ]
+  },
+  {
+   "frame": 434,
+   "time_s": 18.0833,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.563,
+   "ecc_fine": 0.543,
+   "video_px_per_photo_px": 5.1536,
+   "turn_deg": 2.136,
+   "skew_deg": 0.13,
+   "axis_ratio": 1.046,
+   "photo_center_x": 2101.75,
+   "photo_center_y": 373.6,
+   "ncc": 0.5532,
+   "moved_max": 0.196,
+   "n_moved": 8,
+   "region_pixels": 601082,
+   "accepted": true,
+   "moved": [
+    0.0358,
+    -0.0698,
+    0.0786,
+    0.066,
+    0.1631,
+    0.196,
+    0.1176,
+    0.1446
+   ],
+   "map_box_to_frame": [
+    [
+     5.036537,
+     -0.202226,
+     -981.182577
+    ],
+    [
+     0.181985,
+     5.266032,
+     -350.84007
+    ]
+   ]
+  },
+  {
+   "frame": 435,
+   "time_s": 18.125,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5623,
+   "ecc_fine": 0.5245,
+   "video_px_per_photo_px": 5.1549,
+   "turn_deg": 2.047,
+   "skew_deg": 0.06,
+   "axis_ratio": 1.047,
+   "photo_center_x": 2097.5,
+   "photo_center_y": 373.7,
+   "ncc": 0.5333,
+   "moved_max": 0.1784,
+   "n_moved": 8,
+   "region_pixels": 605602,
+   "accepted": true,
+   "moved": [
+    0.0362,
+    -0.0374,
+    0.056,
+    0.0352,
+    0.1698,
+    0.1784,
+    0.1179,
+    0.1303
+   ],
+   "map_box_to_frame": [
+    [
+     5.034255,
+     -0.190938,
+     -960.435908
+    ],
+    [
+     0.177415,
+     5.271737,
+     -349.819819
+    ]
+   ]
+  },
+  {
+   "frame": 436,
+   "time_s": 18.1667,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5697,
+   "ecc_fine": 0.534,
+   "video_px_per_photo_px": 5.1582,
+   "turn_deg": 2.326,
+   "skew_deg": 0.7,
+   "axis_ratio": 1.054,
+   "photo_center_x": 2092.14,
+   "photo_center_y": 373.14,
+   "ncc": 0.5397,
+   "moved_max": 0.1681,
+   "n_moved": 8,
+   "region_pixels": 603861,
+   "accepted": true,
+   "moved": [
+    0.0462,
+    -0.0318,
+    0.0452,
+    0.0419,
+    0.1681,
+    0.1479,
+    0.1234,
+    0.1385
+   ],
+   "map_box_to_frame": [
+    [
+     5.02465,
+     -0.246083,
+     -923.709306
+    ],
+    [
+     0.172684,
+     5.286859,
+     -346.267516
+    ]
+   ]
+  },
+  {
+   "frame": 437,
+   "time_s": 18.2083,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5598,
+   "ecc_fine": 0.5244,
+   "video_px_per_photo_px": 5.1397,
+   "turn_deg": 2.286,
+   "skew_deg": 0.7,
+   "axis_ratio": 1.054,
+   "photo_center_x": 2085.59,
+   "photo_center_y": 372.11,
+   "ncc": 0.5305,
+   "moved_max": 0.1685,
+   "n_moved": 8,
+   "region_pixels": 605002,
+   "accepted": true,
+   "moved": [
+    0.0521,
+    -0.0028,
+    0.063,
+    0.061,
+    0.1423,
+    0.1685,
+    0.1107,
+    0.1503
+   ],
+   "map_box_to_frame": [
+    [
+     5.007419,
+     -0.241806,
+     -886.245262
+    ],
+    [
+     0.168422,
+     5.267244,
+     -335.990888
+    ]
+   ]
+  },
+  {
+   "frame": 438,
+   "time_s": 18.25,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5734,
+   "ecc_fine": 0.52,
+   "video_px_per_photo_px": 5.2138,
+   "turn_deg": 1.823,
+   "skew_deg": 0.59,
+   "axis_ratio": 1.036,
+   "photo_center_x": 2078.29,
+   "photo_center_y": 371.59,
+   "ncc": 0.5302,
+   "moved_max": 0.162,
+   "n_moved": 8,
+   "region_pixels": 607151,
+   "accepted": true,
+   "moved": [
+    0.0713,
+    -0.0122,
+    0.0776,
+    0.07,
+    0.162,
+    0.0902,
+    0.1206,
+    0.1138
+   ],
+   "map_box_to_frame": [
+    [
+     5.122344,
+     -0.142123,
+     -896.758065
+    ],
+    [
+     0.189684,
+     5.301607,
+     -342.634708
+    ]
+   ]
+  },
+  {
+   "frame": 439,
+   "time_s": 18.2917,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5538,
+   "ecc_fine": 0.5451,
+   "video_px_per_photo_px": 5.2534,
+   "turn_deg": 0.728,
+   "skew_deg": 1.68,
+   "axis_ratio": 1.03,
+   "photo_center_x": 2070.04,
+   "photo_center_y": 371.11,
+   "ncc": 0.5552,
+   "moved_max": 0.1871,
+   "n_moved": 8,
+   "region_pixels": 608146,
+   "accepted": true,
+   "moved": [
+    0.0897,
+    0.0637,
+    0.094,
+    0.159,
+    0.1871,
+    0.0077,
+    0.1162,
+    0.0847
+   ],
+   "map_box_to_frame": [
+    [
+     5.243086,
+     0.010313,
+     -908.673329
+    ],
+    [
+     0.143852,
+     5.26404,
+     -320.482333
+    ]
+   ]
+  },
+  {
+   "frame": 440,
+   "time_s": 18.3333,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.559,
+   "ecc_fine": 0.5698,
+   "video_px_per_photo_px": 5.2942,
+   "turn_deg": 0.689,
+   "skew_deg": 2.18,
+   "axis_ratio": 1.039,
+   "photo_center_x": 2061.59,
+   "photo_center_y": 370.35,
+   "ncc": 0.5825,
+   "moved_max": 0.1677,
+   "n_moved": 8,
+   "region_pixels": 609388,
+   "accepted": true,
+   "moved": [
+    0.0716,
+    0.0408,
+    0.0997,
+    0.1626,
+    0.1677,
+    -0.0554,
+    0.0897,
+    0.0505
+   ],
+   "map_box_to_frame": [
+    [
+     5.276964,
+     0.036769,
+     -877.272099
+    ],
+    [
+     0.164202,
+     5.312714,
+     -326.950382
+    ]
+   ],
+   "check_center_x": 2062.0,
+   "check_center_y": 365.8,
+   "check_score": 2.158,
+   "check_dx": -0.41,
+   "check_dy": 4.55
+  },
+  {
+   "frame": 441,
+   "time_s": 18.375,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5259,
+   "ecc_fine": 0.5553,
+   "video_px_per_photo_px": 5.2375,
+   "turn_deg": 1.169,
+   "skew_deg": 0.49,
+   "axis_ratio": 1.019,
+   "photo_center_x": 2052.6,
+   "photo_center_y": 369.74,
+   "ncc": 0.5609,
+   "moved_max": 0.1445,
+   "n_moved": 8,
+   "region_pixels": 616610,
+   "accepted": true,
+   "moved": [
+    0.0288,
+    0.0797,
+    0.0716,
+    0.0902,
+    0.1445,
+    -0.0184,
+    0.0906,
+    0.0571
+   ],
+   "map_box_to_frame": [
+    [
+     5.193591,
+     -0.085523,
+     -791.996734
+    ],
+    [
+     0.128145,
+     5.279628,
+     -308.236284
+    ]
+   ]
+  },
+  {
+   "frame": 442,
+   "time_s": 18.4167,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5237,
+   "ecc_fine": 0.5717,
+   "video_px_per_photo_px": 5.3167,
+   "turn_deg": 0.762,
+   "skew_deg": 1.31,
+   "axis_ratio": 1.027,
+   "photo_center_x": 2042.68,
+   "photo_center_y": 368.98,
+   "ncc": 0.5938,
+   "moved_max": 0.109,
+   "n_moved": 8,
+   "region_pixels": 617523,
+   "accepted": true,
+   "moved": [
+    -0.039,
+    -0.0168,
+    0.0399,
+    0.0513,
+    0.109,
+    -0.0594,
+    0.102,
+    0.0481
+   ],
+   "map_box_to_frame": [
+    [
+     5.280594,
+     -0.01052,
+     -772.783448
+    ],
+    [
+     0.130985,
+     5.352744,
+     -312.411023
+    ]
+   ]
+  },
+  {
+   "frame": 443,
+   "time_s": 18.4583,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.5148,
+   "ecc_fine": 0.5839,
+   "video_px_per_photo_px": 5.3775,
+   "turn_deg": 0.715,
+   "skew_deg": 0.85,
+   "axis_ratio": 1.03,
+   "photo_center_x": 2033.12,
+   "photo_center_y": 368.57,
+   "ncc": 0.6011,
+   "moved_max": 0.1521,
+   "n_moved": 8,
+   "region_pixels": 632186,
+   "accepted": true,
+   "moved": [
+    -0.0628,
+    0.0085,
+    0.0249,
+    0.0199,
+    0.078,
+    -0.0095,
+    0.1521,
+    0.0387
+   ],
+   "map_box_to_frame": [
+    [
+     5.307534,
+     -0.027864,
+     -727.184581
+    ],
+    [
+     0.106281,
+     5.447793,
+     -313.878813
+    ]
+   ]
+  },
+  {
+   "frame": 444,
+   "time_s": 18.5,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.5984,
+   "ecc_fine": 0.593,
+   "video_px_per_photo_px": 5.472,
+   "turn_deg": 0.601,
+   "skew_deg": 0.7,
+   "axis_ratio": 1.019,
+   "photo_center_x": 2021.97,
+   "photo_center_y": 367.13,
+   "ncc": 0.611,
+   "moved_max": 0.1363,
+   "n_moved": 8,
+   "region_pixels": 631738,
+   "accepted": true,
+   "moved": [
+    -0.1088,
+    -0.0573,
+    -0.0311,
+    0.0755,
+    0.0364,
+    -0.0625,
+    0.1363,
+    -0.0072
+   ],
+   "map_box_to_frame": [
+    [
+     5.434068,
+     -0.024478,
+     -699.667064
+    ],
+    [
+     0.090282,
+     5.509852,
+     -308.170121
+    ]
+   ]
+  },
+  {
+   "frame": 445,
+   "time_s": 18.5417,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.677,
+   "ecc_fine": 0.6373,
+   "video_px_per_photo_px": 5.5277,
+   "turn_deg": 1.043,
+   "skew_deg": 0.6,
+   "axis_ratio": 1.025,
+   "photo_center_x": 2011.73,
+   "photo_center_y": 366.55,
+   "ncc": 0.6578,
+   "moved_max": 0.1263,
+   "n_moved": 8,
+   "region_pixels": 641934,
+   "accepted": true,
+   "moved": [
+    -0.1258,
+    -0.1026,
+    -0.017,
+    0.1263,
+    0.0323,
+    -0.0905,
+    0.0809,
+    0.0329
+   ],
+   "map_box_to_frame": [
+    [
+     5.466177,
+     -0.07262,
+     -646.060841
+    ],
+    [
+     0.128691,
+     5.588264,
+     -322.260292
+    ]
+   ]
+  },
+  {
+   "frame": 446,
+   "time_s": 18.5833,
+   "measured": true,
+   "start": "neighbour",
+   "ecc_coarse": 0.7537,
+   "ecc_fine": 0.6739,
+   "video_px_per_photo_px": 5.6468,
+   "turn_deg": 1.082,
+   "skew_deg": 0.4,
+   "axis_ratio": 1.01,
+   "photo_center_x": 2000.59,
+   "photo_center_y": 365.67,
+   "ncc": 0.6921,
+   "moved_max": 0.0842,
+   "n_moved": 8,
+   "region_pixels": 641794,
+   "accepted": true,
+   "moved": [
+    -0.1054,
+    -0.1288,
+    -0.0226,
+    0.0842,
+    0.0395,
+    -0.1445,
+    0.0277,
+    0.061
+   ],
+   "map_box_to_frame": [
+    [
+     5.625672,
+     -0.087454,
+     -619.455085
+    ],
+    [
+     0.125803,
+     5.66614,
+     -324.261395
+    ]
+   ]
+  },
+  {
+   "frame": 447,
+   "time_s": 18.625,
+   "measured": true,
+   "start": "neighbour (constant motion)",
+   "ecc_coarse": 0.7791,
+   "ecc_fine": 0.7127,
+   "video_px_per_photo_px": 5.7627,
+   "turn_deg": 1.134,
+   "skew_deg": 0.74,
+   "axis_ratio": 1.025,
+   "photo_center_x": 1989.98,
+   "photo_center_y": 365.34,
+   "ncc": 0.7249,
+   "moved_max": 0.0829,
+   "n_moved": 8,
+   "region_pixels": 647823,
+   "accepted": true,
+   "moved": [
+    -0.0593,
+    -0.1181,
+    -0.0717,
+    0.0829,
+    0.0138,
+    -0.1061,
+    -0.0132,
+    0.0586
+   ],
+   "map_box_to_frame": [
+    [
+     5.69946,
+     -0.07785,
+     -576.765389
+    ],
+    [
+     0.1503,
+     5.824667,
+     -344.633054
+    ]
+   ]
+  }
+ ]
+}

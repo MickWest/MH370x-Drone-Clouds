@@ -1,0 +1,68 @@
+# Changes after challenges and reviews
+
+Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
+[`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
+
+## 2026-12-03: first publication
+
+**Added.** Record E4 in [`docs/PROVENANCE.md`](docs/PROVENANCE.md#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013):
+a search of the Wayback Machine for copies of the Flaris illustration found a *Newsweek Polska* thumbnail of it,
+captured on 22 June 2013. It shows the whole photo, mirrored, with the matched cloud group. The stock site's own
+thumbnail (2010) already showed those clouds; this is the first dated copy from outside the site that shows them. The
+Flaris copies that we knew before showed only the sea. The README, figure 6 and [`docs/SOURCES.md`](docs/SOURCES.md) now include it. Also added: the two
+diagrams, `tools/make_figures.py`, `tools/make_diagrams.py` and `tools/make_match_video.py`, with their data.
+
+## 2026-12-02: first draft, before publication
+
+**What.** The first drafts of the documents, of [`LICENSE`](LICENSE), of [`requirements.txt`](requirements.txt) and of
+[`.gitignore`](.gitignore). The included video, [`videos/stabilized_cleaned.mp4`](videos/stabilized_cleaned.mp4)
+(SHA-256 `d1cee423a270b67d9265696af7efb3d080b85050f176c8ec36afbb0fd022b16e`): frames 0-1488 of the drone video, with the
+grain and then the camera shake taken out by the published tools of the two other repositories. On 2 December 2026 the
+documented commands of those repositories made the same bytes again from fresh copies
+([`docs/REPRODUCE.md`](docs/REPRODUCE.md#is-it-the-same-file)).
+
+**Added the same day.** The tools of this repository (`tools/`, with `tools/run.sh`), the recolored crop and its record
+(`data/`), the figures, the GitHub workflow `check` (the crop check), the photo itself (below), and our numbers in
+[`docs/EXPECTED.md`](docs/EXPECTED.md).
+
+**Not yet done.** GitHub's first run of the workflow (its time and result), and the check of the weights' SHA-256
+values against Hugging Face on that run; issue templates; and the workflow that hides comments with download links. By
+the author's decision, no review round read the drafts before the first release.
+
+**Decisions of the author** (2 December 2026):
+
+- The weights of SuperPoint + LightGlue are not in the repository. The documents say how to install them, at a fixed
+  revision with a SHA-256 check, and the GitHub workflow will download them when it runs.
+- The search keeps SuperPoint + LightGlue, because it works. Matchers with a more permissive license were not tested.
+- Two paths: the full path from the original video, through the two other repositories (first the grain is taken out,
+  then the shake), and the quick path on the included video.
+- First decision: the photo itself would not be in the repository, and each reader would get a copy from Textures.com.
+  The repository would hold one recolored crop of the matched part of the photo and a small copy of the whole photo.
+- Later the same day: Textures.com gave permission to include the photo. The repository now holds the XL file,
+  [`photo/TCom_Aerials0022_XL.jpg`](photo/TCom_Aerials0022_XL.jpg) (SHA-256
+  `3448b4eced725cbe8c4db279b2c071a68c43f06711cd10b59fd3e172075a890d`), and the tools use it by default. It is not under
+  the MIT License: the Textures.com Terms of Use cover it ([`photo/README.md`](photo/README.md); [`LICENSE`](LICENSE),
+  exception 3). The tools still accept the L file (3000 x 1962), which is not included. The crop and the figures stay.
+- The 20 control photos are not in the repository; their scores are.
+- The GitHub workflow checks the match on frames 280-416 of the included video against the crop, with controls that
+  need no other photo: the placement moved, other frames, and the crop mirrored or inverted. It does not run the search
+  of the whole photo; that runs on your computer, with `bash tools/run.sh`.
+
+**Corrected before publication** (in our earlier notes, not in a published text):
+
+- Our notes called the control photos the work of a different photographer, from the camera's serial number. A page of
+  the stock site of 25 May 2013 credits Aerials0022 to the same author name that our records give for the control
+  photos. The documents now say only what is known: another flight, another camera body
+  ([`docs/SOURCES.md`](docs/SOURCES.md#the-control-photos-not-in-this-repository)).
+- Our notes said that the photo file was saved with Photoshop CS5 in August 2010. Its metadata records those saves,
+  but the file itself is a resized copy of a larger file, and Photoshop did not compress its pixels
+  ([`docs/SOURCES.md`](docs/SOURCES.md#the-photo)).
+- Our notes said that 107 background features of the archived Flaris crop of 12 December 2013 (record E3) agree with
+  the mirrored photo. A check of the same capture with RootSIFT points found 43 (3 for the photo not mirrored), and
+  found that the crop shows only the photo's sea, not the matched cloud group. The dates of the gallery (E1) and the
+  brochure (E2) are now given as what they are: the publisher's own date fields on today's live page, and the PDF's own
+  creation date
+  ([`docs/PROVENANCE.md`](docs/PROVENANCE.md#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013)).
+
+**Who did the work.** Claude (Anthropic's AI), directed by the author, Mick West. The independent cross-checks were
+made by separate Claude agents that wrote their own code, not by a different AI. This repository had no Codex audit.
