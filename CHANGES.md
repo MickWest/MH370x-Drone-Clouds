@@ -3,6 +3,26 @@
 Each entry: the date, what prompted the change, and what changed. Withdrawn or corrected claims stay listed here. See
 [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to raise a challenge.
 
+## 2026-12-03: an outside replication (issue 1)
+
+**What prompted it.** Alex Boge sent a replication report
+([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1)), made with help from ChatGPT on Linux. On the
+included video (commit `1cc123b`), the crop check passed (31 of 35 match frames, best 32.51 at frame 296, controls
+2.14, 2.16 and 2.10) and the dated records passed (13 of 13, none NOT REACHED). From the original video, by the full
+path, the search of the whole photo with no crop given passed all 8 of its checks (best 24.27 at frame 328, 20 of 187
+frames on the cloud group, 1.29 off the group). The hashes of the video, the photo, the crop and the weights matched.
+
+**Checked by us.** Each number against the limits of [`docs/EXPECTED.md`](docs/EXPECTED.md): all inside. We did not
+read his evidence file: GitHub serves it only to a logged-in browser.
+
+**Changed.** The status line at the top of the README and the section "Who did the work, and the status";
+[`docs/EXPECTED.md`](docs/EXPECTED.md) (his values beside the crop table and the search table);
+[`docs/RESULTS.md`](docs/RESULTS.md), [`docs/METHOD.md`](docs/METHOD.md) (item 17 and "Who did this"),
+[`docs/PROVENANCE.md`](docs/PROVENANCE.md) and [`docs/REPRODUCE.md`](docs/REPRODUCE.md), which said that no person
+outside the work had checked them.
+
+**Not changed.** The results. The replication used our tools, so a search with code of one's own is still open.
+
 ## 2026-12-03: a check by an outside AI agent, and the changes that it asked for
 
 **What prompted it.** The author asked that the repository be checkable by an AI agent with no help from us. A fresh

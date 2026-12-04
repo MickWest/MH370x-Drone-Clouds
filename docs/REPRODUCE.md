@@ -503,4 +503,6 @@ the bytes of each output with the included files, and ran the test with 3 encode
 from that run, from runs of this repository's tools on the same day, from the pages of the two other repositories, and
 from the pages of Textures.com as another agent read them on 2 December 2026. The independent cross-checks were made by
 separate Claude agents that wrote their own code, not by a different AI. This repository had no Codex audit. No person
-outside the work has checked this page.
+outside the work has checked this page by hand. An outside replication took the full path on 3 December 2026, on
+Linux, and the search of the video that it made passed all 8 checks (best score 24.27, frame 328;
+[issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1)).

@@ -582,4 +582,6 @@ that wrote their own code, not by a different AI. This repository had no Codex a
 added later the same day from the notes of the work, and a later Claude agent checked E1 to E3 again that day. Row E4
 was added on 3 December 2026 ([What E4 adds](#a-second-use-outside-the-site-flaris-and-newsweek-polska-2013)). The
 author found the Flickr copy with TinEye, decided to name its
-owner, and made the other decisions. No person outside the work has checked this page.
+owner, and made the other decisions. No person outside the work has checked this page by hand. An outside replication
+ran `tools/check_provenance.py` on 3 December 2026: 13 of 13 records passed, none NOT REACHED
+([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1)).

@@ -13,9 +13,10 @@ software effects, and they take them out:
 pages use are explained in the [Glossary](docs/GLOSSARY.md). To check the claims yourself, by hand or with an AI agent,
 start with [docs/VERIFY.md](docs/VERIFY.md).
 
-**Author:** Mick West, Metabunk (https://www.metabunk.org). **Status:** draft. No person outside the work has checked
-it. **Who did the work:** Claude (Anthropic's AI), directed by the author
-([details](#who-did-the-work-and-the-status)).
+**Author:** Mick West, Metabunk (https://www.metabunk.org). **Status:** draft. One outside replication so far: Alex
+Boge ran the published checks on Linux, also from the original video, and got the same result within the published
+limits ([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1)). **Who did the work:** Claude
+(Anthropic's AI), directed by the author ([details](#who-did-the-work-and-the-status)).
 
 > **In memory of the 239 people aboard Malaysia Airlines Flight 370**, 227 passengers and 12 crew, lost on 8 March 2014
 > on their way from Kuala Lumpur to Beijing. Their families have waited more than twelve years for a full answer, and
@@ -376,14 +377,27 @@ report what fails ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Who did the work, and the status
 
-**Author:** Mick West, Metabunk (https://www.metabunk.org). **Status:** draft. No person outside the work has checked
-it.
+**Author:** Mick West, Metabunk (https://www.metabunk.org). **Status:** draft. One outside replication (below); no
+person outside the work has checked the claims by hand.
 
 AI agents did the work, directed by the author. Claude (Anthropic's AI) wrote and ran the searches, their controls and
 the cross-checks, traced the photo's dates in web archives, ran the steps of the two other repositories again, and wrote
 the texts. The independent cross-checks were made by separate Claude agents that wrote their own code, not by a
 different AI, and this repository had no Codex audit. The author chose the photo to test and the questions, and made the
 decisions that [CHANGES.md](CHANGES.md) records.
+
+**An outside replication** ([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1), 3 December 2026, by
+Alex Boge, with help from ChatGPT, OpenAI's AI). On Linux, with the versions that the issue lists, he ran the tools of
+this repository at commit `1cc123b`. The video, the photo, the crop and the model weights matched the published SHA-256
+values. The crop check passed: 31 of 35 match frames matched (the limit is 27), the best score was 32.51 (frame 296),
+and the controls reached 2.14, 2.16 and 2.10 (the limit is 10). The dated records passed, 13 of 13, with none NOT
+REACHED. He then took the full path ([`docs/REPRODUCE.md`](docs/REPRODUCE.md)): from the original video he made the
+grain-removed, stabilized video again, and searched the whole photo with no crop given. The best score was 24.27
+(frame 328), 20 of 187 frames scored 2 or more on the cloud group, the largest score off the group was 1.29, and all 8
+checks of the search passed ([`docs/EXPECTED.md`](docs/EXPECTED.md#step-5-the-search-of-the-photo)). He used our tools,
+not code of his own, so this repeats the result on another computer and from the original video; it does not test the
+method with other code. We compared his numbers with the published limits; his evidence file needs a login to GitHub,
+and we did not read it.
 
 No person has yet repeated the search with their own code. Reports are welcome, as issues here or in the Metabunk
 thread ([CONTRIBUTING.md](CONTRIBUTING.md)).

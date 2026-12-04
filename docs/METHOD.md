@@ -488,7 +488,10 @@ above 40 degrees or another photo remain possible (claim C7).
     [`PROVENANCE.md`](PROVENANCE.md)).
 16. **No person has checked the ablation.** A separate agent computed its key numbers again from each study's own
     result files ([`WHAT_FOUND_IT.md`](WHAT_FOUND_IT.md#which-parts-found-the-match-the-ablation)).
-17. **No person outside the work has checked any of this** ([Who did this](#who-did-this)).
+17. **No person outside the work has checked this method with code of their own.** One outside replication ran the
+    tools of this repository again, also from the original video, and got the result within the published limits
+    ([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1)); that repeats the result, not the method
+    ([Who did this](#who-did-this)).
 
 ## Who did this
 
@@ -498,4 +501,4 @@ the ablation were done the same day by Claude agents directed by the author. The
 separate Claude agents that wrote their own code, not by a different AI. This repository had no Codex audit. The two
 searches were blind to the place in the photo, not to the choice of the photo. The author made the decisions. By the
 author's decision, no review round ran before this first release ([`CHANGES.md`](../CHANGES.md)). No person outside
-the work has checked it.
+the work has checked it by hand; one outside replication ran its tools again (item 17).

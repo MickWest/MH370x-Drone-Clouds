@@ -386,5 +386,7 @@ looked for an archived copy of photo 5 itself.
 - **A new computer's video.** The steps of the two other repositories can make a video that differs a little from the
   included one on another computer. It must give the same search result within the limits that
   [EXPECTED.md](EXPECTED.md) states.
-- **A person's check.** No person outside the work has checked these numbers, and no person has yet repeated the
-  search with their own code. How to report a check or a challenge: [CONTRIBUTING.md](../CONTRIBUTING.md).
+- **A person's check.** One outside replication ran this repository's tools again, on the included video and from the
+  original video, and got the result within the published limits ([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1);
+  the README, "Who did the work"). No person has yet repeated the search with their own code. How to report a check
+  or a challenge: [CONTRIBUTING.md](../CONTRIBUTING.md).

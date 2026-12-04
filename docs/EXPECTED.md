@@ -121,6 +121,9 @@ only.
 - A decoy, a crop of the same size from another cloud band of the photo, fails the check, as it must: 0 of 35 match
   frames match, and its best chance score is 6.72. That is why the control limit is 10, not 5
   ([`METHOD.md`](METHOD.md#the-check-with-no-photo)).
+- An outside run on the included video ([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1), Linux,
+  Python 3.11, OpenCV 5.1.0, 4 threads): 31 of 35 match frames, best score 32.51 (frame 296), controls 2.14, 2.16 and
+  2.10. PASS.
 
 ## Step 4: the crop against the photo
 
@@ -162,6 +165,10 @@ point), and its own comparison with `tools/expected_find.json`.
 | Rebuild with 3 threads, L, 280-416 | 18.68, frame 296 | 15 | 15 | 0 | 26.2 s (points from the cache) |
 | Grain-removed video, XL, all 187 frames | 19.87, frame 336 (form `Bpn`) | 20 | 21 | 1.30 | 238 s, 3 threads |
 | Grain-removed video, L, all 187 frames | 26.30, frame 336 | 22 | 22 | 3.98 (frame 880) | 308 s, 1 thread |
+
+An outside run ([issue 1](https://github.com/MickWest/MH370x-Drone-Clouds/issues/1)) made the included video again
+from the original video by the full path ([`REPRODUCE.md`](REPRODUCE.md)) and searched all 187 frames: best score
+24.27 (frame 328), 20 frames on the cloud group, largest score off the group 1.29. All 8 checks of the search passed.
 
 The best placement of the default run: frame 296, score 21.84, 38 inliers, NCC 0.620 against 0.045 moved, form `Lpn`,
 place x 2381, y 367, 1.57 video pixels for each photo pixel, turn 1.75 degrees. In that run 16 of 18 frames scored 2
