@@ -375,6 +375,22 @@ report what fails ([CONTRIBUTING.md](CONTRIBUTING.md)).
 | [CHANGES.md](CHANGES.md) | What changed after reviews and challenges |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to report a challenge, a replication or an improvement |
 
+## Independent visualizations
+
+Pictures and videos of these results that other people made with their own tools. Each one is its maker's work, and
+the link goes to the maker's own post. For each one we say what it shows and what we checked. A listing here is not a
+check of the maker's method, and it does not endorse anything else that the maker says. To add one, post the link in
+an issue or in the Metabunk thread ([CONTRIBUTING.md](CONTRIBUTING.md)).
+
+- **The video's clouds, with the photo laid on top** (Tony Adams, adams_at_mh370 on X, 4 December 2026,
+  https://x.com/adams_at_mh370/status/2128903847187775622). An animation of 18 seconds: every third frame of frames
+  0-456 of the drone video, at about real speed. About once a second it switches between two versions, which its
+  labels call "IR video, grain removed" and "+ Textures.com Aerials0022 on top", so that the clouds of the photo and of
+  the video can be compared in place. Its pictures are gray; the video is false color. The post does not say how the
+  grain was taken out or how the photo was placed, and we have not checked either. Our tools measured a placement of
+  the photo in frames 232-447 only (the match video near the top of this page); the animation's labels show the photo
+  from frame 0.
+
 ## Who did the work, and the status
 
 **Author:** Mick West, Metabunk (https://www.metabunk.org). **Status:** draft. One outside replication (below); no
