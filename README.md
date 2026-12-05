@@ -390,6 +390,20 @@ an issue or in the Metabunk thread ([CONTRIBUTING.md](CONTRIBUTING.md)).
   grain was taken out or how the photo was placed, and we have not checked either. Our tools measured a placement of
   the photo in frames 232-447 only (the match video near the top of this page); the animation's labels show the photo
   from frame 0.
+- **The photo pieces on cards in After Effects** (Tony Adams, adams_at_mh370 on X, 4 December 2026,
+  https://x.com/adams_at_mh370/status/2128973691564282087). A video of 19 seconds: frames 0-456 of the drone video, at
+  real speed. Once a second it switches between two versions, which its labels call "IR video, grain removed" and
+  "+ Textures.com Aerials0005_5 + Textures.com Aerials0022 on top". The post says that the pieces of the two photos
+  that match three cloud areas of the video were cut out and put on cards in a 3D scene in After Effects, "with one
+  shift, rotation, and scale per frame". We checked two things. The frame labels count the frames as we do (in the zoom,
+  where the picture changes fast from frame to frame; the earlier frames cannot show it). At each switch, only the
+  cloud areas change: the distant band and the large near clouds. The cards are opaque, so where a card lies it also
+  hides what the video shows there, for example the bright contrails near the airliner in frame 216. Its pictures are
+  gray; the video is false color. The post does not say whether one camera moves all the cards or each card has its own
+  placement in each frame. Only the first would bear on the question that "Not one placement" above leaves open: a
+  camera that moves toward the near clouds, or an animation of the near layer. The post also says that a search of
+  231 Textures.com photos with this repository found no match other than these two. It gives no list of the photos and
+  no scores, and we have not repeated it; the tools here repeat the first search (Aerials0022), not yet the second.
 
 ## Who did the work, and the status
 
